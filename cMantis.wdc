@@ -1,0 +1,191 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : cMantis
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1cee828700b801ee
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      cMantis is a Class
+      	reqHttp is a httpRequest
+      	Content_Issues is JSON
+      global private
+      	MANTIS_API is a httpRequest
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 2084747193863438830
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      if MANTIS_API..URL = "" then
+      	MANTIS_API..URL = MANTIS_API_URL
+      	MANTIS_API..Header["Authorization"]=MANTIS_API_TOKEN
+      end
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 2084747193863504366
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+      
+     type : 655360
+   -
+     name : ExécuteRequête
+     procedure_id : 2084747236813384263
+     type_code : 12
+     code : |1-
+      Procédure private ExécuteRequête(oRequête is a httpRequest) : httpResponse
+      result oRequête.Send()
+     type : 458752
+   -
+     name : Issues
+     procedure_id : 2084750092968612010
+     type_code : 12
+     code : |1+
+      Procédure Issues(local nIDProject is int on 8 bytes=0)
+      
+      oRequête is a httpRequest = MANTIS_API
+      oRequête..URL += "/issues/" 
+      if nIDProject>0 then
+      	oRequête..URL += "?project_id=" + nIDProject + "&page_size=200"
+      	//oRequête..Content="ee"
+      end
+      
+      // Exécution et obtention de la réponse	
+      oRéponse is a httpResponse = ExécuteRequête( oRequête )
+      
+      // Vérifie la réponse
+      if VérifieRéponse( oRéponse ) then
+      	
+      	// Extrait la liste
+      	result ExtraitRéponseListe( oRequête, oRéponse, -1 )	
+      else
+      	ErrorPropagate()
+      	result Null
+      end
+     type : 458752
+   -
+     name : ExécuteRequête2
+     procedure_id : 2084751819584401904
+     type_code : 12
+     code : |1+
+      Procédure ExécuteRequête2()
+      vContent is Variant
+      
+      reqHttp..Header["Authorization"]=MANTIS_API_TOKEN
+      reqHttp..Method=httpGet
+      reqHttp..URL=MANTIS_API_URL
+      
+      cMaRéponse is a httpResponse = HTTPSend(reqHttp)
+      
+      if ErrorOccurred then
+      	Error(ErrorInfo(errFullDetails))
+      else
+      	vContent = JSONToVariant(cMaRéponse..Content)
+      end
+      
+      result vContent
+      
+     type : 458752
+   -
+     name : VérifieRéponse
+     procedure_id : 2084751914073770265
+     type_code : 12
+     code : |1+
+      Procédure private VérifieRéponse(oRéponse is a httpResponse) : boolean
+      
+      // Réponse HTTP valide
+      if oRéponse..StatusCode = 200 then
+      	
+      	vEnvelope is Variant = JSONToVariant( oRéponse..Content )
+      	
+      	// Le code de réponse est valide
+      	if vEnvelope.meta.code = "200" then
+      		result True
+      	end		
+      	
+      	// Déclenche une erreur
+      	ErrorThrow(1, vEnvelope.meta.error_message)
+      else
+      	ErrorThrow(1, "Mauvaise réponse HTTP" + CR + oRéponse..DescriptionStatusCode)
+      end
+      
+      // Pour tout le reste
+      result False
+      
+     type : 458752
+   -
+     name : ExtraitRéponseListe
+     procedure_id : 2084752201836842471
+     type_code : 12
+     code : |1+
+      Procédure private ExtraitRéponseListe(oRequête is a httpRequest, oRéponse is a httpResponse, local nMax is int) : array of Variant
+      
+      tabData is array of Variant
+      
+      // Si on attend encore des entrées
+      while ( nMax > 0 _and_ tabData..Count < nMax ) _or_ True
+      	
+      	// Lecture de la réponse
+      	vData is Variant = JSONToVariant( oRéponse..Content )
+      	
+      	// Analyse la pagination
+      	for each vEntry of vData.issues
+      		
+      		// Conserve l'entrée
+      		tabData.Add(vEntry)
+      		
+      		// On a dépassé le maximum
+      		if nMax > 0 _and_ tabData..Count >= nMax then
+      			
+      			// On arrête
+      			break (2)
+      		end
+      	end
+      	
+      	// Si d'autres entrées sont disponibles
+      	if vData.pagination..Exist _and_ vData.pagination.next_url..Exist _and_ not vData.pagination.next_url = "" then
+      		
+      		// Reporte l'URl
+      		oRequête.URL = vData.pagination.next_url
+      		
+      		// Exécution et obtention de la réponse	
+      		oRéponse = ExécuteRequête( oRequête )
+      		
+      		// Si la réponse est invalide, on abandonne
+      		if VérifieRéponse( oRéponse ) = False then
+      			ErrorPropagate()
+      			break
+      		end
+      	else
+      		break
+      	end			
+      end
+      
+      // Renvoie les données
+      result tabData
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1cee828400b2f4ee
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

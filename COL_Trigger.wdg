@@ -1,0 +1,677 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_Trigger
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x1a21df2d0137d96a
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes :
+   -
+     code : |1+
+      Operation_ChargeOpe.DescribeTrigger("HAJOUTE,HMODIFIE,HSUPPRIME,HRAYE,HECRIT",Operation_ChargeOpe_update,hTriggerAfter)
+      Commercialisation.DescribeTrigger("HAJOUTE,HMODIFIE,HECRIT",Commercialisation_update,hTriggerAfter)
+      Commercialisation.DescribeTrigger("HSUPPRIME,HRAYE",Commercialisation_update,hTriggerBefore)
+      Tranche.DescribeTrigger("HAJOUTE",Tranche_Ajout,hTriggerAfter)
+      StadeAvancement.DescribeTrigger("HAJOUTE,HMODIFIE,HSUPPRIME,HRAYE,HECRIT",StadeAvancement_update,hTriggerAfter)
+      Participation.DescribeTrigger("HAJOUTE,HMODIFIE,HSUPPRIME,HRAYE,HECRIT",Participation_update,hTriggerAfter)
+      Acquereur.DescribeTrigger("HAJOUTE,HMODIFIE,HECRIT",acquereur_update,hTriggerAfter)
+      TMA.DescribeTrigger("HAJOUTE,HMODIFIE,HSUPPRIME,HRAYE,HECRIT",TMA_update,hTriggerAfter)
+      Mission.DescribeTrigger("HAJOUTE",Mission_ajout,hTriggerAfter)
+      CompteBanque.DescribeTrigger("HAJOUTE",CompteBanque_ajout,hTriggerAfter)
+     type : 720896
+  procedures :
+   -
+     name : StadeAvancement_update
+     procedure_id : 1883031619568682542
+     type_code : 15
+     code : |1+
+      PROCEDURE StadeAvancement_update(local nIDTranche is int=0)
+      sdReq is data source
+      
+      tabUpdateSituation is array of 4 string
+      s is string
+      sCode is string
+      
+      if nIDTranche=0 then
+      	nIDTranche=tranche.IDTranche
+      END
+      
+      REQ_AvancementSuivi.ExecuteQuery()	
+      FOR EACH REQ_AvancementSuivi
+      	sCode=REQ_AvancementSuivi.Code
+      	if gtabStade.Seek(asLinearFirst,sCode)<>-1 then
+      		REQ_Tranche_StadeAvancement.ParamCode=	sCode
+      		REQ_Tranche_StadeAvancement.ParamIDTranche=nIDTranche
+      		if not REQ_Tranche_StadeAvancement.ExecuteQuery() THEN
+      			EcritLogUnFichier(HErrorInfo())
+      		END
+      		REQ_Tranche_StadeAvancement.ReadFirst()
+      		if REQ_Tranche_StadeAvancement.DateReelle=DATE_NULL then
+      			DModify("Tranche","Stade" + sCode + "=Null", "IDTranche=" + nIDTranche)
+      		else
+      			DModify("Tranche","Stade" + sCode + "=" + REQ_Tranche_StadeAvancement.DateReelle, "IDTranche=" + nIDTranche)
+      		end
+      		if REQ_Tranche_StadeAvancement.DatePrevi=DATE_NULL then
+      			DModify("Tranche","StadePrevi" + sCode + "=Null", "IDTranche=" + nIDTranche)
+      		else
+      			DModify("Tranche","StadePrevi" + sCode + "=" + REQ_Tranche_StadeAvancement.DatePrevi, "IDTranche=" + nIDTranche)
+      		end
+      	end
+      end  
+      
+      //if nIDTranche=244 then STOP
+      
+      //Actuel
+      REQ_StadeAvancementSuivi_DateReelleMax.ExecuteQuery(hNoHourglass,nIDTranche)
+      REQ_StadeAvancementSuivi_DateReelleMax.ReadFirst()
+      REQ_IDListeAvancement_selon_DateReelle.ParamDateReelle=REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle
+      REQ_IDListeAvancement_selon_DateReelle.paramIDTranche=nIDTranche
+      REQ_IDListeAvancement_selon_DateReelle.ExecuteQuery()
+      REQ_IDListeAvancement_selon_DateReelle.ReadFirst()
+      if REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle=DATE_NULL then
+      	DModify("Tranche","IDListeAvancement_actuel=null, DateStadeActuel=null", "IDTranche=" + nIDTranche)
+      else
+      	DModify("Tranche","IDListeAvancement_actuel=" + REQ_IDListeAvancement_selon_DateReelle.IDListeAvancement + ", DateStadeActuel=" + REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle, "IDTranche=" + nIDTranche)
+      end
+      //Prochain
+      if REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle=date_null then
+      	REQ_StadeAvancementSuivi_NextDateRevi.ExecuteQuery(hNoHourglass,nIDTranche)
+      else
+      	REQ_StadeAvancementSuivi_NextDateRevi.ExecuteQuery(hNoHourglass,nIDTranche,REQ_StadeAvancementsuivi_DateReelleMax.le_maximum_DateReelle)
+      end
+      REQ_StadeAvancementSuivi_NextDateRevi.ReadFirst()
+      if REQ_StadeAvancementSuivi_NextDateRevi.DatePrevMAJPromo<>DATE_NULL then
+      	REQ_IDListeAvancement_selon_DatePrevi.ParamDatePrevMAJPromo=REQ_StadeAvancementSuivi_NextDateRevi.DatePrevMAJPromo
+      	REQ_IDListeAvancement_selon_DatePrevi.paramIDTranche=nIDTranche
+      	REQ_IDListeAvancement_selon_DatePrevi.paramIDListeAvancement=REQ_IDListeAvancement_selon_DateReelle.IDListeAvancement
+      	REQ_IDListeAvancement_selon_DatePrevi.ExecuteQuery()
+      	REQ_IDListeAvancement_selon_DatePrevi.ReadFirst()
+      	if REQ_IDListeAvancement_selon_DatePrevi.DatePrevMAJPromo<>DATE_NULL then
+      		DModify("Tranche","IDListeAvancement_prochain=" + REQ_IDListeAvancement_selon_DatePrevi.IDListeAvancement + ", DateStadeProchain=" + REQ_IDListeAvancement_selon_DatePrevi.DatePrevMAJPromo, "IDTranche=" + nIDTranche)
+      	else
+      		DModify("Tranche","IDListeAvancement_prochain=null, DateStadeProchain=null","IDTranche=" + nIDTranche)
+      	end
+      	HFreeQuery(REQ_IDListeAvancement_selon_DatePrevi)
+      else
+      	DModify("Tranche","IDListeAvancement_prochain=null, DateStadeProchain=null","IDTranche=" + nIDTranche)
+      end
+      
+      
+      REQ_StadeAvancementSuivi_DateReelleMax.ExecuteQuery(hNoHourglass,nIDTranche,1)
+      REQ_StadeAvancementSuivi_DateReelleMax.ReadFirst()
+      REQ_IDListeAvancement_selon_DateReelle.ParamDateReelle=REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle
+      REQ_IDListeAvancement_selon_DateReelle.paramIDTranche=nIDTranche
+      REQ_IDListeAvancement_selon_DateReelle.ExecuteQuery()
+      REQ_IDListeAvancement_selon_DateReelle.ReadFirst()
+      if REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle=DATE_NULL then
+      	DModify("Tranche","IDListeAvancement_suivi_actuel=null, DateStadeSuiviActuel=null", "IDTranche=" + nIDTranche)
+      else
+      	DModify("Tranche","IDListeAvancement_suivi_actuel=" + REQ_IDListeAvancement_selon_DateReelle.IDListeAvancement + ", DateStadeSuiviActuel=" + REQ_StadeAvancementsuivi_DateReelleMax.le_maximum_DateReelle, "IDTranche=" + nIDTranche)
+      end
+      //Prochain
+      if REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle=DATE_NULL then
+      	REQ_StadeAvancementSuivi_NextDateRevi.ExecuteQuery(hNoHourglass,nIDTranche,1)
+      else
+      	REQ_StadeAvancementSuivi_NextDateRevi.ExecuteQuery(hNoHourglass,nIDTranche,1,REQ_StadeAvancementSuivi_DateReelleMax.le_maximum_DateReelle)
+      end
+      REQ_StadeAvancementSuivi_NextDateRevi.ReadFirst()
+      if REQ_StadeAvancementSuivi_NextDateRevi.DatePrevMAJPromo<>DATE_NULL then
+      	REQ_IDListeAvancement_selon_DatePrevi.ParamDatePrevMAJPromo=REQ_StadeAvancementSuivi_NextDateRevi.DatePrevMAJPromo
+      	REQ_IDListeAvancement_selon_DatePrevi.paramIDTranche=nIDTranche
+      	REQ_IDListeAvancement_selon_DatePrevi.paramIDListeAvancement=REQ_IDListeAvancement_selon_DateReelle.IDListeAvancement
+      	REQ_IDListeAvancement_selon_DatePrevi.ExecuteQuery()
+      	REQ_IDListeAvancement_selon_DatePrevi.ReadFirst()
+      	if REQ_IDListeAvancement_selon_DatePrevi.DatePrevMAJPromo<>DATE_NULL then
+      		DModify("Tranche","IDListeAvancement_suivi_prochain=" + REQ_IDListeAvancement_selon_DatePrevi.IDListeAvancement + ", DateStadeSuiviProchain=" + REQ_IDListeAvancement_selon_DatePrevi.DatePrevMAJPromo, "IDTranche=" + nIDTranche)
+      	else
+      		DModify("Tranche","IDListeAvancement_suivi_prochain=null, DateStadeSuiviProchain=null", "IDTranche=" + nIDTranche)
+      	end
+      else
+      	DModify("Tranche","IDListeAvancement_suivi_prochain=null, DateStadeSuiviProchain=null", "IDTranche=" + nIDTranche)
+      end
+      
+      
+      s="UPDATE Tranche SET StadeDepuisLe='', StadeCode='ÉTUDE', StadeIDSituation=1 WHERE Tranche.IDTranche = {ParamIDTranche} AND Tranche.StadeOS IS NULL AND Tranche.StadeLIV IS NULL AND Tranche.StadeSAV IS NULL"
+      tabUpdateSituation[1]=s
+      s="UPDATE Tranche SET StadeDepuisLe=StadeOS, StadeCode='TRAVAUX', StadeIDSituation=2 WHERE Tranche.IDTranche = {ParamIDTranche} AND Tranche.StadeOS IS NOT NULL AND Tranche.StadeLIV IS NULL AND Tranche.StadeSAV IS NULL"
+      tabUpdateSituation[2]=s
+      s="UPDATE Tranche SET StadeDepuisLe=StadeLIV, StadeCode='LIVRÉ', StadeIDSituation=3 WHERE Tranche.IDTranche = {ParamIDTranche} AND Tranche.StadeOS IS NOT NULL AND Tranche.StadeLIV IS NOT NULL AND Tranche.StadeSAV IS NULL"
+      tabUpdateSituation[3]=s
+      s="UPDATE Tranche SET StadeDepuisLe=StadeSAV, StadeCode='Fin SAV', StadeIDSituation=4 WHERE Tranche.IDTranche = {ParamIDTranche} AND Tranche.StadeSAV IS NOT NULL"
+      tabUpdateSituation[4]=s
+      
+      for each e of tabUpdateSituation
+      	sdReq.ParamIDTranche=nIDTranche
+      	sdReq.ExecuteSQLQuery(hWithFilter,e)
+      END
+     type : 458752
+   -
+     name : Participation_update
+     procedure_id : 1917083559089930585
+     type_code : 15
+     code : |1+
+      procédure Participation_update(local nIDParticipation is 8-byte int=0)
+      tabModif				is array of string
+      tabNom					is array of string
+      tabNomPourc				is array of string
+      nIDStructureJuridique	is 8-byte INT
+      nIDOperation			is 8-byte int
+      
+      
+      if nIDParticipation=0 then //Trigger
+      	nIDParticipation		= Participation.IDParticipation
+      	nIDStructureJuridique	= Participation.IDStructureJuridique
+      else
+      	nIDStructureJuridique = DLookup("IDStructureJuridique", "Participation", "IDParticipation=" + nIDParticipation)
+      END
+      nIDOperation = DLookup("IDOperation", "Operation", "IDStructureJuridique=" + nIDStructureJuridique)
+      
+      REQ_Participation_HF.paramIDOperation	= nIDOperation
+      REQ_Participation_hf.ExecuteQuery()
+      REQ_Participation_HF.ReadFirst()
+      DModify("Operation","curPourcentageHF=" + REQ_Participation_HF.PourcHF, "IDOperation=" + nIDOperation)
+      
+      REQ_Participation_NonHF.ExecuteQuery()
+      REQ_Participation_NonHF.ReadFirst()
+      REQ_Participation_NonHF.paramIDOperation=nIDOperation
+      DModify("Operation","curIDAssocieHorsHF=" + REQ_Participation_NonHF.IDAssocie, "IDOperation=" + nIDOperation)
+      
+      //curPourcKPI
+      REQ_ParticipationPourc_selon_partenaire.paramIDStructureJuridique	= nIDStructureJuridique
+      REQ_ParticipationPourc_selon_partenaire.paramIDAssocie				= 1
+      REQ_ParticipationPourc_selon_partenaire.ExecuteQuery()
+      REQ_ParticipationPourc_selon_partenaire.ReadFirst()
+      tabModif.Add("curPourcKPI=" + round(REQ_ParticipationPourc_selon_partenaire.PourcHF,2))
+      
+      //curPourcKPI
+      REQ_ParticipationPourc_selon_partenaire.paramIDStructureJuridique	= nIDStructureJuridique
+      REQ_ParticipationPourc_selon_partenaire.paramIDAssocie				= 18
+      REQ_ParticipationPourc_selon_partenaire.ExecuteQuery()
+      REQ_ParticipationPourc_selon_partenaire.ReadFirst()
+      tabModif.Add("curPourcKGI=" + Round(REQ_ParticipationPourc_selon_partenaire.PourcHF,2))
+      
+      //curPourMH
+      REQ_ParticipationPourc_selon_partenaire.paramIDStructureJuridique	= nIDStructureJuridique
+      REQ_ParticipationPourc_selon_partenaire.paramIDAssocie				= 30
+      REQ_ParticipationPourc_selon_partenaire.ExecuteQuery()
+      REQ_ParticipationPourc_selon_partenaire.ReadFirst()
+      tabModif.Add("curPourcMH=" + Round(REQ_ParticipationPourc_selon_partenaire.PourcHF,2))
+      
+      //curPourAutre
+      REQ_ParticipationPourc_selon_partenaire.paramIDStructureJuridique	= nIDStructureJuridique
+      REQ_ParticipationPourc_selon_partenaire.paramNotIDAssocie			= "1;18;30"
+      REQ_ParticipationPourc_selon_partenaire.ExecuteQuery()
+      REQ_ParticipationPourc_selon_partenaire.ReadFirst()
+      tabModif.Add("curPourcAutre=" + Round(REQ_ParticipationPourc_selon_partenaire.PourcHF,2))
+      
+      //curAutreNom & curAutreNomPourc
+      REQ_Participation_selon_partenaire.paramIDStructureJuridique		= nIDStructureJuridique
+      REQ_Participation_selon_partenaire.paramNotIDAssocie				= "1;18;30"
+      REQ_Participation_selon_partenaire.ExecuteQuery()
+      REQ_Participation_selon_partenaire.ReadFirst()
+      while not REQ_Participation_selon_partenaire.out()
+      	tabNom.Add(EchapSQL(REQ_Participation_selon_partenaire.RS))
+      	tabNomPourc.Add(EchapSQL(REQ_Participation_selon_partenaire.RS) + " à " + (Round(REQ_Participation_selon_partenaire.PourcHF,2)*100) + "%")
+      	REQ_Participation_selon_partenaire.ReadNext()
+      END
+      tabModif.Add("curAutreNom='" + tabNom.ToString(", ") + "'")
+      tabModif.Add("curAutreNomPourc='" + tabNomPourc.ToString(", ") + "'")
+      
+      DModify(StructureJuridique, tabModif, "IDStructureJuridique=" + nIDStructureJuridique)
+      
+     type : 458752
+   -
+     name : Update_All_Tranche
+     procedure_id : 1883206411853644299
+     type_code : 15
+     code : |1+
+      Procédure Update_All_Tranche(local nIDTranche is 8-byte int=0)
+      sdReqTranche is data source// <description=tranche>
+      bRetour is boolean
+      //trace(TimeSys())
+      sSQLTranche is string="SELECT IDTranche FROM Tranche"
+      if nIDTranche>0 THEN
+      	sSQLTranche+=" WHERE IDTranche=" + nIDTranche
+      END
+      bRetour=sdReqTranche.ExecuteSQLQuery(sSQLTranche)
+      if bRetour then
+      	FOR EACH sdReqTranche 
+      		StadeAvancement_update(sdReqTranche.IDTranche)
+      	END
+      end
+      //trace(TimeSys())
+      stop
+     type : 458752
+   -
+     name : Operation_ChargeOpe_update
+     procedure_id : 1883032444202595265
+     type_code : 15
+     code : |1+
+      Procédure Operation_ChargeOpe_update(nIDOperation is int=0)
+      i is int=1
+      
+      if nIDOperation=0 then
+      	nIDOperation=Operation_ChargeOpe.IDOperation
+      end
+      REQ_ChargeOp_actif_selon_operation.ExecuteQuery(null,nIDOperation)
+      
+      if REQ_ChargeOp_actif_selon_operation.NbRec()>0
+      	FOR EACH REQ_ChargeOp_actif_selon_operation 
+      		DModify("Operation","curIDPersonne_ChargeOpe" + i + "=" + REQ_ChargeOp_actif_selon_operation.IDPersonne, "IDOperation=" + nIDOperation)
+      		i++
+      		if i>2 then break
+      	end
+      else
+      	DModify("Operation","curIDPersonne_ChargeOpe1=0", "IDOperation=" + nIDOperation)
+      	DModify("Operation","curIDPersonne_ChargeOpe2=0", "IDOperation=" + nIDOperation)
+      end
+     type : 458752
+   -
+     name : Mission_ajout
+     procedure_id : 1601327446872711475
+     type_code : 15
+     code : |1-
+       procedure Mission_ajout()
+       reqGrilleHonoMission  is SQL query = 
+      [
+      select<§cs:6§>
+      	IDListeAvancement,<§cs:6§>
+      	Pourcentage<§cs:6§>
+      from<§cs:6§>
+      	GrilleHonoGestion<§cs:6§>
+      where<§cs:6§>
+      	GrilleHonoGestion.IDTypeMission = {paramIDTypeMission}<§cs:6§>
+      ] 
+      reqGrilleHonoMission.paramIDTypeMission = mission.IDTypeMission
+      reqGrilleHonoMission.ExecuteQuery()
+      reqGrilleHonoMission.ReadFirst()
+      while not reqGrilleHonoMission.out()
+      	GrilleFacturation.reset()
+      	GrilleFacturation.IDMission=mission.IDmission
+      	GrilleFacturation.Pourcentage=reqGrilleHonoMission.Pourcentage
+      	GrilleFacturation.Montant=reqGrilleHonoMission.Pourcentage * mission.BaseHonoHT
+      	GrilleFacturation.IDStadeAvancement = reqGrilleHonoMission.IDListeAvancement
+      	GrilleFacturation.save()
+      	reqGrilleHonoMission.ReadNext()
+      END
+     type : 458752
+   -
+     name : Commercialisation_update
+     procedure_id : 1883032534397126214
+     type_code : 15
+     code : |1-
+      function Commercialisation_update(nIDCommercialisation is int=0)
+      i						is int	= 0
+      nIDTranche				is int
+      sModify					is string
+      
+      vDateLivraison			is variant
+      sDescriptionLotCourant	is string
+      sDateCreationAcquereur	is string
+      
+      if nIDCommercialisation=0 then
+      	nIDCommercialisation=Commercialisation.IDCommercialisation
+      else
+      	if nIDCommercialisation<>Commercialisation.IDCommercialisation then
+      		Commercialisation.ReadSeekFirst(IDCommercialisation, nIDCommercialisation)
+      	end
+      END
+      nIDLot			is int on 8 bytes	= Commercialisation.IDLot
+      //nIDAcquereur	is int on 8 bytes	= Commercialisation.IDAcquereur
+      nIDTranche=DLookup("IDTranche","Lot", "IDLot=" + nIDLot)
+      //Trace(H.TriggerFunction)
+      if H.Action="A" and H.TriggerFunction<>"" then //on supprime AVANT
+      	REQ_Commercialisation.paramIDCommercialisation=nIDCommercialisation
+      	REQ_Commercialisation.ExecuteQuery()
+      	REQ_Commercialisation.ReadFirst()
+      	DModify("Lot","curPrixDeVenteReelHT=Null, curPrixDeVenteReelTTC=Null,curTauxTVAReel=Null,curRemiseClientTTC=Null,curIDNatureAchat=0, curIDAcquereur=0, curDateResa=Null, curIDcommercialisation=Null, curDateLivraison=Null", "IDLot=" + REQ_Commercialisation.IDLot)
+      	DModify("Acquereur","curDateResa=Null, curDateAnnulation=Null, DescriptionLotCourant=Null", "IDAcquereur=" + REQ_Commercialisation.IDAcquereur)
+      END
+      //if nIDLot=24517 then STOP
+      
+      //Lot
+      //HReadFirst(REQ_Commercialisation_selon_Lot)
+      REQ_commercialisation_selon_Lot.ExecuteQuery(Null,nIDLot)
+      REQ_Commercialisation_selon_Lot.ReadFirst()
+      
+      sDescriptionLotCourant =""
+      FOR EACH REQ_Commercialisation_selon_Lot
+      	if REQ_Commercialisation_selon_Lot.DateAnnulation=DATE_NULL then
+      		sModify="curIDNatureAchat=" + REQ_Commercialisation_selon_Lot.IDNatureAchat + ", curIDAcquereur=" + REQ_Commercialisation_selon_Lot.IDAcquereur + ", curDateResa=" + REQ_Commercialisation_selon_Lot.DateResa + ", curIDcommercialisation=" + REQ_Commercialisation_selon_Lot.IDCommercialisation + ", "
+      		sModify+="curPrixDeVenteReelHT=" +  REQ_Commercialisation_selon_Lot.PrixDeVenteReelHT + ", "
+      		sModify+="curPrixDeVenteReelTTC=" +  REQ_Commercialisation_selon_Lot.PrixDeVenteReelTTC + ", "
+      		sModify+="curTauxTVAReel=" +  REQ_Commercialisation_selon_Lot.TauxTVAReel + ", "
+      		sModify+="curRemiseClientTTC=" +  REQ_Commercialisation_selon_Lot.RemiseClientTTC + ", "
+      		vDateLivraison=REQ_Commercialisation_selon_Lot.DateLivraison
+      		if vDateLivraison=DATE_NULL then vDateLivraison="null"
+      		sModify+="curDateLivraison=" +  vDateLivraison
+      		DModify("Lot", sModify, "IDLot=" + nIDLot)
+      		sModify="curIDLot=" + nIDLot +", "
+      		sModify+="curDateResa=" + REQ_Commercialisation_selon_Lot.DateResa + ", "
+      		sModify+="curDateAnnulation=" + REQ_Commercialisation_selon_Lot.DateAnnulation + ", "
+      		REQ_Lot.paramIDLot=nIDLot
+      		REQ_Lot.ExecuteQuery()
+      		REQ_Lot.ReadFirst()
+      		sDescriptionLotCourant	= "DescriptionLotCourant='" + EchapSQL(REQ_Lot.InfoLot2)
+      		dDateCreationAcquereur is date = DLookup("DateCreation", "Acquereur", "IDAcquereur=" + REQ_Commercialisation_selon_Lot.IDAcquereur)
+      		if dDateCreationAcquereur<>DATE_NULL_COURT then
+      			sDateCreationAcquereur	= DateToString(dDateCreationAcquereur,"jj/mm/aaaa")
+      		end
+      		if sDateCreationAcquereur<>"" THEN
+      			sDescriptionLotCourant += " | acquéreur créé le " + sDateCreationAcquereur
+      		END
+      		sDescriptionLotCourant	+= "'"
+      		DModify("Acquereur", sModify + sDescriptionLotCourant, "IDAcquereur=" + REQ_Commercialisation_selon_Lot.IDAcquereur)
+      		i++
+      	else
+      		DModify("Lot","curPrixDeVenteReelHT=Null, curPrixDeVenteReelTTC=Null,curTauxTVAReel=Null,curRemiseClientTTC=Null,curIDNatureAchat=0, curIDAcquereur=0, curDateResa=Null, curIDcommercialisation=Null, curDateLivraison=Null", "IDLot=" + nIDLot)
+      		DModify("Acquereur","curDateResa=Null, curDateAnnulation=" + REQ_Commercialisation_selon_Lot.DateAnnulation + ", DescriptionLotCourant=Null", "IDAcquereur=" + REQ_Commercialisation_selon_Lot.IDAcquereur)
+      	END
+      end
+      //Acquéreur
+      
+      
+      //Tranche
+      tabReq		is array of 14 string
+      nRequete	is int	= 1
+      
+      REQ_Stat_Lot_NbLot.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_NbLot.ReadFirst()
+      tabReq[nRequete]="NbLot=" + REQ_Stat_Lot_NbLot.nb
+      nRequete++
+      
+      REQ_Stat_Lot_Resa.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_Resa.ReadFirst()
+      tabReq[nRequete]="NbResa=" + REQ_Stat_Lot_Resa.nb
+      nRequete++
+      
+      tabReq[nRequete]="NbInvendus=" + (REQ_Stat_Lot_NbLot.Nb-REQ_Stat_Lot_Resa.nb)
+      nRequete++
+      
+      REQ_Stat_Lot_Resa_N.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_Resa_N.ReadFirst()
+      tabReq[nRequete]="NbResa_N=" + REQ_Stat_Lot_Resa_N.nb
+      nRequete++
+      REQ_Stat_Lot_Resa_Nm1.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_Resa_Nm1.ReadFirst()
+      tabReq[nRequete]="NbResa_Nm1=" + REQ_Stat_Lot_Resa_Nm1.nb
+      nRequete++
+      REQ_Stat_Lot_Resa_Nm2.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_Resa_Nm2.ReadFirst()
+      tabReq[nRequete]="NbResa_Nm2=" + REQ_Stat_Lot_Resa_Nm2.nb
+      nRequete++
+      REQ_Stat_NbLogt_PSLA.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_NbLogt_PSLA.ReadFirst()
+      tabReq[nRequete]="NbLgtPSLA=" + REQ_Stat_NbLogt_PSLA.nb
+      nRequete++
+      REQ_Stat_NbLogt_HorsPSLA.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_NbLogt_HorsPSLA.ReadFirst()
+      tabReq[nRequete]="NbLgtHorsPSLA=" + REQ_Stat_NbLogt_HorsPSLA.nb
+      nRequete++
+      REQ_Stat_Lot_Resa_PSLA_N.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_Resa_PSLA_N.ReadFirst()
+      tabReq[nRequete]="NbResa_N_PSLA=" + REQ_Stat_Lot_Resa_PSLA_N.nb
+      nRequete++
+      REQ_Stat_Lot_VEFA.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_VEFA.ReadFirst()
+      tabReq[nRequete]="NbActeVEFA=" + REQ_Stat_Lot_VEFA.nb
+      nRequete++
+      REQ_Stat_Lot_VEFA_N.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_VEFA_N.ReadFirst()
+      tabReq[nRequete]="NbActeVEFA_N=" + REQ_Stat_Lot_VEFA_N.nb
+      nRequete++
+      REQ_Stat_Lot_LeveeOption.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_LeveeOption.ReadFirst()
+      tabReq[nRequete]="NbLeveeOption=" + REQ_Stat_Lot_LeveeOption.nb
+      nRequete++
+      REQ_Stat_Lot_LeveeOption_N.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_Lot_LeveeOption_N.ReadFirst()
+      tabReq[nRequete]="NbLeveeOption_N=" + REQ_Stat_Lot_LeveeOption_N.nb
+      nRequete++
+      REQ_Stat_NbPhase_Loc.ExecuteQuery(Null,nIDTranche)
+      REQ_Stat_NbPhase_Loc.ReadFirst()
+      tabReq[nRequete]="NbPhaseLoc=" + REQ_Stat_NbPhase_Loc.nb
+      nRequete++
+      
+      DModify("Tranche", tabReq.ToString(", "), "IDTranche=" + nIDTranche)
+      result i
+     type : 458752
+   -
+     name : Tranche_Ajout
+     procedure_id : 1883311827550717132
+     type_code : 15
+     code : |1+
+      PROCEDURE Tranche_Ajout()
+      sdReqTranche_Ajout	is data source	<description=avancement>
+      nIDTranche			is int on 8 bytes	= Tranche.IDTranche
+      
+      ToastDisplay("Ajout des stades d'avancement",toastLong,vaMiddle,haCenter)
+      //s is string="SELECT Avancement.Ordre, Avancement.IDListeAvancement FROM Avancement WHERE Avancement.Domaine = 'Chantier' ORDER by Avancement.Ordre"
+      s is string="SELECT Avancement.Ordre, Avancement.IDListeAvancement FROM Avancement WHERE Avancement.InclureQuandCreationTranche = 1 ORDER by Avancement.Ordre"
+      sdReqTranche_Ajout.ExecuteSQLQuery(s)
+      
+      FOR EACH sdReqTranche_Ajout
+      	StadeAvancement.Reset()
+      	StadeAvancement.IDTranche			= nIDTranche
+      	StadeAvancement.Ordre				= sdReqTranche_Ajout.Ordre
+      	StadeAvancement.IDListeAvancement	= sdReqTranche_Ajout.IDListeAvancement
+      	StadeAvancement.Save()	
+      END
+      
+      ToastDisplay("Ajout des catégories de frais",toastLong,vaMiddle,haCenter)
+      sqlCatFrais  is SQL query = 
+      [
+      	SELECt * from CategorieFrais <§cs:6§>
+      ]
+      sqlCatFrais.ExecuteQuery()
+      
+      for EACH sqlCatFrais 
+      	FraisFinancierPub.reset()
+      	FraisFinancierPub.IDTranche			= nIDTranche
+      	//GD - 05/05/2023 - FraisFinancierPub.ordre obsolète, on utilise Ordre de la table Catégorie Frais
+      	//FraisFinancierPub.ordre				= sqlCatFrais.ordre
+      	FraisFinancierPub.IDCategorieFrais	= sqlCatFrais.IDCategorieFrais
+      	FraisFinancierPub.save()
+      END
+      ToastDeleteAll()
+      
+      //Intervalles
+     type : 458752
+   -
+     name : Tranche_Lot_update
+     procedure_id : 1885849809642703123
+     type_code : 15
+     code : |1+
+      PROCEDURE Tranche_Lot_update()
+      nLot is int
+      
+      REQ_Operation.ExecuteQuery(hWithFilter)
+      
+      for EACH REQ_Operation 
+      	nLot=REQ_Operation.TotalLogtColl+REQ_Operation.TotalLogtIndiv
+      	DModify("Operation", "curNbLot=" + nLot + ", curNbTranche=" + REQ_Operation.NbTranches,"IDOperation=" + REQ_Operation.IDOperation)
+      END
+     type : 458752
+   -
+     name : CommVendeur_Commercialisation_update
+     procedure_id : 1915966279179949661
+     type_code : 15
+     code : |1-
+      Procédure CommVendeur_Commercialisation_update()
+      nIDCommercialisation is int
+      
+      for EACH CommVendeur 
+      	if CommVendeur.IDCommercialisation=0 then
+      		nIDCommercialisation=DLookup("IDCommercialisation","Commercialisation","IDLot=" + CommVendeur.IDLot)
+      		if nIDCommercialisation>0 then
+      			CommVendeur.IDCommercialisation=nIDCommercialisation
+      			CommVendeur.Save()
+      		END
+      	END
+      END
+     type : 458752
+   -
+     name : acquereur_update
+     procedure_id : 1962246351394012460
+     type_code : 15
+     code : |1-
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //[ <Résultat> = ] acquereur_update ( [<nIDAcquereur> est entier sur 8 octets])
+      //
+      // Paramètres :
+      //	nIDAcquereur (entier sur 8 octets - valeur par défaut=0) : <indiquez ici le rôle de IDAcquereur>
+      // Valeur de retour :
+      // 	chaîne ANSI : // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      PROCEDURE Acquereur_update(local nIDAcquereur is int on 8 bytes=0)
+      tabPatronyme	is array of string
+      tabPrenom		is array of string
+      sPatronyme		is string
+      sPrenom			is string
+      
+      if nIDAcquereur=0 then
+      	nIDAcquereur=Acquereur.IDAcquereur
+      else
+      	if nIDAcquereur<>Acquereur.IDAcquereur THEN
+      		Acquereur.ReadSeekFirst(IDAcquereur, nIDAcquereur)
+      	END
+      END
+      
+      DModify(Acquereur,"RS=''", "RS IS NULL")
+      DModify(Acquereur,"Prenom=''", "Prenom IS NULL")
+      
+      sRetour is string
+      
+      tabPatronyme.Add(Acquereur.Patronyme)
+      if Acquereur.Patronyme2<>"" then tabPatronyme.Add(Acquereur.Patronyme2)
+      if Acquereur.Patronyme3<>"" then tabPatronyme.Add(Acquereur.Patronyme3)
+      
+      tabPrenom.Add(Acquereur.Prenom)
+      if Acquereur.Prenom2<>"" then tabPrenom.Add(Acquereur.Prenom2)
+      if Acquereur.Prenom3<>"" then tabPrenom.Add(Acquereur.Prenom3)
+      
+      tabPatronyme.DeleteDuplicate()
+      tabPrenom.DeleteDuplicate()
+      sPatronyme	= ArrayToStringAnd(tabPatronyme)
+      sPrenom		= ArrayToStringAnd(tabPrenom)
+      
+      if Acquereur.IDCivilite>0 then
+      	sRetour = gtabCiviliteCourt[Acquereur.IDCivilite].sLibelle
+      end
+      if Acquereur.IDCivilite>0 and Acquereur.IDCivilite2>0 then
+      	sRetour += " et " 
+      end
+      if Acquereur.IDCivilite2>0 then
+      	sRetour += gtabCiviliteCourt[Acquereur.IDCivilite2].sLibelle
+      end
+      if Acquereur.IDCivilite>0 or Acquereur.IDCivilite2>0 then
+      	sRetour += " " 
+      end
+      
+      //sRetour+=sPatronyme + " " + sPrenom
+      
+      if Acquereur.Patronyme<>Acquereur.Patronyme2 then
+      	sRetour += Acquereur.Patronyme + " " + Acquereur.Prenom 
+      	if Acquereur.Patronyme2<>"" then
+      		sRetour += " et " + Acquereur.Patronyme2 + " " + Acquereur.Prenom2
+      	END
+      else if Acquereur.Prenom2<>"" then
+      	sRetour += Acquereur.Patronyme + " " + Acquereur.Prenom + " et " + Acquereur.Prenom2
+      else
+      	sRetour += Acquereur.Patronyme + " " + Acquereur.Prenom
+      end
+      if Acquereur.Patronyme3<>"" then
+      	sRetour += ", "
+      	if Acquereur.IDCivilite3>0 then
+      		sRetour += gtabCiviliteCourt[Acquereur.IDCivilite].sLibelle
+      	END
+      	sRetour += " " + Acquereur.Patronyme3 + " " + Acquereur.Prenom3
+      END
+      if Acquereur.RS<>"" then
+      	sRetour+= " " + Acquereur.RS
+      end
+      
+      sRetour=sRetour.NoSpace()
+      DModify(Acquereur, "NomComplet='" + sRetour + "'", "IDAcquereur=" + nIDAcquereur)
+     type : 458752
+   -
+     name : TMA_update
+     procedure_id : 2043575414111873971
+     type_code : 15
+     code : |1+
+      PROCEDURE TMA_update(local nIDTMA is int on 8 bytes=0)
+      nIDCommercialisation is int on 8 bytes
+      
+      if nIDTMA=0 then
+      	nIDTMA=tma.IDTMA
+      	nIDCommercialisation=tma.IDCommercialisation
+      else
+      	nIDCommercialisation=DLookup("IDCommercialisation","TMA", "IDTMA=" + nIDTMA)
+      end
+      
+      REQ_TMA_Nb.ExecuteQuery(Null,nIDCommercialisation)
+      REQ_TMA_Nb.ReadFirst()
+      if not REQ_TMA_Nb.Out() then
+      	DModify("Commercialisation","NbTMA=" + REQ_TMA_Nb.Nb, "IDCommercialisation=" + nIDCommercialisation)
+      else
+      	DModify("Commercialisation","NbTMA=Null", "IDCommercialisation=" + nIDCommercialisation)
+      end
+     type : 458752
+   -
+     name : TestCopier
+     internal_properties : IQAAACAAAAD9+PZOJqly0BPwjBiNFx1ssVPBPkG/uqczdsDUfua0sZSozZcRJm2UOqzCCOdKck+EwnCor1kAGqWdErbfICAydUsipKIsa4YcOF9rBleh5Z2d/mon4gcP1s+1VtNr8XaiFlxwDN7i6IhPPwK0TSP2pq9Jy24CaXqW+qw6q78s4KkVGum/pIRzYFPGiWt7brlY0ejBLDC1QCzkzKD3GhZzwzOMeFiWCPTuhc0XTy7OurYieaBTWZmwXHKkPKzokY8xBSNb9CU6c8T4dTtR23WBC1NBE5S00kP6sjLEoTiQiFk=
+     procedure_id : 1164828335095049322
+     type_code : 15
+     code : |1-
+      procedure TestCopier()
+      
+      sPrenom is string
+      sTest is string
+      
+      sTest=sPrenom
+     type : 458752
+   -
+     name : CompteBanque_ajout
+     procedure_id : 1633882259000675252
+     type_code : 15
+     code : |1-
+      procedure CompteBanque_ajout()
+      
+      CompteBanque.IDCompteBanque = GetLastID("CompteBanque")
+     type : 458752
+   -
+     name : GetLastID
+     procedure_id : 1633882430799472800
+     type_code : 15
+     code : |1-
+      procedure GetLastID(local sNomTable is string)
+      sdGetLastID is data source
+      sSQL is string="SELECT Max(ID" + sNomTable + ") AS Maxi FROM " + sNomTable
+      
+      sdGetLastID.ExecuteSQLQuery(sSQL)
+      sdGetLastID.ReadFirst()
+      
+      return sdGetLastID.maxi
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x1a21df280135c769
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

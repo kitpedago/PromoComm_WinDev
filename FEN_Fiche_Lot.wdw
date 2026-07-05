@@ -1,0 +1,1141 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Fiche_Lot
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Fiche_Lot
+ identifier : 0x29e8c1f933bf1418
+ internal_properties : IQAAACAAAADzo3kIKikIqxCiyHedJZUrYPVyDdUQ/p6TtjFfeDukynBDVOjxvoByG6/WauzDB9IP+J/h75wL+UINDRBUaHLEvFpTsuKAJATwCdKMW7+cJytbzjlVliodMZ0kCQcE7AsSaJt8ln+iNWJdZ+ZH97dZGonFoT7mvfLBIOffpFu+ekrA/3WqeTi220Up6Z3PwH39d7hjwP/voaMGxduYVRMB5UOzvnvBPMm+1WFx4qB8MlqfHxvvk5CChmIsNX1uUIPDJfDWTJzp1s9dFAyTU/JThqBYFKj2JfCq6jYTcmVQyNv41YnoeP2SaeqAHJk/nqaCKdzwsd5fbRTKMnjhY91/b80C8t7ZgBnq4Glw1xlvxdFTNwSRV3YIXlMm1qW8yfHUK3XcsDcfJFYnTkC2JFIUNF/XeEVGkEKDJSoPvVVTTmg79KUrjoa8jR/ArjMfChVhn2E8vnwS9ZoETLuo/U4gyRkc0vazJZJdwcg6BiGwKJpbqNzTj545CpcfO+gNn16+lRfMbY3DLMruZ+dBwVGCXCAe+PcI0pi2tJuPrCZd7xYBjInYrU0mRKyDapyogZnjpbNkmNCMZx6FwNVvYG+rxRb3FQxTg/SH+ON8xmRXjMxD2OXAX2EkUOXsXhhUIZrFpfgAMnpTTOl3MDcQuMmK8mnvHytNG3QqnnBRQRpjFUniKxvp/83Tj6nR14WhhH3doR0U8KQhAtWcneKUKCcafcMUQYJjfNpLHxR04A==
+ properties :
+  width : 1498
+  height : 605
+  widthClient : 1496
+  heightClient : 573
+ controls :
+  -
+    name : BTN_Valider
+    identifier : 0x29e8c1f933c01418
+    internal_properties : IQAAACAAAAAVSrFaFaxeWtoQoXm4QkyZCRgGW93PRT18DIfVNT+vNKXHY5O3/O1SDLhR9rgzgO4bmpMlImifcAPXQYnEXdBlDh5xIBG3CQrXdEggoH6HyYUfLzvVE2uH0Qjv5LE0Bu6gT/QYEyBhLRDj5QZTh9pV6ExZul+xwumf9ezkIRJVJJC6l4KVt6fKthygr68x9vLa8kkGRZtq91ruSq8fXy8mG//IMUdxuvZ/iNPerbtbvh5E8nuyjc5KEwkeJ4jDmFSAq27bckTyee1umBiGSNxgK0ZZ0CUFbIB1JtbryOAUhTR8vMxjXs6P9iKgxMKwng5e63IqEubu4QpbW/WWdS/dLcewP7tRldj8MjUFqdRKbO45/3k01LLlynVqS0w3fsOPKcpc4VyCK9cdGA+r3MiBowuXcCQPjtRXfsA7Dx+ykpZgbGqk/fG2Pgd8IncZZFuFRWtUL2K7QZsZrEfgmBzN67Bkx0WrtjSVO5eLsEGvPculH1Gd8b2qUBkwoaLGgbB2USPrIa6EVZWnIqGSDF1lDLDO0ZKLRr3qLU+G5dTRa0EswF18+PZEZf5rqOp/kLeFBqb9Siz0z1DW6A7Na3igpqBsBsh/cwYUglJS0dQ8keDkUacWkvhnzRKv1X/UOweZ3GHJVr69Ahz8pBnbOpULRJJOA/Ywh2AwmcyN4M0ulAXfphnTjWRzADnFyHNQiUfd0qESSwHMWIdVjezFKckth3pvKP3KY89S6tWpZrlTHV7Lf0n3MuHGQ2FFKvW6FW/Dx3vwx/B4ytO8bOrXSDnNkvWcn7xyLWVuTKLaanHblJ9yMJ5XktsYmo6t4CvqBUZu3oCJBttNb3e09B4WBoeqH6qTY7Gt+psxkdgUWkVJ/28A2eZQ6PcB24uGvdKIpNDcrCYnK6qG+X7c6rqRRHT8OVGp63zgyc5zFOowU0g2k8yHpBBTMhBKmxwU
+    properties :
+     x : 1400
+     y : 6
+     width : 80
+     height : 24
+     anchor : 4
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAADHcnM5DzcwzTInTFPVnGVrZZ2owaxs87zCtYSD6wIqhT2qFIkybmsOPXtZY2P18PwDwngP5VNMjpJ5fA0mqkjq8xfuCWX0Mqm99x7wSuIi/66U8o6FgV6c+gmbAA==
+        code : |1+
+         if SAI_Famille_de_bien="" then
+         	Warning("Saisissez une famille de bien")
+         	ReturnToCapture(SAI_Famille_de_bien)
+         	return 
+         END
+         
+         //if COMBO_IDDestination="" or COMBO_IDDestination=0 then
+         //	Warning("Sélectionnez une destination")
+         //	ReturnToCapture(COMBO_IDDestination)
+         //	return
+         //END
+         //
+         if SAI_Numlot="" then
+         	Warning("Saisissez un numéro de lot")
+         	ReturnToCapture(SAI_Numlot)
+         	return 
+         end
+         
+         
+         // Lecture des informations saisies
+         ecranversfichier()
+         
+         // Ajoute / Modifie l'enregistrement
+         Lot.Save()
+         
+         // Ferme la fenêtre
+         Ferme("",Vrai)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_Annuler
+    identifier : 0x29e8c1f933c11428
+    internal_properties : IQAAACAAAADYVi78a3pwsq4zMEmUUQZSEhvlu8TsCYdiosYK388/QrexzVNjQXojp8jVLLuMM1/n/RhxcYWFV1jLW12x9iQvH3PbW8IXxhazBlbsOTMUBQYYdgNfJ/891szehNJt0L2aiIjUCCQqNSupj/jAvZEK+EizBoQo/Frby7zTS69kmklselFtw94nQzB2JLp+ddCLHnXxDURwFyskqBA9IrcxkSv26Ii6B4kdTbtPjntmm4RN43DTBNleimAS//1pYGjv9gU6FKp9vTbX+AP6oNOecJGugusMmoOzFiUO+TdFdo0l0hCO7p2UOoAcDsgvg9PIAndGqiPJXUIMI3fNtMBiIPmUIrBrJli5uRpWk/+xyhro6iunVMn4bJfsqiYfG0mN49mdS6R4QibE5kqAw0cDnA51GLglA0ATFYXQhv2cxCrY9ZBhDE83MvRXjY17nGCp5SO3OFlBoUhO+e8lY0AVGPZflrwlu99ShimfwpBnwBuEQdfXfpt4kNawSAgHITEoGVjSMhOhgwu33R9SE2IytZr1JH9lHaX3iMG7R9I6QB2/dd2HuyE9N7X5XCZkTH+fhChA0fP+4Nb39xjsvK4DORlhcp2e3BCjw/yY03EtT/EXkhy9BeNl6kWGLkb7VzoQ0VhdomkVP6+FpurHOqgk8CNC4L/pmXg2tKSnwpace/0RV01kbKLOFQXoYgUo7QsYw7m6Ep9R9wkeWyUY/MErFTFd5KqwmKOnoBGao/sIIM3LcaITed5LcGmD8Cw000rNs5SrnwGGj53t6WCj86WlVY5+ejmSmoTi4iEP1EgrUT/4UpE++g2DQTvy6/ybqk3s2jtR3+fBGnXfpfva0scLaV4tsUBVZsavPCZJl/zR9LNkEUJrtFjlbITokEeAN5HW7gXAw+UZ9mjHB27OylM+9+E5UDjGamKj3AEZd0GZyOSMaa4pExn1ZroTf/NdtVG1QQ==
+    properties :
+     x : 1400
+     y : 36
+     width : 80
+     height : 24
+     anchor : 4
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 1
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Ferme la fenêtre
+         Ferme()
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : SC_Fiche
+    identifier : 0x29e8c1f933c21428
+    internal_properties : IQAAACAAAADO+zbpzUbIWDDlhp0JlZFACNEQy0vaZb62Rx6WecJ1Xm07oMCNJT9uqmlJmCWei1J7qQHmbyG5cJviGT9DcfHt+vhlVhs6bRwx+jsBgum6a9LpRzqDf7G6F3EGSpsatz2J+OXDpXoWEJdUWHrX9QE3QLz8gyo4BzG9rt6P+I/NKCGGC2VPxRzwT6Hd+HhbKncx0p3u8RzqgBtTWH9K6Jo/RN1w9bNYaml1yjKdxgGfr+6RcJZq5HY8ycCW/DuI4QeaM7xqK60FtVi+amLI85+Gqq4stCByrkKMOoJZWgJOLzo3FFCwSpmVbAt+6YZWK0VvEQMxoXcuFghaGSXC24OSlkL8KwukMm/Zd4XHq1PMnXm38KRLcYyztQfzYrzdZnUvey6rTTo+o9fyd76xBruOpDz8ZhVgBmF67Ur1kYN4U6SAfbf0cjMMqTkt3caoTpKeoA/j8+B1KBrsRiRC9sas2MzfKLiuy2r4xz4TaQOPXJnIPBnon6J9LnUifNhEjEhjrIJZOaiP7p13LUPSSuFfYKIYl10+cFr8NWuhOoRfWmmcfX00oQ0KN85+a9rVzKMkdt+B08rMp4s9VdfoyAHYqA4WcdACo1L6AOK4t2Wy8OGkPmVHmziHnsgk0I7oZkWqFMEHEAr9hbHm2q6cwi/bcMI6SJCaxEobe8/1RFmpED+Hqd4Gqrn4L08nzAAcmOQyfQBPzCnrenZgLN246N1o2hiAmxbAere+tE7r/oL/tTMii7fP1MxCNJrtmSGuGprrwmwhcrR1Qy4OqPT5R6xA+ILU82mII38QjZrjF+78/xkoPI2O3t3hICeoQmXyWV5jXgmhbXomZSfXLzUvfVxagRRIVg9HQ5LA4ZlzFxq/QA==
+    properties :
+     x : 6
+     y : 9
+     width : 1350
+     height : 552
+     anchor : 10
+     tab_order : 2
+    controls :
+     -
+       name : SAI_IDlot
+       identifier : 0x29e8c1f933f814b5
+       internal_properties : IQAAACAAAAAgfLU6ekDO1yjVHchOWHip/BXJ/3VRookkBIpo55Wz1vUe8589XQ8S4xvJlOZMOqo/JEazpCSIWvNkV5eHmUc0pBRTV5WkkunYdcpWFgCihhg9JKjkhSBOvHNP3CmOcYpWY3HYScOPpfX5mRm3gfDIksgJ6OHQ6U1BgUDXChOTgI+O83xsU95galjJJiahH0sNAbirPbXkzPejtSQcIKNPD0ecqIzKsuYIotBvvfyOJDSjP7G0IpFoe9QAHuJzsmRE4RguiustmgNO2Sa94Jen9Xhw+WCWZwgSuBk1Z/ERPNASh+oMQS3YlDfXArHfRSIrT5no8MdvhBRv0HShEWBuvmMMhh54STNF8MAoVhzrKz2V5AkYz32JG8Hk/LbvnezRq8Qa2qySK/diNXRsggrWgBLhkgZbdSDxDD2QTLPqZltNzTLMZeyBRwOYUAbBmKn4f2UwGT1yX9gSNYGpvgPKp7dYQpYm82fBek45lwfGETFFvnWM9rrEugF3JzzGXN8ofUvakK3TlbKMRk/2tXUhoAMMuU28fM/CMD2GkUPinmbvZq3xd/e8kFkEL7Y1I46fzw37TWLY7Ba333h5F/9bVUV3WWlakdDNWc4zcfD2hFqDZnXLA9FnaV5l2OVd2p2lqpGcvQ4DKHVV5rvI6NMiCn026pIaO8CDV+2JUlIGbsVEXZmXEDwzs+hf3tTm2Pc0k5oYBu2xIOxIevkOhu5AyalSV6Q1l4FPVkmkRP/vdBfw86vQdDIOAyCLS2j0nTHFk+uBaIQ0xeFOSMc8/JDT24jhEouiKj6U2KrkSXsUXAHUSxbH0MnWmLSn67oimV9qPRG3WJidIv9FVIg7/Iney+TZlVPrMo8X7O7KVx3ChKnLdxksyo1oxFkZw2+grUu28geXEnNE8r2gZBTI8ev8OkR+/LgZhVBC/iufR6edKANdjML8kqp89SmiNacAwI0RwMXKeDuOI/GBOZdD/LZGN1BE1VmMBM3kByUgM7uBB8lwr+pbLrqQ90cXOg0x5sOVmluzsKW95txWgtsmLGM+TJ4yuIhrako87l217Hd9onvVvDJ7WeeMhLKAbN/2tprmsZ74nhxZgN/LjoPvBkofHL94nQQIL74LK945N8VvwJQXYKzlV0grPyDRiuuaArcMRG7bRGbdLvhLATs0rfcKkXtgk+Uu05YrZSQCcdPPDxJCnWZG21wiLq/xkEaxr5ucm3Bx2qnelJCZcwPjWxqgFzaRyIeZhsRAi144YboydFdyXhLp5VgqzwnouarvTNluoYLFJP7J2cK3Crg/YXcgp2KbWhZ0bA8HYQG60La72cCj1WJkpttBB5ke1KOm6dZsv2J7pPeYhEXuuTtNQAjKCFCdMN8nCyLTBwNCfVebq7SBK1AZosVGTgdob3HCHmIFBY89x8GMp72F4tdPd1bgqRQJPE9wWOAz+BqXh1EG4T9KHoycboYHBQEZ
+       properties :
+        x : -1
+        y : -1
+        width : 252
+        height : 23
+        visible : 0
+        state : 1
+        caption :
+         fr-FR : IDlot
+        anchor : 8
+        data_binding : Lot.IDlot
+        accelerator_key : 65535
+        tab_order : 0
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : COMBO_IDTranche
+       identifier : 0x29e8c1f9341c14c4
+       internal_properties : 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
+       properties :
+        x : -1
+        y : 28
+        width : 392
+        height : 23
+        state : 4
+        caption :
+         fr-FR : Tranche
+        data_binding : Lot.IDTranche
+        accelerator_key : 65535
+        tab_order : 1
+       dropdown :
+        internal_properties : IQAAACAAAACwBb5/w8njBH8XaDCUjZ8ZHvFpVl71E8/K3egbjgaPFq7yQfMNiMV0g0kNNxnM+UBkf6h7lUdtP9hTvwanMbyF+Tk12qYfJFvUHYHmeNDDqUpSHrHAqzCajXfaqej8H01JCx8JrDOmRY4O9jVAz3N1qRUVBLq2irqpi5TUyR/lmOMYTBIOAr+Kbk3O+MKaZPqHNd+pYJak26Iep54jQi/YnhiLfExN0k2Vt79AL97CplnumD5/l+lmhrA0l9NYEyLDehSVLHQ7CoroMjbzfpgei1+dD5XLJIxyQgzQ5I3gpiq1fIqNz7SHGozyiSSqYXW0a5DqCtrfwLtNjemulDBKDIZjF/UILJV82jUTPsK6xz0VDWfO3vJajaLddHmCB+iL/3+rJD1EFq8EtaXuvM4YM0JdZzEPbU0d72cjf+GLb7hw1Be9CxI4ecXlJVxFrKTqvTwwM7LiRRpUzmtG1HYY8AaBhjUbFzYLEXhmNzCpQNaROJXDHxFeriey2F+1Ti4B+hhOmQckhTmnbLuUo/hW2UPOmGvRN6Wt28YjW+MadFjkOEnIBw9NrzHLKMHAGdTwyjfiTlzVBCaX7rllgauE985NBaAGyD0CoJb1cDd/58IQoUHRjRYixGDm224OmAVCpm8PA8XXmVC3JqbYDtROYEWZmZykZIOuPKrUWfFSLJqO9NaFcLdBDnttiCXzG31A17jHDqWv3lGMHrC4MzJLSi6bZQiuAvcIpnXwOKWJ5cO4s7Q1PC9zdexURwTynU2zHjIekKgnEc9h6mPZvz+FMhY2xsME3tdTEFfD1myoHiWuhJWgWCszZrAiYoEaRjTIxSwYrkKAxg7lAo87PmMu6/zGVF7qSIyhvQzYuQJbraw=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : COMBO_IDDestination
+       identifier : 0x29e8c1f9343214e4
+       internal_properties : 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
+       properties :
+        x : -1
+        y : 57
+        width : 392
+        height : 23
+        caption :
+         fr-FR : Destination
+        data_binding : Lot.IDDestination
+        accelerator_key : 65535
+        tab_order : 2
+       dropdown :
+        internal_properties : IQAAACAAAAAgGzXCMIKXfLQDTo1FboMbFGExVECt1l58LIv3wzEPZUQgPd90w+Jg5B+bdo6wpAD4D5zhOHLA7Nuy3xqSyk7XRIOYRGjxnxS/aX8JSRpa5ApGjxHXNXm/fIU02ZKs3GgJaLpUbsmA2qtLJdMIhLKJRfQcjpXFLIR70Xj2a3OvHH588sMp/DCe91RATZEInKtPVUG/4aFcUd6FSDMM3Bi6GfKdeX1OlbZSZ7J2/UGakmIBl+MRwAs1xRPZlbPKgrn3dVVgOMeTzfzIe85DpodCUfwhduZJa5Tq9sXsEr973kb7vwkrtkNiewYiLQJNzzRhYvIdnhCH+MA7SEyzY7lGIHfp8x/MH9yV3vk4WLCgTFlu+F9QlQ1NL3iuDVdnx7e3BVazmJXEMaybR7yoecoStmzZoDPR7JQZYqggSlegl+F29Wc4+v5VuSpzFIznBko+Icd2TBmSXDo4WxWv0owKTv44OGxM+aObXRkEZorTuorJp0U+VMU1XJNRziZfOHxrTEtiNoLyAIe10wFD82wea/O/xgic8ZRdb7uLUrtWTCzSeScnoNfUPfM+Mli4ZWAu4uIqNeXr3ZCtGXVUE13qOaDKbW+XjCZuQnupQWWdQUT+0GPGcKajgqyPYQnEbj+GBOJtCs5fTm6T82wLFDJYPr98y0t15kpspteU+PtMLgYWEWhkwTEQ9I+4RGhXO938dR+FUUoLkw3MCTKP5VzFet5SRR+nJnDs3qqUZ71NDVXOrDiGs2kKkfB+aDH18kgGADOZD5gARjYVRVJkFPkXoZkn8oT7Sbp8owH/ECeGPWcJMn2nkEY8iKiJPHWeQ09rmpGbSdgl4bG2QMck2M7gjXoXbFg5wPMo+OyT5VhAGCtB655JgzwX3Eg=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : SAI_Numlot
+       identifier : 0x29e8c1f9343414e4
+       internal_properties : IQAAACAAAADZrxjrIQCw6DHCH5mr5baivNhh2xEt/mCCz3HDP/APa6oYdBvtbz/0wiXoRiTVp2X/zSGa/DrB/ZlEZLOEsomD4CsDxEfCRR5wUw4zOR9WkfAdOHY6RtWOIG/bFo1iZpVfSUINjIpjJPzElkG/6dG02ZzmlG2wyy9PgeeuYrxvQKueAbGzvRiqMSBiJjZiyXweddy+Xo37YiKzJw0Wy1mupYKfXQ4g7X5/3W6a7J9HNLaW+qm1Jd0lHq74imd5ZN+ok3K6wPp0Cd/VTzW6gnNG7zHMriuMSFO0hQT/VDYfNDKt1qu+0bswoHdl6ANB0NLurxnb3lj99Uo3Scm67xq7jt0xpx7L4d7zQ8GGTmvqHOlbzmymKbEqbUfpX+uG7XCb5c39vMIawrUTgjVGQZJfBFc6uKRsHMn834ALLp8rCbzsDmmseHzJh9gkIEn8r/9GD93dl+dATH5Mb2ocrcIwzcMAPsRITUNGPaC+f3q4FpIiyC4EynHxoIXqEZm4KKjSMLRW+7x9X805zccoz+YVkVJyCJF5+ytFvQLKuVCHnFxfQ/5oxsedMOjkr+zCW0YQfJtw/pPmB0cP30uoWkxWwEuBf/J4JWlAbh3neFfQ3qP/cT7X/xj0QZN0dcwsJTLouekbigf3rXV84E0gre5MexTEnz3s4zEeqz9Z1hnJpqbSKnQeh1r/HVNI0F8nqwgCWjcZtDwJYsV0KOGj0Ul50tJPXi3vWLvQkfnTZbBHEdsOPvruwro/P74Z9CVDmc1vGGQROi6Wo55wBuDQYv/qclA5Yl35EduOviVn2epqqb1ZE+UcVRRp+FbP4oF/MPy22yLwHGmteFdjT+388tuzy8DYz1eAo+a1ng83Klpbm98SB7duIVowIPaAz+udi0CR9joDvDzKbqyQpgQiXwbO0A86TCKpwmc739RHMsyhALUvZYmMuefJYA+obqXVac08Jbj0864bZbwUVFYMQaGa3d/DF0+kZJKkKL5MZrsea/1aUxM8gAHoSGnWQMGoSt0YMxS90VnHAb0vX/RVZ4JDOijfY5PLa1Yl0u1636rAqtAqgoWyV3BhWXeh3y9FchvY9tvY3aSRecHHg3rIinOQH/wd5kXc9pd9SiR8F8pDSAA7Up5HUqutX1CDJoaFk2SWQEFJJYtQWqr5P0MNso6+44Tp4/2DRqaVOa4yDd/VUPLX5+/LOoL7YTZnprvwUjMvFsD2GwatL2MRJaXL1YPHBI4B5xwaxvlVtwVlU13ql79shiMzUACtJs0wyNKXpiWpsk4=
+       properties :
+        x : -1
+        y : 86
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Num lot
+        data_binding : Lot.Numlot
+        accelerator_key : 65535
+        tab_order : 8
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_LotAssocie
+       identifier : 0x29e8c1f9343614e4
+       internal_properties : IQAAACAAAAAfL5J5qvn46uE6YkgFSuulRamj/ZAQA3HdCQi1oyjUfGLbm+yBlWbY5GvWmR6Ca0ujfm86i53Yy1bLmGk8qUPBtop72Gu696jMoDfanQonRUN1IWrh3XUFq4iynFmjQ8nMCkv14sVdfhdKI8HH21D/TNKyoghOcPHC4vQ1FgkUYt04AtYgeNHE3br6ttZo2jriFtRJK658eXcXG3ZpDyCuqkRGtnl1UnmYX0Ry2tGGxH+HglLW0odC6LLQQCQp7fpEXz1TEqdHGaURYLr9n+Vjbl8sIKTsqmhJHfSt27dv1hYj8Iz0snV79XFC1VMzGy9lxVYBg2r3SWytaXax1rO2fIuZCl0INbtunEUJl7dkkoLBLKMsoW8FPm2lp8Bi4VKilJhoMGzXGNlRvJ/UwbkuRTUG3zjJiCEOOabTd1kbdknffvAIFbgVIsbHAE0VvUeVWWOeW8xU5ROlOHRjbUPZ9xEVmuxxT+QYDId9xLroOIDtV9x5O2LmBw37GQmyAmY9mRzLpr53LBhDnDLoY1fHvwvcL0cBc1KsVJg2kA9blLD85TI5qE7PkjlU+2PFlXFf+xLoaunoZdE6e8BjzuYwBgWkfd5lWvt5Dx3MLqGglxwuDm5fuTOVA1KXS/GNwj80ypXbHZsmdhBqEglPRyvEijGKcaICbr7lLYkTY48SQnsxKApThbl4YOWmSl6b/rD1FwvXcY7AjxwcpGN8BcIz3fdHrqA9BUp9L89PDjLqcXrDGPg19JnQdkTpOt6PGp94E2J5L8CP1g9OOL5hvMpiNZmJTkQX5PCJInsLPgonGbJU7cXHI4mI+dan9MxzlTLX+h44jTsmF3ipzRGr4hi7mE9qYao09JXS/qtxx5DeY36v17Nr8ZF1r9YOH7RxfPSMh2BVW5yNF5tYqD6VHRMOgRokWjthLfz+gRJVl6xkmmYKCb8D93JWd/NUXMzLQPNFMKjS2tKseHUmutrd7T7yvHDJySJ6y4eLuPIUgdu/N9axNycTOCKHWZPKtMaks5E3rFYxhiPgRHaJGzI6PZV7i0ftT3jtGAFKJh9oZqyHTl+r/G89jU0A2ltZDbQPVU01hQnCHshc9qQzA9y9OnJupAch1J5E887Ctmze/gTIDgEmpMhmrnSQ1CZDqL8zrLDjK7nPtv9bO8URAbvI2PHo9Efb6ZLxDbMoS34OFHEkREnk2Zcm4K1qmW6Ut7ToB9LF6nur+B/AvHEaNBnzmPvXdHMFeFyQdz6bLalDJhWhtTwtiDv4f+IdcbAhTxGZFFhTdvLF
+       properties :
+        x : -1
+        y : 115
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Lot associé
+        data_binding : Lot.LotAssocie
+        accelerator_key : 65535
+        tab_order : 9
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Commentaire
+       identifier : 0x29e8c1f9343c14e4
+       internal_properties : IQAAACAAAABl6V4VT4bQhUtRFVeoCIw+NnwUbkBQq5wZhKb0o/fKqfKvjY5Hut4qX9J3uZ9O8y3VwA8aCuxVXf8LiccRVe+XoxAGz1472BZU2Lr8gnHnU3Le0rfRrncDA6U1OU6V4VMN4F5efqcFg0HxmCIqltb6y5JQWutRujKb8Eiu5dYRBUtLQf2lCFyeUvq52BWtKXLgrvNMxlLjuEc7Ajq/x+Xy5GZZNhGQsTfosUWw3cMxOhse/KTAhaa2Q07jAgL/XyOSQxoFhCZTFJ+O410sw+IEve7sG/lpVM6ar5UeaNo8Py1w5gVurEwun8FCT97rip9vrSq+43o+SNxzeJk76ZujzmjZ4UwfQ0Pfp8pnoIouDzmQFvvd9oepd6I8SsUZa0bg3+/Qz7mH8lzfGn/36HyyEvM8VeReu2b5Jdi0qsm/irAN8OL9g4DOdUeaLRaOWBBz2JSabuc/bqWLxQNGAr2LGV3IuK1N+pchl5dxqzfTDNVTP+VGwznDBiuYWHmbvuq6Jx80FP3rVegHbWi18d4T3B9RNgAUhI7hhdau6AHNbxlHiH5pc30ouezZRk0gpQbnaB2z6+Mj0z6BSZaC0iwfV2Xp61alnRG+A9TykOcNk0MlOq0257yqzF1rEDXbqejLeWp/f0zKJP1oo75JkTAcsNb9cjipRmhmwyKcGTW7nOmKcxPdvrv4MwfNczrL2ai3hM5KZQ1gtaP0YViSw/k5P264PXyUY+IoW+gSrJiJ5Sjg9wmdSdNc/7DqFUbTo3H2ulcW5wUHkEbsW0VFzEM8OfzqDfAgory0MPyqZADul+C3cq51wu/kZAJY27rJwITdMQ81Kdzy5QcdXq69RKsbsE4rfgYTyFcT8Br2sYLN/6h4miA3IIPZ5kB9zLAJWSK0zqUQwePbL1a2G6+VuXZO7+M3vZPMz+ChVw18pwiX4pIf2GzvTtpAPuNPQbBLfXm/Y9GlfGM+DFwSiwu51ed0bkGARFwNo5lqqF+DneM0F2z+BhR9gZjHXtOV97iemiWRq9eWyvSkQm0HBgukJ4S3m4DkGjo2gHMpTqT7GL5WrMsCMZBVIg3K4cskRFzrRnnnLDozQPF8KGeTAM0bWKdeQojkBfRb37RnIks5lIrt5qWDgyl6pWgG/TQ0X/9fM2zFzEDUaABLbXR10pymxqzSssLQxF6ix3PvwXFrRgOPdi3paACgATae8AAvMw1gdNJTmkLCVSX3m056bNCBTHUBJ4DTfpy3RmTVYAKQiCe+RJxhGMu96Uc1Axd97nO1+LPHnXk2efYBJ80=
+       properties :
+        x : 909
+        y : 115
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Commentaire
+        anchor : 8
+        data_binding : Lot.Commentaire
+        accelerator_key : 65535
+        tab_order : 10
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Habitable
+       identifier : 0x29e8c1f9343e14f3
+       internal_properties : IQAAACAAAABi4elL2WmLPJ9YJjdYm48UuX3yb4+gGV9b5yr0NigSVfXRrut7s+9IuV8VVCYaDKLxlceq4/23yP88CuQIYdTjWPvl7Bx8e0jTfzu/LQa9loG+rCC0XAj6eQTEknffRahNTYg+CkWSAYo7qewfCAkapFoEJnwLCDNmGg96wbXPnXAG1gPCoalvyKuS/bNGrMA/Eb2IZqII9YEC96rH2rGt3XgMzUr4ggEgcLdFLoZb3OQsqRpDPbpDlV05/j/xgxV8mgwVeUTI7y7JN/BJMMgSVQbL/7dXDgTuAiAojwBDsXAa4qt46VSdgwqYz6fhbmG9kxZ3fQJqi19ZnuRrI73WmYXHmabOxeUNQUjbHkRZZHvC0lWqYNUrNiqGYES1+FyPpYjec/gNzygWL4oHiHEscOEDPYABDzlwhq+Lv7QV1h5o41SpFuUl7HEZw0oPHKFLHaTp0pCjP9H6Ye5Dmu0aEWCk5VNkqcMWM8kpw7WktTJBkRyXaPkO5op1c9fh/QApz2JExwN1yLNN3O6NYJ1aaob6DHPprpLN99b43OIdrNtgXVeh6JUm53bDlscQoTWNB8JCgOiijaljQ9KXgd59GvzKw/t+KJa8w009QwpeCa1BRNlJKyW/s202Ul1soUpXTtMvT6gSOysNPN1/TNkt9JOOPr88KCTNmqs3+jEDvfYOWAiS9ibdebcqbHFcW6sK+AlyP4ns58c9OkzlLIUOBpzkwC+Eujr21kC0/6JolVl03ohMNTDOfL8pP5d5Lq5DtdlGvGVDNqzKxNKbQ/CIgi1xwEDo5Agp5aYS769WWBt8K9YTy6qP5655qjwcWyXXbhWVS34MUAxk2CbM6Qpb/HYdIznqDQv3hIM+mzDMZDmifnkHPcsxxv1b0MoUJtu87XQCAwl0A3VQxoiPnI5I0sSGWqgKvMK9f0/qngNHH0NN5RsNxbRfhApM76CJ7YeKFEPoLtjzqZDlT1/dcFXGI5C93xjOl0GwJq2kh5vovGzPm3kPAN2hXToKYO5r1w041jn2XYsGSHRfJys2z12PNcz1iPwdFPCJasgWJUS3njXZF7Ru1tJanqVutLyyXGiOYuTXPrfQYHpecsNVX4f43UCosX5pVDuL+q17QBzqjk0HkwnfrEJKLPAv7w759W4JBQDtEGv6Lx4LdLiJTOooXLAwbN+H6+0MoDxn4VBFmsl5/fF3uixpTE3xZOxx91iYli0FXo7XJjoyVhx1RN1nFnzm3o+YK6LdyMGlzlygsSn+BhXD4Iazo8B9PdgztY2bCnL0D+ZV2J/K56/R6AAMOhcQBPp0fc41sdG9l/htwCewsvDtlBfUk4Dq0r4itTkOQM1ImwQ=
+       properties :
+        x : -1
+        y : 231
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Habitable
+        data_binding : Lot.SurfHabitable
+        accelerator_key : 65535
+        tab_order : 11
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Terrasse
+       identifier : 0x29e8c1f9344014f3
+       internal_properties : IQAAACAAAAALZFqkYhTZBzLcHGKsDme3dEfrD/7qux2jsl92VrQKTJpBIptmX1/wkf8gZX7fVbzRuPw/+2FxQxo/dpoMG0WMsb0oChy3vYBp7ST6D+kwvB+czTFN/Jph+pso0qqZcMMtLHRb0lHx8KSuwCysnrkttwr/2hgjTNlm1v+tSRWB/VEb3vU02rzrAs1sdz4YMyDTxcMS2oCTizNqNIJk/jPOUO8CQAg03izOlQseLR14rRqJDAZrdQTET1atfLOVVBC1LmOCMPAV0IWiKrS2OXRiPpH30O4FeZp5Q5AtG2TA6WRuOBZFpduZocWLBjMWVf/HcxPGOuafAZx1pTlAuG4ar/gfpCji6PBffICg5vCpBXcVkQwGUsObAxK8TlIwQi7jcgeTUb86SEXn2S3DotnrgfM7O+qyTpoojnvgB2xGhqqC3KXkPiYU2rVYLZ0ERcgwJ3V1Ek0hpQZW3R0xlsKsUMBcRZpcaNzAK3KrO/WOBLAWvxX5CEJM9bG5EBGQsmhuARK/nj0ou/9CtndX5Ymd4INkKyDtRPWLEwOcOPKmaXjM9RE9tZKa4+WcsOR1ImJxyka11JdqZaKIRb3XznCQilvENIN9w/P437RnCGauD//9FltFnEte+aIhRUN2Nzeno3iX59o7TWMFceT44JoSDzXC9SYSAqgOfyweitYNq/GbcVU91TCZFHA2qSAVA7hKk5kNVzM5ovZUHBooPZ9gN3g7Y8zha5yvLk/Bf/Ej0I1VE2MlKCmZIspXX3q8sZR3+gmJogm4A51E7tSGQmw8kKTjEhohX0w23gdHyEt0yOkBRZWXsQvsXXxJwRWeIkZwlTIhAq8mnQmCGb25WPGynM1xZfDshaxF+b7eSHewDHNv0ZtpaLqX4UZ/x8MPdRvKeC6GcfRNg/PUG8Y71xupjfWgbpBm2w+QBSF6Fe6GLsljA770+Jp1UcMTOdhfRxAsszt+cv/INOPU838aTH12CHK0PNCD9b2H6DfiLy0K9ATcqg/xlDHgHtAsOsmLjDxmfX8Vfm6qvOM7nDac7zIx0fU+iRz1Hvz7yN1o+IyUoy7WE2fsB/FLpSyCgJb3lpWQ/0GXdGDOZa6zjNGapdFz18tW6ct1X7rlUx4wi3gJ5Mp7bFddaF7L28wSKIqzAE+/tW+cFx7AXatVGYgTzaKrOiXqLaIKC0ia1R8oyodBNb6XX6FRZUM5Dj4FU2w5S6XKYHlPyxz6fKYNvbYZkpQagp9FJ0bKhz9oZJrgx+hkmK9Z26iYVk8uR4oOyO4ea0z7uxKxVAc1tmqyF6ho7GAuYrPtEjhG6SHPJs7L
+       properties :
+        x : -1
+        y : 260
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Terrasse
+        data_binding : Lot.SurfTerrasse
+        accelerator_key : 65535
+        tab_order : 12
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Garage
+       identifier : 0x29e8c1f9344214f3
+       internal_properties : IQAAACAAAADaHR1rOc0N/Iu1+7XfAY5268wmWNUhKFKYe/IJ8c9tL6UCrbhB+piN0jyHHLUGOEewoce0EkCOkPeMrVWffvzj9PZnc3/qfuGa8reRHpibJ7KRMELvz+9kL8DcvDqJqm07Uiq7NB+10CqoRLZMdsOPZWB9qh4JeBGIrL/jSR2DZ1fZxK0uTGRnjBMwiQYwnZIZsw2mYJozx2nMMPB0VtmketGgKAJmjtD4i7esKZkSV1xTtto196ToVXhlLjMt5gp7/B2mNnqFfCsczrK++aKAhEf5NKRfWe7/7fjLP2jqc56AXk6LXzNFT2+nHD8yM1WpVR26FNDX4VYTLZuQqOyoDYbZeNbcEBxB2nB+6vQjV5mvrzT8MHcvFZjcEDbcGHTlBKEP6/ka5C9NpacPvus9N7kpEzyU5hq6zJ/2uzB8PNRkEqWe0D58AE9wb7F4456GHU/5lMPFGagc9T/Z/mCK8qo67dS+GDAKUR4FQ22ANhb8cSkb7v7w2zNRPqEQuJaAW1RjRC84a3XEBj1b+XtXqr3Oj1ab0JnZ7ReGHBYAe66iL+UHh1IiZcMQDsx9JHQj3KSlYlEqfcDqhat/JhLqtL3W6KXzN9NOeVxtfAqcfcUzxPP7srdinww1l/dK9X2Z3S4HKcAXYWGncZow6L3vKhCrkm2TfzeTDNF/yZfQ4ARGJg6QgtnA9bnz+neu7qVJgo5m8liyzSNJ1Zfj8mZpXgdolLf29BesU1ziRjpelRCkSJToZYoIq3tAFBUR4L1uGRL2SVp1Tq5dow0dq4sVq3fMP6mSzOsT6xicG4i3lUTcBmq2WphbRo2C5lBDlQOvHCcyvbwXjD6/Hv642Xx3c3hODvuZ1l+KvvPnt5iHbWKigmCQAV86Wh+IFBYsVHRFZ7svHPnWevhp/IuOZPqSNPSdV4urxGYxvhZj3DfN90DOWO8nTeM86mwMxmO07kH/hhgX1eQJ96wdlOz1cWRfw+HFCee0yqCk3SDfisL96Rv3T+gUqTqbwzVZi1iMgz25MAiy1deXu+DIeSeDiKmiUGATgvfaD49M2eZ1w0FP4B1JBGzTYGbumnEbDVmEcTLveiKUU4ELADckfQa1ujjUFrarYq6C+OWuHB8Fhs2wzbWOHcTEAfOu/L03CYkkl6DO5DhhPn8NKOgaSh3WGs0YCWwrYpkboM+HqnBdLaSYjunauuZ+IsqJVAybG8orT6EG7CcX9WpC1PTT+3YfDBBOFtvvq+Rsu5M6vlwc2XbEOL8l9YyeSJuafUB49NA8U6zL4+xNUjnJ2vBQ8fSaynD+EivfFp6PsmgG7QWc
+       properties :
+        x : -1
+        y : 289
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Garage
+        data_binding : Lot.SurfGarage
+        accelerator_key : 65535
+        tab_order : 13
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Cave
+       identifier : 0x29e8c1f9344414f3
+       internal_properties : IQAAACAAAABKre37SX2dbHslSyVvcR6Gm5x2qCWReMII60L5wX89f1XS/chR6ui9wiyXDEX2yNcgMVdEovAeAGd8PcUv7owzpEa3w09ajlHKosdBLoir96KhAFIyb84kF7gkRLpJyoXrKnLzfAet0Cq4VEZEfutvjXBNSr7Z+OkwtDdbOZ0DHzdR/PXGtMxnPOMg+a64JSIRQw1GkJqzfwF0WIhk5rkM+kk48JpeJgCou0csweG65yQDZlqVF3SAnTCN9hO9xkJ75CXO3nJtLIus7pLWkZrgnKf5tDRPuSZnpbCjr3haax7I1rZjR6vFr7+3HMcqW0WxRS0aBJAHSa6bdaOQ6MwAHb6R8H6UWBzxqjBeEkxr9/GP/2TcwCdXbWDECJZ8GOx1LKk3w+EyJD89xRcnxiN9f/n5M7xEdoIyFHc++/DMtESc+h3W6MYssH8QX2kwK56uvU/pJOMFceA0jSepfvCS4uIypQwmQFD6IX6FKwX4pl4swdk7zj5YMwsZNjFw6J5QE1xLrJdQu+UU5u1zQZMHQh2O7+Y7sHFBVT+OTGaQE/4KB92vP7qytUNA/pRVzBQrHNQlkpGKZTiizTOv9lIy5LVuEG3b7yMeWaxtdHIkDb0DdIOrYveK92TN/yeqBcUJNdZP8Xif8ZG3sVp4YPmzbtTP5vEPA1t/UH3LfUOsxGgKerIETr0UEc1fhtvKOmkN5tK6ZvR2Yb9tMaPXbuItQivsKPtymKs4t4he2hYKOZRYrNi8Ud7Ml0/cIHk9zLHC/aZq7YapAhrRL1mhNwdZPzsQc23eIL8v72QIr/TDWbiweu6KRiyPsiEuMuTfYUdTkBsW8biLIJozSlp8lSird0zy4m+12gNmwo8Tu2RDoWZmVgQEjVM+1lNkIBpYoMjpK/9DEBW6XoQNCJeS4BbmmKixu3+3GNqtMqLPoPP5m8RSjAP76ffw1gCoYsfA2uXDGix7qYCtO3ghkEgp3eAjh5VZ/RtwjsQQcUyb7v7JPV+rY8xYZY6/v+k1JxxYr6G9hFw2uSPLbyyMlfN3tPW25NR3NntW49MIvcJhl22rtJGN2BCXHPpiBjVX2Q3wjYZj7haoR52ftGPoudK5BnTY+poPlnLOvMnK4GvBenl8IRniQTi4HTdyOFFjJU3gU9QCmPwFossBDATulvmK1omMjeCv5h2XNBPTfkyZYZBE8p3eTlrKpeVZZByrC/obX7E2nFdnpbqSpIQjSybPfKDehktfO1T8SyOKTuyMSeZUSK8V5ZyOWKuqTZDIpIBso3w7U1zdwokZqoCgQaRKOoCOgptPpg4fQviWfZUM
+       properties :
+        x : -1
+        y : 318
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Cave
+        data_binding : Lot.SurfCave
+        accelerator_key : 65535
+        tab_order : 14
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Balcon
+       identifier : 0x29e8c1f934461503
+       internal_properties : IQAAACAAAADqzU2baZ19zJtF60WP0b4m+3wWiAXxGGLoS6JZoZ+d33VyXWhxCkgdYsw3rGXW6PcAkfekAlC+oMdcnSWPjmwTRGaX4+967rFqwmfhzmhLF4IBoLI4T2GerNEMphbVyINh4PS3OkXhXACiLOhAuoGNS24PdljHNN16cpuZxYE5VYXnVmFMjryHVpkoQ9p0W7iH0TP2okzr58/eCE5YwuuOHHPiFMAgTpAqOcdSuYmgFR4FXErLqdS4E0IRONfBRDj5KjuOELQ1rFHmNhCqNdyqclVf1MZxgT7VpzSBf2jYYWC6qCoFmZOdvVkHMt/qFf+7x5OaimoPjRjpoaW8xLaKM5wviDgWeNxzKBx8sqT5zbsJsYhuhgOvd16QEq5sKiZ/dseHYaOyjKHLPTnPvtnb9W/zp0L+lrY8iv+kU6gGDm6G7DmMIoaI1smkURmY1RDMk1XxcsHZ2VqygUmdyip85CyEoSIYOCicz543X2kGdFTqX2GxRLqQUXXtRL0EQsCqrcL7NtGAN+Mu8mPj4Ymd7Icc52jx3GGH18847I6WCUS4TeUdqdoGjxkonLjJUlpdrm5R9MsqCT5ckTmDmqjwLjdUCAPRc/80MyhLxPIuD5NZbsfdEGsKhfa16W8Spw/L75hDP16jeU8JdUC0VHQoBV/c9xR0fMLsnT4IsCC/Eaf9M39LDwrT2r5Ic85HTQY4HXMvBU1DvFwCHlSmrzm+pTqV5SILlVZtJLmrLSMF9pMf5R0zmlNTaKCRaYA2Oxo9HJNb0NvizdMy8NaERG7Cti4dZMhzOUakTPlRlp2evi97L4elq5V2oyLTC3MgvOT+N0wDAGlIT3dos3d3isOAyt+LR7YuX/Zr73hALpGCKvGJE9UXunz5B3RhYZmp38moGkiIl45XncG6tcgh8XVHS/ci6O4AHfG2E/NkExDY9B/l/bBaUoR/p7kNC5aRkeYCpd3oGBHaxnEqrRnYnrd0xlwWpj7dXxetBqkE1RckmgqGXNkP7pNCvOY2BJdNRjokf8FfJIA83sHpDqAi6cyHpy9g05o/yDapXqcKhg5+ibTYTamiUTsl2wqUityxQANe6ROhUoKI/7Sh3utQ7wtxJbWwC6lXYUzLQXCaMSLbOtB9jrHrInjFwcrEutj1qq1Nd6HWvfAKN/G7o9LBv7R52Pc0b8B0lfJ4s7G6YJGrY8yx4S89ayM5BHwL65p7/9HWPPfHRdqyRGRDa8avnIA+Zqs/27Rcq4MqrkxsacZ0aE+1Bfwu+EvKrTBoxOAMA9ybM7x9Imn5iqCAoQTqmiAuIjvvBq6/4hj2HTWs
+       properties :
+        x : -1
+        y : 347
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Balcon
+        data_binding : Lot.SurfBalcon
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Loggias
+       identifier : 0x29e8c1f934481503
+       internal_properties : IQAAACAAAACC9dUz8QXVtFONQx03KWZeg/SOEJ1p4BpQo4pBuYeVJ616paBZ8uCF2jTvBE2OsM8oKa8smsgGGG90Jc0n1oQ7nI7fG/dixpkCah95dqDzj8q5+Bqqx2PGLEF81hZVOCPBwCTH2oUxPFBi7EhQqqH9+/6vdkj3tK06wqspZWFJdcUnxrHsjsxnxhlIA6qku+jXAXNWEvwrNy/OmN7YApsu3HOyJGAg3rCaeUcyyXkg5a61nArbeTToM9KhSFeB9Hg56ss+UJQlLCHmNnCaBRyaouXftDZhgY619+Qx38iIIWC6OJolmWO9jXkn8g96dW+rF5O6ulpP3fh5UVWc5Kaqc9w/OLh26FwDiBwcYvQZvWtZkUg+1qOfl+4AAq5sGiZ/9hfXgeNCrNELfdnfrtlLpT+zR9IO9iZ82s/0c4gWji5GvAls4hZoZkkkcUkoteAcgxWRQpG5yZriUZm96pq8RIw0keK46OiMz363D7lGhMQ6n0Eh9HpgccVd9L0EUgAKzdLrNrEwt3OOcgMTsakN/Le8R9jh3LGHR7+obM5GSaRYXdWdSYqGP5kIHMg5copNPg4xBFtK+T4sYcmDmriQDpfE2APxoz9ks4iL9MLOn6PJbgcNgCsaRSYl2c/yN2+rT2izPz5TuT/p9SCkZGwgbddEf3yMBFr0ZWYw+Ph3Sa81Gwdz57Ir4uZwu/bfxf4AdduXzYVrdAQKBrwuB1GWzZLdzWoDnU4VjOEztTtdTtv3TaUbMlursIiZMajuk7IFFDsjOHOKZTta+L7s/Mba/salzFDroT6sVIEZvvU2Fvdzty9Ngz2OC4pbs/s4lDxm7xQrKAHQ51+QW59/4lsYEpfT7z7mp67Tt4CoVuk6otmB+/3/kgQRb/zp6WFhtyGwEjCwn0afVQminRBpKU2fs28q0Da4xWm+O7usu8iwDOfd5bhiCox3LyG1E75JaT6KfYWQYMkC/jlyFQEg1u8szpRejkbV549VLrGs/c/88rJ+ZCG3xtsaxA6+DP9FvvIst4kHzJhk9qkx1ogqYUQ/T2eIOwKXEI5xZq8SbgYWYdyw9XFK6eO9ozKc8kQp2JvGYbspGvpw9zxJRhO4BwMp7e34s/EPaUTz6XjCWZpTcjg1FjmzGiB9iVKsoiANouV1z6neBahS7zlj67qpNywxIA9ctyiMHUoAm7lCKEkDe1RpqdcdDU3BnMTDMyLDN4luVJ+vbfLKXEx7Ex7HdKjmjlNXM2zkMwuiVuSUUe5MQKcN7YSWUKOidUhw/NgEC+SDG5QVmvGBEjjoGYxy4ljmepO3ztZXerBetV1E
+       properties :
+        x : -1
+        y : 376
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Loggias
+        data_binding : Lot.SurfLoggias
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Remise
+       identifier : 0x29e8c1f9344a1503
+       internal_properties : IQAAACAAAAAZWlyqfIxMO8h2OHQcRjWtckVZv8iAT/F51FvwyggkdlzLZH/obXPoD/HQz+JTb3aPDnYjhcsBG2AB1tAY/2dmPyuqpq6FWUw3ByAk9yFyDkk+Y3Hjiiwpmcb4oBZtSk1v9sLX1JPdBJ5UOIIw8lMXGaSt7m5NKK2UAAu3NZETP6s9lNGesCSzmLesderk7Vodx+W6AL4LM3XgJEyo8ikMHjX4zKq6pnTUf+OoFZ0axzhnvib9+5Ss8RyB8iexRvJXoPVaVvZ1ICewSo7y1TLAuAthwHzLSUr7QQyfo2ziyzJsHgrrS4vBMxurENOeU8Xl2UU+PDxH1XJnCY98hPzwqerxLL7w6GD9HjxiFkhTR23jr7gE3O8Loawg9PqowFRJkHnbk11qyCthQdPDomPF6w0Bd+w4hq4GYCNqvzR8bPh40mm2bPbYrLMcqwWUM2Z6IbeFtJ89nZzYUfMd8mCK7q4KIfSqYGS+rUrhFwHQFiKowY3jCv60Z1f1ss306N68r/x/JKOA5wlgsmFvrTOnZgHmKy7vmEW9meOaoAIYywJGR6lX4+r+8WdsepjpzEyXcHwBcl2yiVRG+a/jclJyiEk2RIV/ryfavSCh4N5MJdmfrAcb1r9mE8jJY+OGNR11ybajobxXZV2rTY785L/1IAqtnGvV2bEBkivJPzGqPgKQeFhOzMsSG3+NPHWg+LPXTKhYAFKsN0H3dwHJHLjHfHHK3h0QjlES0Z58/PQgm7Yueo4GB7w6gUHK3tNTKhNE0wzofzR3QFyDrQfzRX3LARmO+UfE9uWBcaIOkZKh+5rmIEwU/OLF5LO8EGatL5FNrlkM60axJoRNoHA2W/a1MUrw2EGb2GEATMUx3XKx04gkPMImqwlkiNWCJkyW7tJjsfVh8mMAFEZXjgUEnsQQItaHeZkdhkjfpEBlMvGXPeZwGol9d60mGCLmQIGWmCcV6OI5C6ZjYdITjq6r2/49MUMPS4WWFEqSO0KxWGRnX2G5KeoKs7QFcYM7nVae5WNvOiL0y5nxdaZWS3Ex6stAPgLNZDWcqRnax8h/8bPhtpODxjZ5elA4KIdVD6fGs/C9dET+2QNl2l06twDrRELqzCidfET8emdUkonfnFcqizPI344yW13IQktZI+9O2V4cRnKDDKlHgjbQhEfcFM8WZ26FpJ9d+lkVcPp3+/bCtB+sBCyCLuB0QztKtKNCtgqRd7qEmo1vg6cGrrukl4/PmWZiOGnnMAapLcvt6kX37fLQKNlD4zAxxAe/rYlzmnUySkvus5gqvZe3aH1jEau7UeoeV1/O8yvFLMTd
+       properties :
+        x : -1
+        y : 405
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Remise
+        data_binding : Lot.SurfRemise
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Jardin
+       identifier : 0x29e8c1f9344c1503
+       internal_properties : IQAAACAAAABhUvQS1GT0UzBuIHwUzs01Kg1htzCIR/lxPNNoUmBMDkQjHEfgZXvgd8k4t1r7x55ndv67LXOZg9hpDqhgF09+ZwNCjqa9oUQ/n8hML4mq9qGma0nFEt5pmUZ4YFYtik3vNkKXFNMdBN6UeIKw8lNX2aRt7u5NKG0UAIv3dVFTPyt9FBFecGSz2Hfs9Wpk7ZrdxyU6gL4L83XgJAzoMukMnvV4DOp65vSUP6MoFR2ah/jnfib9+5RscZwBMufxBnLXYHUalja1IOdwio5y1TIAeIshQHzLyYp7wQzfYywiy7KsHkori0tBc1trENMeUwUl2YW+PLxHlfJnCU88xLzwKSpxbH4wqOC93vzilkhTBy3j77gE3O/LIaygtLpoANRJ0Hkb050qyGuhgVPDouOFq41Bd2y4Bm6G4KMqf/S8bHg40qn2rLZY7HNcqwUUMyY6IXcFNJ893RzY0bNdMiAK7u4K4bTqIGT+bQrhl4FQVmKoAY1jiv70Z9f18g20qN487/y/5ONAZ0mgcuFvLTPnpgGmq65vmIW9mWNaYMLYywKGR+kXoyr+saes+phpzAxX8LwBcl2yydRG+W+jspJyCIk2BEU/7ycafWAhYF5MZZkf7AcbVr8mE0hJIyPGdR31ibbjYfwX5Z1rDQ785J8VgKpNfMt1edHh8supH9EK3uKwGDiu7Guye18tnNXA2NO3bMi4YPJMV6HXl+EpvBjnXBFqvn0wrnHyMb5c3BQAO5ZOmu5mp1xaYaFqPrPzirMkc6xI39SXYDxjTWdTZV1rYbmu2SdklgVh0UJu8bKBm3qGQKx0nALlRJNc8EZNjzGtTnlsy+ZRRuStwNCWe9bVEeoQOCG7+AFgrOWRPZKRc+jE3KKGS6mE6DWiBqw2TnLD0ZXBUoMgNKY3LuVkviSwAnanWXm9Jui/BOBFEhH33UaQOundl83GeIIGIOE2eMd1CAIZ60YDgbJzLg6L+97dkeMvq2U2NGrym2KRuIRH/0FZScpqU1SlUWNb/Ta+xYNPWsJUqzkRFYa2a9ERCitgniJtxJU8yTm6J+jfUVNB1vOjZpbZGvBYCOf1b4fmk5CdlOReuSOF+r2a1+BLZKKKrMi9XKScGoc08qm/fHcKq5Po/+6Se33oIqt5g89uOX585hJjbMlnopYwJKe8NC82x44lBP/9Gnn1UJpX25aiVP9MpIxiwPpsSzOyDPsaXrI5n1J8kpV3i7/uhuOMv+en8T5KwNF/yJ4xpbPFgt1fVVq4APE76zg53O+XlbFbsg2qwjP2u5AitZ+PsDXbiTPDWfIWbzc2W5N9lLwl
+       properties :
+        x : -1
+        y : 434
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Jardin
+        data_binding : Lot.SurfJardin
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Terrain
+       identifier : 0x29e8c1f9344e1512
+       internal_properties : IQAAACAAAAA5erzKnKysG+iWWBQ8JlVN0iX5H6hg7xFZtLtQqqgEVvzrxB+IjdPILxHw7wKzD5ZvbpaD5auhu8BhNjD4n8fG38sKRs4lOaxXJ0DElwESrikeg9G6OqoP+hu81tZVOGNBwKRH+qWxnLCCLIhQ6mE9+z7v9igX9E2aoitpJSEJdYXnRrEMroxH5vmIwyrk+6gXwfMWslxr1w/uWJ5YwtsuXLMyZAAA3lA62cfySbng5S513Eq7GXSI03KhiNcB9Di5Kgs+sHTljEHG9jDaBRxa4qXfNFbBgS6VF2SxnwhIoaD6eJpFuWMd7dkn8k86te8rF5P62rrPvVgZ0dVcpGbqs5z/+FiWKPzjKJyc4vQZfeuZkYgeNuN/9w4Awu7sGua/NpdXYYOCzPHr/VmfbhlLJX+zBzJudkac+s/0swgWTi7GPIkMAlZIRumkMYmotaAcg5WRovE5KfoCEdk9qtq8RMy0kcIYqAhsL/43T3kGxET6X8HBlPoAkeWd9P1EEkCKDRIrFlFwF1MuMsNTMSkN/Pc8RzgB3FEnJ7+orA4GySSYndX96Uomn3kI3Mh5MsrN/g7xJDvK2Z5M4UkDGjhQjlfEmONRY99EE8hLNMLOHyMJbkdtoCv6pUblmQ8ydy+rDyizH96TmV9JtaDk5LzwPcfUj0z8VAokdXaA6GiHGf+l69cDV0KbEnbAyyYPFY4QJSvnXfV7ZLSa1syeN6FmnYLtHfpz7X5FnDHDZWutXivnnTVr4uvbYJipAdheIwJVBItzyCPa1avqyM7cbFZqTrZ1nGCbMa7cJNGpbiUGZoejR/9dsw0++9orwyvoZAw232R7uPFgV8+gK6+vUuuo4oejv05Wd57DRxC4htnKMqlxiw1PglTBX4x5+VERB/HAwoDAb7ZvhflyrWCZmd3vQx+6oEaolVmuS4v8q/iAXLdNdcgyepwnH/HFYy75OQ5abZWgMHkSrunC5VHQBj+8XsSuHhYFdz8FvsE8LT8MgoJuNPFHtuvKtF4O3O91joK859lXXEh0phnBJlja0dRP35dYy9IHIP7hNv8iXrbmcSwgBQGaGfNtE8IsQnSZaOuWUQu5amrAp2xZFqNod5P5PV3IQ8G/ObRjuYjSiUojQshl5olDSrDtuSK8shA98rUFf7nu1Vhin2lz+4pZ5/zBML/sx3i87bow6wkSWLmTS+SZcaPD5ZfU45sqlEOi1iqxF9rkOi0PIwemzlsEN28veUZC2MlHkOZJjavNiqUXjRLwyLljg9BRJKffTWmT+tWSKqsOk/iKHTcXyN2D8UvbcYq+N3/uE8ulTOT9
+       properties :
+        x : -1
+        y : 463
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Terrain
+        data_binding : Lot.SurfTerrain
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Num_étage
+       identifier : 0x29e8c1f934501512
+       internal_properties : IQAAACAAAABJv6L7ZYTRA/Ph8fNr6WrQLenYREKPbEHtps56CxAdxMsdwUiILRz7ys6t//ehkiRLRSq9mNwUQXEdnhxqBNZ/WFzjLXdfqNAd0UTiziZkPFbYo3gHzcubCKmXiLY3tNoIHvDB46AbcF2WsWTxHcXfgcGAMJ+nSI0OiJxUcNvEwLyzbDiUSvataosYkOWwT7XhLecTy+wXdjyyOsCIol+PBm7330ZNXhGZhL2Xr6L2iCnFLC7Zk3kWYDWonxr6zUCaSEMATEI32BTlCOXsclWlZjgmlO6+WN/eFu9je0O4LoI639CE11MiV86IDCw9K7v0Q6lg+WTlZgrlkX5N3FTac09SrLVzOB74dwpWzF/KBKw/oFdGSYBDg9/Cew/KGPvWDkh7Ils2VS4R3/7vCFlsLMrgPBgZlRK/6MpCjOstbNj2XAWhin1HH9BEgzbP3f2bfUbjqOy5OxHLD2QgXhfAiG1tjJ3nes52WgFIOxFnD/vbO1t5k6JrzWafhkrDoBOT7SRVfTAYgNm1TWuaeyFP/ss/NaqBF9U+caOcixevHLd6q2Q4VB9zPxPqTK/McBo/Blh6Bou8ZlbBy3eZcTOcEFF3HbxsVYp7pkt5YcWSreVHwidq+dYG+gZBbKt8+d06rXL42d7pNM18cj2rJU2ed8kI0/nkKfGEZEAYH6S89T8dIWeOG5kQCm/AyVFBzqQqJ2N3HplgS2Y1IqpBMxA2AZrlDdc7dil9G1OxvgW0yFmdS+fsiMy6vh/dsV1YvoA3ftdbGSNn4NEhzPi9iMEufoKxPIdldCPWlbH96acHxgsXe+0iV0yfkRcl88pKeT6EmTzJkXF/BKNVVZcmyOK6KJFbF99Sogu1op4uob9fJhG1g236dLOOj/v7mahdJvP20JQmWhz6juFJ1QCM9egVdYmURH/UsBJasGHY3KrDgrkHlyyNggX+m0xd8c0pjHpqRQsCtwvjISOdwQsdRpi60IroKK8Jdiz7Rbd++s9f8ASM0nPidHTV+qU0JkCFaYBeBccfY+wL3yGIvvw39VV3+49gNY+dnU3vNY8ewy7J/ZTIrz8Pfw5mjb3OuHGL6wf+Ne2lHRKtcoRaZFtX95bVbQEul/ad/usFLHDq1oyCSoxFyKnAsAsG6TOe8ieZm0PXrdXmGPzFYPMERRiyAWVJJLtiWW029tUgTOkYaeVMIzBF4Sm6F7h6yqPrmSX/gnfQMz/+s/sTHKLOKzM90EPLlMihF+HQ9WjoVJqgEfhh8Fa7lRbO+6HMc128e8x5RL+Zor4=
+       properties :
+        x : 455
+        y : 28
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Num étage
+        data_binding : Lot.NumEtage
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Exposition
+       identifier : 0x29e8c1f934521512
+       internal_properties : IQAAACAAAADlad6VzwZQBcvRldcoiAy+tvyU7sDQKxyZBCZ0I3dKKXIvDQ7HOl6q31L3OR/Oc61VQI+aimzV3X+LCUeR1W+/86CWD05rWMa0yPqMwrGXI3JechE1jifj8yXF+b5lYfO98K5eznflM+EBGJLq1iaqizJQ6qtxSjKLkBhu1WbRJVu78d01uNzu8gqZaPWNGeLAjhPcxlJzWFdb8poPN8UyNBbJduHAsQdIIWWAvaPBKnue3JTApbZ2My7zAjKPH+MCc0qlFPbzxL/eow3sQ3KUnS5sK/nJhG5qL6XeWGq8v90g1gUeHEw+/xFin37LGu+PLaou41ru6GzzaHkLWXsjvpgJYXzP45Pfd4oX4Ao+/zmQ1qs9FldpR2Js6hVJiwbwT/+wvwmnopxPeo+XiMxC0rM8RSSey0bpBei0Wpn/KqCdIGINs6BedZe6/XZuyGAzGPQqbofvrpWLtSMWch2Lya242J1dOucBR/cBy9eD3LUzvxXmo0kjNovI+IlL3koKl+80RM3LRUjXbdg18U5jPN9xJkB0VI5xJaYuGNFN72lXeP65Q73YGXw51q2ANTaHCB3Dq6OTU25BGVayouw/R3X5S8YVXWH+E7SCMMddo0Ol+h22x+xqHH270KWrCQg7KZrfd9SCDOWAO9ahWdikOP6VehARPhAO27o08d0j5HFSC/u15hMAG/8lKzIzIZCfTAbS3RU4PetM2dBKS0EBZzawpRQ8+8oQU+BqxOAxbbCI79G18csEhwgizf6baxkeog8e/61fWK6E8/39NMtEwWQCNcgImqRciLTCfOiWXygfqhYtiufsTFqQ81IRKOxFecedoaRKDS/1FsaVbJODGDbDxp67YD/bKDLuqWoVx7DAEkgPCHshLvi1hKjRYYp89p2YWQsz9z7OkwctQZ52tyuPJSt0B0iJT+W0n5AfihpH8LSnFtIIhptneeizhQEny0kNNCvWtOTKQ0PxXS+cFuk4jBTVG+HyINcbdSvcv5RG3tyVKdCvJuut73AmIi2ZE49eArycCvV/fuN876zfQ+icopIeOFsxphxz0AbeNBPqKdgtimVSiYN8PFQTjkHPFBJ7+LlUsC9LOOVzwM8G6pD87Szjl7wPegNR7FIVji0LG5HyrUAOpWyMF7dnO3TtNHhc4AhDdVxNyvT+jtQaesooDOZab4uHCVlzTrtHTiUh0DioOb5W6ICvs43g9FLTGsJC1aV3G8767FABzPWBpwBT/hw3xuRV4IIQCKc+xBzhmEs9ace1g5f9bvM1eDNHHfm2+XaBp00=
+       properties :
+        x : 455
+        y : 57
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Exposition
+        data_binding : Lot.Exposition
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Num_parcelle
+       identifier : 0x29e8c1f934541512
+       internal_properties : IQAAACAAAAB6zFHEHue8Lsyc7J4SwNEJ9j6XkX/aPyzOxSFZdjOwiSDeDAmxZCsiaynMkpaA8U3calHa7fMroE48fWLJBwGC0RsoyNbOwTOiQvNjRTVDZ+enYNNGXCQKuepziI6X0BIYwtCVsxAHlF2yFQyppXEvqQVAZK+XXDHONMAUuCsw4GSHNNzE2goBSqfkwF1AS83RgffXM7wL4oxOHiioQpMXBsJ/s/69wnWBKImfB5IKGDlxvJLhU3Va+NnUd+LqUUgaxJtsZKqLdHTxjD0USjk1XiQmWOaWpNseYgvbM9N8PmqWxxQs7z+Gv0IMjLTlR+tMT8mk0aS50tqxLR6VjCCqo0syCF2DJHpQe6bWfB+G9PzzqDuGeQRXYytmm68y/JOGYjA38qvyiR7NM7Zf4MXEnHZAwIAByU5/VN6aTHPpHJA6PJlpgrkzL/zIQ3bf6RUTqcaP2AS9v8FHQyRgntN4GBl1ePW3HuJeTg24Q0Gzt5OHOydBk5ZPvRLj7qJzfPtzwVwJfeh0dKG5eUvyG/13nocP6eJJS4mODb8sy2fbNN+2U4hQ/Gsf3z8mHHfsZJo/CngG/qMY+h6FB9/5SW/cMKXHyRTE6TZr4r/p6T2O3RX7iktqKYpCIkoVLMtcza2C95iGP6z75qcmoPtpa9esTdMueUdKk1s2jh5mbeLuoyW3b7VMqTMqFPFGr3ffqHoIcSk91Cf6NdAvIHDPOQo0R1yT+9U5aCsXZSHvBMtufp9n+S2q/j4cIImrD7seUBaF2LVx5xmZAhtD4o7LvnvsFPRvuoVjfh3Qh5cjF+1JBNlhyXMoVU4hG+kLEfBQY6wqg1pXh1eZXr1HS6X85swgvhvRpd2gLBWHnJwkpwWxdL8XQQNQIh04Ce2BP87zqGmsepL8YGJ8UGvre0bKe3IjS/Ma6sWCIjTsOv92slC18B/5NarzYJ9I9RarT1tfNqgY53mIvQnlIyWfN/kLzHIIJlzGbsU3UOaFf3WE+PVBVlpmGJFA0pZnrG9S/Gbrgxb0vwVVqaLNkct6RDItG4+tYWG2a7WDP3/Bzy0kAWQzYxIKFR2t9XjALwecll+hzWV890PTYyC37Bas6pndRdATE9s8PezzQK0vHmaIvIqM0GKPfkcmBiXw+/2MqF1PXYnN9/McZrK3MnWYi3CKV/9tOBfg/VkAtMPqBCs8Vb9qwwiV8zmScZ5d6YLK+kberRx3WtZXVBo0P4HtylxmhwoMVwt8zD6z0keLt32FPqs0xY1y3F93ErrnXkiXoCkcG5DIUe0=
+       properties :
+        x : 455
+        y : 86
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Num parcelle
+        data_binding : Lot.NumParcelle
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Tantiemes
+       identifier : 0x29e8c1f934561512
+       internal_properties : IQAAACAAAABCz7GbivhhlTpmemCsWzLkoJ5L8GBppnJRkPPYk0S+SgjtVjIJfqy27Q2aijj5V1Cx5LPhRr6AjXZD32q0ptFCMUsjnnGw+kxK4AOdHs9yTeeRhV7f+vdxkAIVpBTYjxghYLR3n88wmdSaOdSW3/aoghLQ9/aFZI8LDb8GKmGARaBSixRZORg3w82WP1NtFNjdlewzBAZjUECPJBaOK3+TC+RCbcD4RUlpPzubpBsGTl+pUgSUpymBykHyhDaE15OEKNlX0bCub8EaVINQEQ+wnM0JhJHe7R6YjK6rmA+kd6o64jKXK4tZEg7rjjUm8qBo6/IdC9CZdD9bsRjtb+jEaXXxo4Qoo/JahTJKSWN9KPnOvpQJywqR8onVFEVuNN2K6jH7BCPjDPh9eDw6AGscH9F4LP/YX5WMOmJX9Rj88nNLVvsVSmd2MllT8B9KvBXcM+DHHeK/o5iYsZ3CLAQYIZT6yFoSMAJ9yT4toJS7FE2C3TINnoO43OJIfqXMGD/xx64bymUOyqDxz3o8Xhoi1qBGftFdYT/10tddv+CayVe+85G0tS+ai68Ivfc6jIHfy7QN/jTJ2ByCbhSDmW6DbXYarcnpiNZHRPeVcQIP48TQLUcKV9kBmTEfzlkjsAnn7tNfLPvqJ7++xk0bN/uIZTJU43BFi45TQnruKbhCvZEuJS+wMEaGYT65696+bJ9afo5aNHVcJ3TjTBFnuCAUCKqi4bcWGj1d0Jsyg/pH9SUzW7BJHGJ8kKEUGiig74pgocYQRO8lSgCbx7pOLd/0eRXmrpFuAyeaGJN6uP4jbv+3+gcJrZJrMIGFC0oL9y8/4sdMJAo9Fk95rpZ5j+IKrz4FMkmzjH4Fi7s+Fake7bn9kD4fYfYLYRiiZAqaGRDyj61urI34WNODmnq9OQfx0okfUDhA9DN7DMX9h01lp+QAJ8JlVGT15/SMz4SjrN+UZbJeQkbJ+zwH9Mbnv+xj2fBYZJ6SzJrG+n8/O2ZH4d9kxUv0nwHkmEitTfCE00YHd3fG4+OVt0FzQNRieWVo6K8A4ISvCuia3kvTV/hBIyb2r1qXhH2kk+fWTUptIJIarlmGuqjhiQbPhSM9QzLH04nbTK0J4jpRN4hvZdzJoALzWvUwTm4wnwuMl3eCgfE1ds08RVKjvJlm3kngm/2vo6WfEUR79ZROtFxno0iHqDzZDdQd8lheKgICBpNzxFPucvCrqKh2E9gJVGWISU/1P2QCL4AFZr6FVajNkEUwyqRRBf4IdkSafoE+Yb9FWs+w4k31am/DAljVk9Mx9fBqZK2Z5/9rS8o=
+       properties :
+        x : 455
+        y : 115
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Tantièmes
+        data_binding : Lot.Tantiemes
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Prix_Origine
+       identifier : 0x29e8c1f934581522
+       internal_properties : IQAAACAAAACY298p+wPDumGPQRM1F2RcefqAFp9v5uB2PdBvV2UzfVPQz/Zb8OaL6EYFmlPk3uUe/2ESdCYsNr3GE5NVJEqpMiy5uZEI3M+4HEXPpHYhfRD3Olg4PQ2khNmAKvqJgPttpMyj2qmpQGQuwDzE9kEN75pv2thTPNFOzmd1KaXhFdGjFl288nSbAt2cFxYwq2CrJfOiCoATY5sS/OrEHgNWoKcauPBMhizO1SueFZXw/VJZ/Fb75ZR8546VREOVZFjFNktaeJjNMDXyKkR+8ZwyVjGnoG4FaYLR2/jVO9RQ8ZSWgH4NzRPJQcULlru+PV/vo7NGSoafyeS9zcFAOG7in/AnXFC6QNCPHLAADmgxVb9VsbwG0mPD28qUFpJgErbjCg+rmddieKWHeR0LOkELueMrqwrCvsIgthMo12y2Puq6FN089h50agXo7YUcvdiYRwUVwg2Bzc7+9SXhFlJ0YChUDYK0APww66KLY0229Ei2H1UJWKLkPflhCCEAUoAO2UqndmXAC2+yNhd/ncG9SBPEG9Bt9G1z2yv0KMJGsejUnSl1DXqKA+VsMCwdGpIJ+sbFBFd6nUqgrZUXzgBIylM8jOuFixN4X6SHkB6G3+fdJqs13KtmIdp57WNWZ8/HOxAff/KT/XMlYVRgeFZGQ3mGSbpOxpwK0zgqvrIpv4UfhUlRwcQ9cARSRaQBD/zOd/2B66+dFuKYuPYMSYtUC1w/Z8Dtn1BrUhvtg/0flCH5N7fJBL09Hu4zGx6IfdhrPu2NhmUcl2k4ygDKnpjgNNgXZn7NE6BC4kNT/DdwjM1VKZm7Hf8waVCVfYkKvuoE+YZF5osKkTWWFemNZN2WYHGVqXSo6XARXerarIOs0LcjFf/9lP5bvZrLk/fLwe8e/EKqZfDBZx+IR7IPk+c9EQlEEhQiH+M8qW02ydqSMl2npwL4tG5p3QevZewrA1SABx8S1lusKB9oLyvOCMnKXNa4MNS/WQFTbKNOU5m2KFigbjPlkJVUigT4Fg3HyID68TOZ8uouwH9PuMJAS27lZXmSLRCBAvAXjBk07Dhg9zJaF1vgEwVfAdA+HKrTsumkQ5UrCJwSebrn+N1Oke0X+9/KTW+B897RF0rMj9SlCB7PUHsB1EJ/N0BO5A6vDBMjWYOg+7pE4VeJhSTXGc4fDmkuARYmXxxWyQvUXgPNeRJro9GP9zN7WgKBfXSR4Te8GtX5FwjkdqoZsbhZwtqU3CGlZT7KHXXYHDp+e9RmXkWje3agTqWkS57GpoJqrQqpwTL3pO+DFD7uH4Z04FrkeJG1wOBNdKpEq0Ne
+       properties :
+        x : 455
+        y : 231
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Prix Origine
+        data_binding : Lot.PrixOrigine
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Prix_de_vente_HT
+       identifier : 0x29e8c1f9345a1522
+       internal_properties : IQAAACAAAACvkDZQHiIimQYofjJaDItz2NsjdfLOBY/XLiHeIBaCzIJhXoUqI7E2Vat+dZgxhdwd/GARD1G/oT5L7A7mlcXE3dEcXMgjB9pNKXbS3UfQ7O/kqoQjOhcPJwgMZlYViINhoPT3egUhXMDi7GhAuoFNC27P9thHNJ16cpvZBcF51QUn1qGMznwHllnow9r02/jH0fN2IszrJ09eiA4YAisOHDPi1ABgDpDqeYfSOQmg1V4FnErLKVR4k0IR+BeBhLh56jtOUPR1LBGmdpAqtdxqstUfVEbxgX7VpzTBv6iYYeD6qOpFWVMd/ZlHsl/qlb/7R9OaiuqPzZjpIWX8hPYKM1yvSPhWOFyz6Fx8MiT5jXsJcYjuBgPv916QUm4saib/tkdHIePyDOGL/blPPlkbNW+zp0J+FnY8in/kE2hGjm5GbPnMYkYIlonk0RmY1dCMExXx8sHZmdoygYndimr85OwEYeJYeChcj1433+kGNJRqn+ExxLrQ0fVtBH3EgkAq7UK7dhHANyPuMmNj4YldrAfc5+jxXCEHV0/4LM5WiUR4TaVd6ZqGT9lonLjJUpqdrq7RdEsqST7cEfnD2mhwrnfUyEORM3/0c2jLRPIuz1PZrkddEGtKBfa1qa9SZw/LLxgDf57j+Q9JtUA01BSIJT88F7RU3KIMvR4oUABfccfdk5/rb2qz+t6oE26n7eZY/dNPJS2jHPwifvTGD1meRRp1hcLr9TaNRBnLTYOlVrN/Rb3TejOzCMBxCSAW23pd/HN7cDvCLfPSUHakJA6i1g59hGjTGaZE7FlxNv0+Hk/bjydFi/XWQ0IzK5OA3MQelywjIEmoLxeIE5cXauPgar9rZ9YOP9YLD1hgzvEiipFpc3W3GtxZp5TBgbkJfynIeiiot243/WFalWjBUZUn61eCCA7gfVHWM9OEM/D41D/F3VB6MuTfx1ltqzbxMUYihT0IOHE6phHKjbl4fldU5rz2Rt69P3dNJomk9XdE+irmPPkvTnOiXIYWJDctZhrE36F/RGCcvuEJ7kDCSWznRw/AczqfqBbJ/oeqJm6e6dS4rcnCMRsF+6p0KnyRYOP+SfNB8uLoX1RBvgvwT6tRxRWQK8m3QaxrYdC6UYJ7GnDd7tELgtilYWqkWvhVyo1t1wF2XdBql5FbA/Lhn1TZ+FeUj2BUddIYU5FaAHFLw2wRf6uj0vwgCnFwTgXgEODHLeDuLDMJHQ281F0GNWklT5wo4rNdqoDXGzl/RBuZE5h+XhMFIXLzmi1V1/MZfFsYsCGYBU7k991N/ueVz3WBl7BUoQFslU070npn
+       properties :
+        x : 455
+        y : 260
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Prix de vente HT
+        data_binding : Lot.PrixDeVenteHT
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Prix_de_vente_TTC
+       identifier : 0x29e8c1f9345c1522
+       internal_properties : IQAAACAAAABhUvQS1GT0UzBuIHwUzs01Kg1htzCIR/lxPNNoUmBMDkQjHEfgZXvgd8k4t1r7x55ndv67LXOZg9hpDqhgF09+ZwNCjqa9oUQ/n8hML4mq9qGma0nCogLvRxi81tZVOGNBwKRH+qWxnLCCLIhQ6mE9+z7v9igX9E2aoitpJSEJdYXnRrEMroxH5vmIwyrk+6gXwfMWslxr1w/uWJ5YwtsuXLMyZAAA3lA62cfySbng5S513Eq7GXSI03KhiNcB9Di5Kgs+sHTljEHG9jDaBRxa4qXfNFbBgS6VF2SxnwhIoaD6eJpFuWMd7dkn8k86te8rF5P62rrPvVgZ0dVcpGbqs5z/+FiWKPzjKJyc4vQZfeuZkYgeNuN/9w4Awu7sGua/NpdXYYOCzPHr/VmfbhlLJX+zBzJudkac+s/0swgWTi7GPIkMAlZIRumkMYmotaAcg5WRovE5KfoCEdk9qtq8RMy0kcIYqAhsL/43T3kGxET6X8HBlPoAkeWd9P1EEkCKDRIrFlFwF1MuMsNTMSkN/Pc8RzgB3FEnJ7+orA4GySSYndX96Uomn3kI3Mh5MsrN/g7xJDvK2Z5M4UkDGjhQjlfEmONRY99EE8hLNMLOHyMJbkdtoCv6pUblmQ8ydy+rDyizH96TmV9JtaDk5LzwPcfUj0z8VAokdXaA6GiHGf+l69cDV0KbEnbAyyYPFY4QJSvnXfV7ZLSa1syeN6FmnYLtHfpz7X5FnDHDZWutXivnnTVr4uvbYJipAdheIwJVBItzyCPa1avqyM7cbFZqTrZ1nGCbMa7cJNGpbiUGZoejR/9dsw0++9orwyvoZAw232R7uPFgV8+gK6+vUuuo4oejv05Wd57DRxC4htnKMqlxiw1PglTBX4x5+VERB/HAwoDAb7ZvhflyrWCZmd3vQx+6oEaolVmuS4v8q/iAXLdNdcgyepwnH/HFYy75OQ5abZWgMHkSrunC5VHQBj+8XsSuHhYFdz8FvsE8LT8MgoJuNPFHtuvKtF4O3O91joK859lXXEh0phnBJlja0dRP35dYy9IHIP7hNv8iXrbmcSwgBQGaGfNtE8IsQnSZaOuWUQu5amrAp2xZFqNod5P5PV3IQ8G/ObRjuYjSiUojQshl5olDSrDtuSK8shA98rUFf7nu1Vhin2lz+4pZ5/zBML/sx3i87bow6wkSWLmTS+SZd6MrfS9sSzOyDPsaXrI5n1J8kpV3i7/uhuOMv+en8T5KwNF/yJ4xpbPFgt1fVVq4APE76zg53O+XlbFbsg2qwjP2u5AitZ+PsDXbiTPDWfIWbzc2W5N9lLwl
+       properties :
+        x : 455
+        y : 289
+        width : 306
+        height : 23
+        caption :
+         fr-FR : Prix de vente TTC
+        data_binding : Lot.PrixDeVenteTTC
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_TVA
+       identifier : 0x29e8c1f9345e1522
+       internal_properties : IQAAACAAAAA3p4jXObCG1wVjj2G6+t7MCHIOcHpSqZ4bhrj2XfHMr/Stj4hxRNwk0VQBu5n4RfOnJmEMJC4bl6lVIyGmX2B7rxTqa5pPxKr4hL7I/tXDn46SRk1xrnfD48U1GU6V4VNNgL4+XudFg6GRmMLqVhY6izIwusuRerK7EMjOpRbRRYsr4R2FiJzespp5uJXtqfLgTlOs5lLjOOcbghq/R6Uy5Ab51rFQ8TfIUUUQnYPx+ps+XATgRaa2I+5j4kI/36NSI3rlJObTVL/uo31sw2IEfY7Me1npVI76T1W+aFp8f+1QRuVOrIyu/yHCr57ryl8vzcpeA7q+yHyTOLk7KRsjDoi5wSwfgwP/R0rH4MpuzzkwNhv9Ngep1wI8qoVZa0Yg/08wr7lH8rz/2h93qPyykhNc9QTeu2aZRdjUakk/irBtEAJdw4DOVaeazRbO2BAzOLQ6zuf/LkXrBaOGAr2L2b3oWE1NeheBN5fRKzeTzJXz34XmA7mDposYODnbvup6Bz/UtL0r1YinrYi18d4THL+xFmBUBI6B5VYOqAHNbxlnKB5Js30o2QwZ5o3g5cYnSD1Ti6OjUx5hiXZCUiyfFwXJS/ZlnZHeY9QS0OcNEwOFGo2W57xqrD1rMDUb6SjL2Yofj/yaNC14s6654YBMYGbNQkhZljgW07IMSUVLDBmaA2NtLkvII9edo6pbadinVB7atf3wBdNEsQhCE0nprz6ITYyEc/IYa/gCHGjZFdhwB9ntuWOsb0D6BTaj8yEmSqdmt3UX4PZ86/U13NOsqUx6XYDQcoykQAxaFNC+h9AHwn7Fsv+0FJLoS+qZkPRNAV9F+QzC9fct7t7tFPtLYF47zpaDWCcDAKpmIZLdr5hI6vCHEJPp1pDNvODZqdIkHrXgEdPrf8ZGq9/FSYa+H/PHDSN8H7DRJ10sF5gnEoJvqHz/firQ7nPf8SBbDWnvc+F1zNPOnIziW3tp5fdkXpGQlCz9MynaeK9zTTMERxwOVuTN8aiXzuMlZ+iuKlWBe2dm2uS0Ut1XVvuUNxRnyxB0asomkMNZXjRriI4mHHuSgeAlkh3a0Rv0tIw7lqlXfIqD0GEM+Bdj0D2LKHeOMlg0FcQLr0TX8pvphBp9ltUT03lKFfhWbURETy9vwxw1nNDkeLAb/STFIkwWVjwCopJgVK6Kd1vnyZkD1gOHFnX5MFh4YY6e8Ji+LmsCyqSFVIQAKw/dgWBMvoZ/Tmt7oXrVfJK5RGLXYgSWlim8Rp5jGsmz8007BelP3GGnjsX5T6sEr7jPdR8=
+       properties :
+        x : 455
+        y : 318
+        width : 388
+        height : 23
+        caption :
+         fr-FR : TVA
+        data_binding : Lot.TVA
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Prix_m²
+       identifier : 0x29e8c1f934621532
+       internal_properties : IQAAACAAAAA1fqDOgDDQr7zyvOigutnBVqF1qySca53lODfMNgQQohj/OCPMQRfcIw304yaXI6pDygL/YTfdxwwVwuzES6PSi58uKsLZDdBLM3TY20XWst3qrJrNIGVduuuw2topcDvNhByzWonZwDQOQNxUZsH9n+qvOigjXIEOPtelSQURVXFDpm380mSbcr18V4aAy7D7VbOimtDzE7vC7FrEXjMWgIfKSPDsdmwetQseJQWQTcLp/JbL9TTsJz4FNON1lLgFthtKmFjd0IUSSkQO4TzCZmFngL6VCbLRK4hl2zQAcRTWcO5NrcNJkaXLNgvunS//U/OmOvYfWQTtvXGA+L7iH7CXjBBasFCfvLDg/nixZQ/FUfw2wqPTe1rEhhLggpYDqn+buddymNWHeb27ysFbydOLCzryftKghkPYF2xGfio6BK18ls50ugVoTXWsPehoNyXVcn2BXa4OxXWhFkK0wEjEHeK0EJyg62LrEx3WxHjG/9W5SKK0ncnRuKGAwsBueXpXdkXwC98y9rcvrcEtWMNEuyA9FB2zK5tk6ELWkagUDZm17eqKE+VsEBwt+sI5isaldEe6LWowHYXXTnAIilPMHEsFmzMoHwRHAK7mT1ftpktljCv2gaop3cP2t+/nG6AvvxJD/UMFwRTw6C6eC1Hu0WImjjQSewAypqrBF213zfH5WSyVGKz6zSyZh3TWD2Up82fFziogYN7U4QOM87TnLyhFx2hzWiMVSxUXjAnxP5/RfCX1xlbbw8ZANRDTlrW1jt1kT9HAEqiSVlBYHNC/zgZFexhKyksbhA8oxDUtccGDlYdoUXi9RZECVkIM0Q4t7kOyyf2+3fH1nDVuCEmdsZxAUci5ZRLilDtkCN/b3YelbEYzxSLze99jmQdmdEryTYipv6cwL7rXqz9VWSFMOvw6J/uEMdWecbJKaoW/76pArDahhW+3TTTD2+zIH8fa/rP0gKcwl1N2YGGiZA5gmFw3IXnb1Ot2uzEOgADYNvstiD2MckxgvrW/wPiiyZsBmgLWWMd3QCroIwZ97ZG6VfiZSkg/tAHcNHCY7/pSn8OIqy03qXgGRLLLqqGM+13TMLQaEYIPQKV2ycWvw9fSVVeZG/Y5/7JU9+ydAGanmKMJzCp3v+g2zHanBEurkUtoQzLMWV9x7ey/McZXlsFWaX5+J3R+8TP8RruF8drjK13F6BY6EHd2QDfeEubNK+boJjkTJxuKIg/wW0MDrXJ2FI27DGL1+QeproEzqQ70xL1vvxQV+MvzcVWHjmkGpi+KF3wWqYOjRFkHfcdXzW6a68tah7+pQOjx
+       properties :
+        x : 909
+        y : 28
+        width : 270
+        height : 23
+        caption :
+         fr-FR : Prix m²
+        anchor : 8
+        data_binding : Lot.PrixM2
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Notes
+       identifier : 0x29e8c1fa348c1580
+       internal_properties : IQAAACAAAABGNr82YOG3ZLTMsLwFtaOT2zVBOz0f3qtGp5mpAFRpOn+oVsf4fcVdaB3CepgP+opOiZRnx8uIKOQiUHix9rqCEtkxwpluCWknpfOF8crGFmGPgaIa80fLa5ltZVYBoTd9mOoSfqPNk+lF+E5iUp6mCzrcLlvNSiLDZPACdVohSWNzjTGt7ASmIjZZrEVxke7ALm/w3saLCN/PUrY/iyWmZI49onEE6QfIbbVM5UfpnhMmeGhYMeY+E4orznJDH2/aG67B/Gr7jC8qS+HMH0qIRe6gx6kdhK5C08XSCL5sk31QWrmmCOyOl3VyCy6nUlOHzQ56807eMKS3KO2TDRPXVthlFcyzU2NvI8LbKFYmA1noQt81Gn8h7zb01gUd6yLQD2sMr62nQtx7WjM/pMTeMpswWRyK2w65YaAACrWvHgCNVMatb6geBfOimYaaiETDyPDG1msPtmWHxQe2zv1HKT3EnJ2pwpch09e18+tT6DW7O5me5xFrFmfIDIFfdkaqR8sYJBGTRQAbVVS1TQZfJFftsoDwbJaBoabC+L0lI+nffKLRx214YWA5emVMxeq3OMEXW2fL075diWqCHuRT33Wdh84JpSkG54w+6LvtPxPF3tGO40wavNlzLCVnETwbKZ47HWYIjn8O2XRHc+La6vRbwL4jXHqgKYhq76/dwotgGUl7WHnC3R1T6ejt+07ZYlQwcz+uD/2SD+ZgRbtnyTxGg1p+abT6YX6I2qr7O/o+VZ8rw5lOwfYg28RVLf8QSP38LcdNkpj6+ZtTbn1a03IQQ74SmJ5ediJIOhqQPQIdoCQDfN2eFrD2Qejr4qr//4VTH66gH2F7vAwTns2ZCozhrKS9nkkVFqBEx+wHVTr2EDYtKonrwJbDgmZDk9A+HKP2D90BEUCMUX1ja6BM6eE1m6F2DZr71XvCrTK5IFx9ppKlkEDikJF9H1Y1B3+hiU876sV0fp7Qycl/L+nSyMdG+rrvcfO0pu0JI72u7V40DEJTaxZx4FEDTdbAhItjgT2MwHYaxOeFBBmyqZbFpbbSmKg4VnUb3MKRNtCQagUQB0aT9JN8c7Ga2iKlaHexElixtvtactHpVqv5mjFcTH7ae3IlHW7R2OG/CjQnRH+BgZcIV04YL4IShWWpNRofgs4KJvo5V2a7OHI84HYwTACW9B6Yob33u4sL3ju3PDGLSoAwL6C8DDZJq4RZPZmYJxf9KIoS9NczFW+g7YoU2HGcJfsQXT0yzf+TS6R7h0GOzYbwvhJ+WLySkd5aXRao/tpVWNfgBO4=
+       properties :
+        x : 909
+        y : 57
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Notes
+        anchor : 8
+        data_binding : Lot.Notes
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Num_Copropriete
+       identifier : 0x2a0f717c4fa8a252
+       internal_properties : IQAAACAAAADzm1rl9j1+Tj67bw4bMG8f5jbrUBQuu3TAzEoRcNaRxKgn3OdnJZa1U3qOd2HxJlQ1tTSm0Wgt8uIAVL3AWcUdrq4Cdw3pyy6V2dxz5WqxAn9dlx2ToyTYEpyG1bYDGRMxxmssMgiz7Fk19kw4eIc1P1dqsezJ2VKT/3Hn2xEJ5LywwUCLlfePEF3mq1iMe0ejPLyLtL6jlA4b3Qdq7yRrjQWrc2Cr19TpIL9ZGDLtSd8e14cg698spVJ/m97irWZcd6kM2Dm1KVq1lu3gEGfjyz7N/qYnhMEETPJ61crMpR7eXCVvQNFXECI8ZpvhUbETUNdjByn69zQN7xTMkPdCwDGK6zzwVVzNSCriXxyFt7Goo0m3+X5hpZuRJGDob/2kAN7amdW5r7nPWH6481+1gHAI0TKJG8peN3kBVnKxGkaXuhgIwPvXMqgNiSBvgHgZZyx3j9W9xzIJOQ39hjxVpkn91ykrBQ+rPUXipObdY3dY2l38ozM9dz/s+gZLUXFsbV2/WGce/eo+7qk/M73w3Jtdrazt2ufryy+D5Aqa/ILkTn4Y19GDw+VQWvBQJx+v237B4qx3TE9zgsZDeG5dIBFiVyz18oAU8sJcx3d0OKHszmYw9ddavEuZZv4i0D7byZKUEKBa09qiaEciPThAiNw2eYxI9ljF8BQInn5HpUY6I8mz8xbb/82GZboHMV497IsRfz9/XCFB0JisHZ1+6Lub33oP2yB+L7t10Ssd+tASLbOtPBGVm4V/N1Y0JyJWFx2TtBsGzczp2vY4HNqiyyEBVMSTB7AJw6/ZoMcaLgAKf9VdT+0SYndb+1UqXn6NWIJX+OWeCUZ9KeWbGmd4cVC3R7REOy5G3IJCLDe2MhKEJ+FZlDzVPPej+X/vW0ltdcAURYTxw/THmWD5rRP9HBZiHPxmqUETrsG6dZqCfpp2YTqqblRrZuY70xY9Q1hJijkA3n/6mi6J+T/4yiPk+1fAGPA/+ZU6OVGe4w3YEqFnLPE/EnGUtzsaMB95QHyV2kGBBvJ88rZ8AFjSNTQblhC8bwShBthYm128CPDct3nvaY3wb43jCBlqzBxlYsU3wFuPjqLYuxeKUHEAM6GvbEaUfSX/xxYSip6EBxivGiXEUmuJWBJDVI88Bo5LmplCOl9WVcwu7zyUlyQ5mwYr2fqGg5yE07R13lH+Th/JcXm3hLmfIBQDqa/6iR/xpdI/GJvwHXG5EU9cv+mmNeZxkX2zpOgRWnnrVlgETxFkiS4u3eIZ6E/w5MhG4T9JhDi7yl5p
+       properties :
+        x : 909
+        y : 86
+        width : 388
+        height : 23
+        caption :
+         fr-FR : Num Coproprieté
+        anchor : 8
+        data_binding : Lot.NumCopropriete
+        accelerator_key : 65535
+        tab_order : 69
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : COMBO_TypeDeBien
+       identifier : 0x2a36efee404e6534
+       internal_properties : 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
+       properties :
+        y : 173
+        width : 391
+        height : 23
+        caption :
+         fr-FR : Type de bien
+        data_binding : Lot.TypeDeBien
+        accelerator_key : 65535
+        tab_order : 70
+       dropdown :
+        internal_properties : IQAAACAAAAB3ufLT1VqYzI7P8LWY6n6NR2oQ6t9NGoiioBThZ2fg5LMZv5xfJ3sAFe1J8bod7x5tQyKLQ3ZEPJ5m/161bYJmCfg+S5K4AFVK0+TxYxOp5QhICTMGBcQUUbQYgWyZYKHjMfS0wRlQ8EOFQqsfCe7bEEFT2M2aYT2bew369BBaHFPV47rrKO2HL6r8ebnLLES7HW8BPXgKE+KqQ+J1xlc0ttw9dMEW9knruuzRR2cKz8E1DjAPPQZ4vaAq0u3JCtZK8mk6uPlIncbS9i2dCt7nV1B/iujZhUDyN5aPYJHs71hv/BjUQ7S78NGq6WR0YkgK38ACY2hFPOff4FDGaeSUOIi74oaX3pvqhC+hovQfjj5zdJbCthEUtYtQ8tQ4LGmbormpLm6lmK9Qamb1iAuUh03I5RGqKwkq2oK+drhIXJXh7HR/AjqxsaHBgr9y5JUY5aSKNSZJrOwoGnbvK9QZLEYRPh3ZDrXLGTB9uIEZAULhyENx+/CHxOmMKwS4vMl/LBryNX2ZWKVn1NBvXpD5leMeBrF9FmDD8axKNAoUV0BAbFNqj05EC82X2RgRf6dkTIHsGLxEm3AdPKqQnudLYfrBxypO/fSCFtQgNUJ/jNhYKft7fdcjkI6UpLVZnsBuQiMNwaGiyHpvLgmF40Yd3HEdSWy+gZ5OuC4dRH7YD7BsOkaVdoCClO3XxdxchZIiWephwE1iEy+c1m3/7PiAzGQBT+5Qz21DcI+vjNLmggn7KLCKGjkj5S/g7oidBx6mtzcqIYI8yM4HijSsCYdi80EwWgLgyRVpKnxPJme0deQUr6VbjiiM9uYF3nrYOMXiRCmi8NSZ+iarUr0ick/HXyxNznkTZA==
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : SAI_Famille_de_bien
+       identifier : 0x2a36f0b340eb6506
+       internal_properties : IQAAACAAAAANP57hFbiKgTix3xnFSzvwMqkd+QDENnRPgLL+ZxaxhrVbJWuE5B3jKuc0AO/7ZSd5qtnpjIegmlbYWDMbPIzRpLguKpFfkZuOtcANAFu2XnK8YJpVDz7jk6CWVEFZ9QreDzFmJto7/O1+g3LGSUBkzKl4DYbtxBpKUVQniTKzXrc4xlAO8Knou4r0cUU9En/lytokrqHFEw/4oHTDdpUVZP8tF0BAlAQPkFv5/qrNgpGoDFmzuxaj1wmFdOlC5FmpvE2D9w+WPoRpHt7ku/4irl1aqglBbhgbJQh2zHB9SpI35okqWxty8hpf1iw9XotEhN03F9alL9i+haNQlWRV528d4t/jXmxJAT85agibbMZF4l+uHPXe1WUmQdjiUBR/LVnFmdZL2WZec0F+YaJIpnJmbqBcEK1Yq370WP5ZfTw3QLnrj6HmFXqLs85gPgP37KAwPHkkf5XmPFOgxvH7CYI0r/5EfQz4Kb6PjhfqtzGqKbV4d+ZbDccZdZ7rZnZFUcx6FQ92HJI+ZOMhDGg7ZT+Qt+4wtentH41O1wQxUsmDYUkkVGVIflkGPxPMe4Ebh4/rsvnQIa8M9C87DEvJacnjlUCBnWvIsRsBTOy6qWx/xXu+h4eppDDHaK/s3DcrcBStYOmAxlfFbEBxOlYz7UNGJ6TY5UqBxoEpE0BA2Tu0V/mxthlUlDbl/GENKhQY22M///iJrwtF6/h37mod8Q8bJgXzHsKp9b2kd7rUp6xyckdoAaEkAv99oTPT1SuhNcvhnPt14Mte4ZAuX6a9j4n30Hiec8N0QBM8WG8QE4cbZOr78slALESWG451ChhCJZMHPQZeBP7KnuNKutBqqDveyGvwRGjaySLHU0gk1vAWGGWcg8exz+9p6e/LxmTv9UFo+YwR17e5Y3vc48xcmO1S2mnBnSDyARNNmd1c2RoqiMmjYnA7TVHQGQncmrKxRn/XoxSOla4i4hb47eKYqBUIrhYB+a/zX2wiYOPcNWltMm5xYJf1DSq8XLfmFQJy320wk3+WpoS/i1g17l//cFmPwg6TBjzMd3st6wnRJOBZpqlBfKEopQv7WUryOqqD6iEdzMIo38+Y13MwKPKfpk399/3vTF5Pn/MQHcPny6CVvAvFcWevwbDxpKDuiF2vu7qlEK90k86uTrPb8IWyAY84Mj/R1wZ+91MUbBgL4XY1Qy/jHrL1M9yn93PWifIsnz3zIuwh2QNVXwHWTCqou9d1wrqodq6yEXogFss8bPhZkgFfzZib2p95ySiFwIOmtG103lYc4A2HzHKW
+       properties :
+        y : 144
+        width : 387
+        height : 23
+        caption :
+         fr-FR : Famille de bien
+        data_binding : Lot.FamilleDeBien
+        accelerator_key : 65535
+        tab_order : 71
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : LIB_Surfaces
+       identifier : 0x2a36f10141429672
+       internal_properties : IQAAACAAAABOj9+jjxqW925kTn/lF1PMaTYFvQX6Lw+uG4P0EnNqvXS5gpxwRx61US1sa8lDj0g/8yJjwKIiUTOJoJpqGvbOj0uO9R3YiGYZqm8YF+bNQJ8oUozAlK+p6lys5UUYa2IomzCffFM5Mkzoq/F+igfyeT6zTWIjbuajYFvSXcrHrULxNb2+K7qoaKPYiQSKSe/Zpjx1ebnTGT++kQxggF2+60okE/tXnT/EoZCoKBZJKzYpkSsnWojBHvMhh4pvfZOdrTulXwLjNzBsssuEDoR3QyqM3yCHa97B7is4v+zdE3v3FKq1kqaLd4+gK8jdju5D9QcoE+y1JyYVMXSS2cIkR1aXTggXHV/H0g3nSGlOhERf3TLxE03Iqh359jxSmc21Q6eHgBW6nIFigeLKslAgYKwsB2fkj8C3WspKR2vGYqJl68P2fTSLvVAyKU8FgKcJ3D9cQ2BAq9A/xw==
+       properties :
+        y : 208
+        width : 391
+        height : 17
+        caption :
+         fr-FR : "Surfaces "
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : LIB_Prix
+       identifier : 0x2a36f16f419543b4
+       internal_properties : IQAAACAAAABu7//Dr3roCQLwugPRI+fIbTIReZFuy9sShy0e+EksQ0LncLcGlRGlkf0MQ9lTB8i/e5oLGKJaaQuxmEpScibW5xueRT2A6AZ5as/AN6aF8J9wCoRY3Hi86Ib+rxdaHTTiSeIFpq1j1Fr6pfvYy8+iOaaLVcrzZo47uCNS9YInhUrxJY3ekwoomONo0cSaYZ/5HqRt0Ylrwcc2+ZzIOH2WQxqU4xvP7V9kwTCwGJLdv1I1rRdDZoy9og89o26LYWdJWQeRy36X42RYnucYmqhrfxboOwyDb1p1Kucksxgxh8ezoHahTlpH63tMJ0wrADypW4VyHWoXEdRL574kJwS6hYxVAlzL2ROzhvFb1O36kIgDYXZ1l8m8FrENukgmlem5R4u7RNmWcP2mRSaW1uxs5DCQe8gpEjwTys6q58daJtqlQ3Ne9cybhZDyab+1CD+JVF++44BgS7Bf5w==
+       properties :
+        x : 455
+        y : 208
+        width : 391
+        height : 17
+        caption :
+         fr-FR : "Prix "
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : INT_EstPartieCommune
+       identifier : 0x2c3761b46bc25e13
+       internal_properties : IQAAACAAAACcXr6Oe1c5vlcRnh/xvuh4gB6xtUIyoHHFg37qNrr5z9gubY/GEzyqB90kqr6tf99a09P/fYXCgnVzzbCTEKKJI5VmheBUh0QZltiL+DziZ7lmAoGkUv+gBSh4TnoGRWTaSHSirNR7Nx5lj4YLhEoWz/eebImhunOq5TKEAZhIWV/z4+5eLCF8HlWBsPjh5vbA1HPtw/jCpZyl1CFKRtPtk2wzJPhV704KEaTm5N3YDMBuVjjKJIYyEOCb3cV9NrIDgacoAOjGdxbs/3UA89X2HDFIH2kCUs0whTzGTnm2YUQCFbbRO9x1KHpNU+f49gG6exbFPB3OGmzeODwjPFQjqigCBhZ3j05z3sB1QZrhjUwNK3piwxgfMbimycXRV1cU/CQXpktD36wkTQfdgkvA7yUBBiEztd4p8dm2wQgOayajJ/MSqPoB8B4o/YNNhbedX3HDt2ltcPPyA2GVeMd06Kh0p9hpdEkbD8g3NSEqYmKAbXdDbJA5srR43ZNa+ReUStX6dpVhdEjsDG5qirZOl2jo3oB5hDuMEa1Z7Fc8oV0R7BjLoZz4XbfZ1c8oNEyzcOdj7Qx2nljJ71o2GrMlalfktGUZxntBMoHQfGcHJAhyvCpn86ej+fcMSHfVGZ0Nj/iBtVa0zpue6LoHFyywXdcwMXKflswBqZW+C4sTDf2HDeuBeGu2xKGG74vA3Uvk241SkJc/e5PYLcRUGUkwbKrFYbpOC/P2gO9H9QTL00tmKIFDuZEo6uFyritbzCid4B4IKDu4v1MJUnC8Y7sJYezliBB/WWYPv6jAVLRhfJ5bud/Vx35SHAwawqS+udBu8N8xauEw150fjs6VT4IhKeoy7pDzJUgH9j0Sk/rm+tg9BmORKME1gbHqDjZvQfVXEBln2EKhAmOpHoqbeM4AI0nE1zJJhCzfcBPkgD7eYjD/P3MYK8JBC70G0i3pdF/ZigMMNFpe/guJd38tNRJraEIj+9l4la3EL3J7Q5RPe1X5luNcaw2EQ41EoGMf5/L3k1/KpIKwG901Nlpe2QsvmcQzbN3RljRdQ0Uc71vNY2b59151ZaikjxytpHCTfgb715iq1OfGwx6UxvHvMpvpNTDfuXqjNIWCdrlT6qMexu6qPh9uAiSxd2EL4mManjW2uU7skUXMqtHjPlk=
+       properties :
+        x : 620
+        y : 151
+        width : 133
+        height : 24
+        initial_value :
+         fr-FR : "0"
+        data_binding : Lot.EstPartieCommune
+        accelerator_key : 65535
+        tab_order : 71
+       options :
+        -
+          internal_properties : IQAAACAAAAAVmntngnL92YRRlQI8D4PvhhIwoeW00L9fTUgm+cNuixsyvRJclQ6EKs7Wu6hfdBGh6c0D9BmUFVczFDhYNDpJ+gs1nVc8Zd9cPybUKeZUCk5biwqlhEUOgg0x7VPjUWipHE7cDbXHG2BMCSQMt5uxPrQ0eez9NlHXfT5uKfz+9hi+84N69beYwsoDKa4Z
+          properties : {}
+       type : 5
+       controls : []
+       code_elements :
+        type_code : 5
+        p_codes : []
+    type : 40
+    code_elements :
+     type_code : 34
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x273afca111f3c66a
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACRi5NZ/n7jVjxhe3/9PImsxthGXyjcYandL+cPxtK5rw5HZKojJa17/lm1sBvv04pHySUb1+JVyBUZJd85UXrHcLsufzl4+BysEiwl7zXK8bq4NOEokv/YGU+S6SzCQEjUcA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     internal_properties : IQAAACAAAACCOgxT9x0pSa2Y3QTBrNWiT0fZnpxS0QVj5IqFpyswcs6Vb4WXaUrf8ec4sFAWRPc7pI9DSYCrQ9/apg7ak2cvy83hyzENzIhQ105PPlWS+uN08fob1BUx/oyO4BC1
+     code : |1+
+      // Résumé : Fenêtre fiche de saisie ou de modification d'un Lot
+      // Syntaxe :
+      //FEN_Fiche_Lot ( [<nIDTranche> est entier])
+      //
+      // Paramètres :
+      // 	nIDTranche (entier - valeur par défaut=0) : <indiquez ici le rôle de nIDTranche>
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Ouvre(Fen_Fiche_Lot)
+      // Traitement automatique des erreurs :   afficher l'erreur, puis quitter ou relancer l'application
+      //
+      
+      Procédure FEN_Fiche_Lot(local nIDTranche is int=0)
+      
+   -
+     code : |1+
+      // Affichage des enregistrements
+      FichierVersEcran()
+      
+      if nIDTranche>0 then
+      	COMBO_IDTranche=nIDTranche
+      END
+      
+      // Valeur de retour par défaut
+      MaFenêtre..ValeurRenvoyée = Faux
+     type : 34
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FEN_Fenêtre1
+resources :
+ string_res :
+  identifier : 0x19e8c1ea0126d913
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAAB61gkSoNutTP/vjkR9bw3n+r9bjErVFaFgCtn7kzUOHu1t7JBxBUNQc+r/BaoOaL7oFru6yb3qu7zC19ih47qPjyZso3Ed2raS+rEGxqrBASY9t74R4FmtWZ5ygDydpMBlF2xhZ6OtqwT7BReHvUrVBuRS4rt7/ZCoWVIg1+jhiM9tjC51Ehon4Skkn/pKVAS++gb/

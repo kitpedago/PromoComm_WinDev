@@ -1,0 +1,70 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : CTableurPlanning
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1d73d0f1009d4983
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      CTableurPlanning is a Class
+      	LePlanning is xlsDocument
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 2122269582937704835
+     type_code : 27
+     code : |1-
+      PROCEDURE Constructor()
+      xlsAddWorksheet(LePlanning,"Nouveau",1)
+      //LePlanning.xlsAddWorksheet("Nouveau",1)
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 2122269582937770371
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+     type : 655360
+   -
+     name : Ecrire
+     procedure_id : 2122270781233728503
+     type_code : 12
+     code : |1+
+      Procédure Ecrire()
+      MyCell is xlsCell
+      
+      MyCell.Value=123
+      MyCell.AlignmentH=haRight
+      
+      LePlanning..Cell[1,1]=MyCell
+     type : 458752
+   -
+     name : Sauve
+     procedure_id : 2122273680336738401
+     type_code : 12
+     code : |1-
+      Procédure Sauve()
+      xlsSave(LePlanning, "Z:\Projets WinDev\PromoComm\_data\test.xlsx")
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1d73d0e700972477
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

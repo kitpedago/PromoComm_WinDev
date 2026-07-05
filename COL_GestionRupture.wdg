@@ -1,0 +1,543 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_GestionRupture
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x18bd906d0099c927
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes :
+   -
+     code : |1-
+      STRuptureDynamique est une structure
+      	NomRupture est une chaine
+      	NomColonne est une chaine
+      	Libellé est une chaine
+      	Couleur est un entier
+      FIN
+      
+      // Tableau qui mémorise les colonnes ayant une rupture dynamique
+      gtabRuptures est un tableau de STRuptureDynamique
+      
+      // Fichier de mémorisation
+      gsFichierMémorisation est une chaine = SysRep(srAppData) +[fSep]+ ProjetInfo(piNomProjet) +[fSep]+ "RuptureTable.faa"
+      
+      // Charge les ruptures précédemment définies
+      TableRuptureCharge()
+     type : 720896
+   -
+     code : |1+
+      // Enregistre les ruptures définies
+      TableRuptureSauve()
+     type : 720898
+  procedures :
+   -
+     name : TableRuptureRestaure
+     internal_properties : IQAAACAAAAC2vg4E6X1PY/+F4JYILxENjNszkKg4hWq2JGRzeFx/jRSYCJVXu4pu+Vp7GAQ4lFPbKIcb2nC3Snvzcc1gF2vOcJ4fuPfB1dbMLhozGIA071dn8WPhRMJ/tiEaj4Ig/DIokzgIxhat59F4hhPHXgNx3pCi8/4U87/iuwHZfhzPHG+538ERt9/f83Qlbf3N292xA6/QrHkx/ggLqZROclgb1kv1i6UuFmJvOQv/7xxfAba6txs5Fbq9
+     procedure_id : 1782739898360204378
+     type_code : 15
+     code : |1-
+      // Résumé : Réapplique les ruptures définies sur un champ Table
+      // Syntaxe :
+      //TableRuptureRestaure (<oTable> est champ)
+      //
+      // Paramètres :
+      //	oTable (champ) : Champ Table sur lequel les ruptures doivent être réappliquées
+      // Valeur de retour :
+      // 	Aucune
+      //// Traitement automatique des exceptions :   exécuter le bloc de code CAS EXCEPTION:
+      //
+      
+      PROCEDURE TableRuptureRestaure(oTable est un champ)
+      
+      // Parcourt le tableau des ruptures mémorisées
+      pour tout element stUneRuptureColonne de gtabRuptures
+      	
+      	// Si la table de la rupture mémorisée correspond à la table en cours
+      	si stUneRuptureColonne.NomColonne [~ oTable..nomcomplet ALORS
+      		
+      		// Récupère la colonne
+      		oColonne est un champ <- {stUneRuptureColonne.NomColonne, indchamp}
+      		
+      		// Réapplique la rupture
+      		TableRuptureAjoute(oColonne, stUneRuptureColonne.couleur)
+      		
+      	FIN
+      	
+      FIN
+      
+      // Ajoute le traitement de mise en forme du menu contextuel
+      oTable..Traitement[trtAffichageMenuContextuel]..Avant = TableRuptureMenuCtx
+      
+      CAS EXCEPTION:
+      ExceptionPropage("Exception en restauration des ruptures de la table")
+     type : 458752
+   -
+     name : TableRuptureCharge
+     internal_properties : IQAAACAAAAC1PKryacYfWQXrzZrYgUuSTlZ2hRTiLafML1omyeQbKewJatV9yTEkD5/0YKuAVKUFGqin7rF9bSOn/nDpKyLUuqua6lCE4Mqjj87tS97/hKCYjnEbHBl2df6bALolQXvGPvQcaPtAlLpFoJcYGyKLEHby590jDDdQvbTIAG8yLwm9ucM6QQ==
+     procedure_id : 1782739898360269945
+     type_code : 15
+     code : |1-
+      // Résumé : Charge les ruptures des tables
+      // Syntaxe :
+      //TableRuptureCharge ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Traitement automatique des exceptions :   exécuter le bloc de code CAS EXCEPTION:
+      //
+      
+      PROCEDURE PRIVEE TableRuptureCharge()
+      
+      bufContenu est un buffer
+      
+      // Le fichier de mémorisation doit exister
+      si ffichierexiste(gsFichierMémorisation) = faux alors retour
+      
+      // Récupère la mémorisation
+      bufContenu = fchargebuffer(gsFichierMémorisation)
+      
+      // Désérialise le contenu dans une variable adaptée
+      deserialise(gtabRuptures, bufContenu, psdBinaire)
+      
+      CAS EXCEPTION:
+      ExceptionPropage("Exception au chargement des ruptures")
+     type : 458752
+   -
+     name : TableRuptureSauve
+     internal_properties : IQAAACAAAAC1PKryacYfWQXrzZrYgUuSTlZ2hRTiLafML1omyeQbKewJatV9yTEkD5/0YKuAVKUFGqin7rF9bSOn/nDpKyLUuqua6lCE4Mqjj87tS97/hKCYjnEbHBl2df6bALolQXvGPvQcaPtAlLpFoJcYGyKLEHby590jDDdQvbTIAG8yLwm9ucM6QQ==
+     procedure_id : 1782739898360335513
+     type_code : 15
+     code : |1-
+      // Résumé : Enregistre les ruptures de la table
+      // Syntaxe :
+      //TableRuptureSauve ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Traitement automatique des exceptions :   exécuter le bloc de code CAS EXCEPTION:
+      //
+      
+      PROCEDURE TableRuptureSauve()
+      
+      bufContenu est un buffer
+      
+      // Sérialise le tableau des ruptures
+      serialise(gtabRuptures, bufContenu, psdBinaire)
+      
+      // Mémorise les ruptures des tables dans un fichier
+      frepcree(fextraitchemin(gsFichierMémorisation, fDisque+fRépertoire))
+      fSauveBuffer(gsFichierMémorisation, bufContenu)
+      
+      
+      CAS EXCEPTION:
+      ExceptionPropage("Exception en sauvegarde des ruptures")
+     type : 458752
+   -
+     name : TableRuptureExiste
+     procedure_id : 1782739902655368376
+     type_code : 15
+     code : |1-
+      // Résumé : Indique si une rupture existe ou non
+      // Syntaxe :
+      //[ <Résultat> = ] TableRuptureExiste (<oTable> est champ, <sNomRupture> est chaîne)
+      //
+      // Paramètres :
+      //	oTable (champ) : Champ table
+      //	sNomRupture (chaîne ANSI) : Nom de la rupture
+      // Valeur de retour :
+      // 	booléen : Vrai si la rupture existe, Faux autrement
+      //
+      PROCEDURE PRIVEE TableRuptureExiste(oTable est un champ, sNomRupture est une chaine) : booleen
+      
+      // Récupère la liste des ruptures
+      sListeHautRupture est une chaine = TableRuptureListe(oTable, ruptHautEtBas)
+      
+      // Renvoie la présence du nom de la rupture demandée est présent dans la liste
+      renvoyer (sListeHautRupture [~] sNomRupture)
+     type : 458752
+   -
+     name : TableRuptureOccurrence
+     procedure_id : 1782739902655433943
+     type_code : 15
+     code : |1-
+      // Résumé : Renvoie le nombre de ruptures définies dans un champ Table
+      // Syntaxe :
+      //[ <Résultat> = ] TableRuptureOccurrence (<oTable> est champ)
+      //
+      // Paramètres :
+      //	oTable (champ) : Champ Table
+      // Valeur de retour :
+      // 	entier : Nombre de ruptures
+      //
+      PROCEDURE PRIVEE TableRuptureOccurrence(oTable est un champ) : entier
+      
+      // Récupère la liste des hauts de rupture
+      sListeHautRupture est une chaine = TableRuptureListe(oTable, rupthaut)
+      
+      // Si la liste est vide, il n'y a aucune rupture
+      si sListeHautRupture = "" alors renvoyer 0
+      
+      // Le nombre de rupture correspond au nombre de RC de la chaîne +1
+      renvoyer (sListeHautRupture.Count(RC) + 1)
+     type : 458752
+   -
+     name : CouleurLisible
+     procedure_id : 1782740044380016235
+     type_code : 15
+     code : |1-
+      PROCEDURE CouleurLisible(LOCAL nCouleurOrigine est un entier) : Couleur
+      
+      // Charge la couleur dans une variable de type Couleur
+      CouleurOrigine est une couleur = nCouleurOrigine
+      
+      // Appelle la procédure utilisant la syntaxe avec une variable de type Couleur
+      renvoyer COuleurlisible(CouleurOrigine)
+     type : 458752
+   -
+     name : CouleurLisible
+     internal_properties : IQAAACAAAABRJkdTtcROvMpu7/LMcdr4yIigSxA9LlbZ+7u39+2yoiWTDVjXRt8fuTpIIx80BVN8vDKf/FnXkMBoDuVCTLjiLX61PgrL7SCm/+Kjfsn2bvuSXVk1b06Q4vxdoPXECMcRRkFAgp7TnH39hLFfnvdNkxDBB0PPoMx0/K8HS85FN5d2d4BGrSo=
+     procedure_id : 1782740044380016235
+     type_code : 15
+     code : |1-
+      PROCEDURE CouleurLisible(LOCAL CouleurOrigine est une Couleur) : Couleur
+      
+      nLuminosité est un entier
+      rLuminance est un réel
+      CouleurRetour est une Couleur
+      
+      // Calcul de la luminance de la couleur passée en paramètre
+      rLuminance = 1 - (0.299 * CouleurOrigine..Rouge + 0.587 * CouleurOrigine..Vert + 0.114 * CouleurOrigine..Bleu)/255
+      
+      // En fonction de la luminance, la couleur d’écriture doit avoir une faible ou une forte luminosité
+      SI rLuminance < 0.5 ALORS
+      	// Faible luminosité
+      	nLuminosité = 12
+      SINON
+      	// Forte luminosité
+      	nLuminosité = 88
+      FIN
+      
+      // La couleur renvoyée conserve la tonalité et la saturation
+      CouleurRetour = TSL(CouleurTeinte(CouleurOrigine), CouleurSaturation(CouleurOrigine), nLuminosité)
+      
+      // Renvoie la couleur inverse trouvée
+      RENVOYER CouleurRetour
+     type : 458753
+   -
+     name : TableRuptureAjoute
+     internal_properties : IQAAACAAAABLb/FtX9DqL+BloE8t+cqbUqRH42EZ3VWwVovHuFzorVWE89XAGC+bLGp47uY2XB8LeYuFcoTTJyQZDr/XgmSt5o6ZwuL8f0y+/cIxvFH1ABUfmztuoJliAwf9d5yoia6+kJlLk4UFco0RJyY9YjrJ1MX5CFOjXzy2YpL0AMg8c9Rbwe9xH4tC5mhHylYO5cxkJdMIoOATrUnh
+     procedure_id : 1782740263423399940
+     type_code : 15
+     code : |1-
+      // Résumé : Ajoute une rupture dynamique sur une colonne de table
+      // Syntaxe :
+      //TableRuptureAjoute (<oColonne> est champ [, <nCouleurFond> est entier])
+      //
+      // Paramètres :
+      //	oColonne (champ) : Colonne sur laquelle il faut appliquer la rupture
+      //	nCouleurFond (entier - valeur par défaut=-3) : Couleur de fond de rupture
+      // Valeur de retour :
+      // 	Aucune
+      //// Traitement automatique des exceptions :   exécuter le bloc de code CAS EXCEPTION:
+      //
+      
+      PROCEDURE TableRuptureAjoute(LOCAL oColonne est un champ, LOCAL nCouleurFond est un entier = CouleurAutomatique)
+      
+      // Récupère le nom de la colonne
+      sNomCol est chaîne = oColonne..nom
+      
+      // Récupère la table dans laquelle se situe la colonne
+      oTable est un champ <- ParentObjet(oColonne)
+      
+      // Si la rupture est déjà présente, ne rien faire
+      si TableRuptureExiste(oTable, "RUPT_"+sNomCol) alors
+      	ToastSupprimeTout()
+      	toastaffiche("La rupture est déjà présente pour cette colonne", toastcourt, cvmilieu, chcentre)
+      	retour
+      FIN
+      
+      // Ajoute une rupture sur la colonne
+      oRupture est Champ <- RuptureAjoute(oColonne, "RUPT_" + sNomCol, ruptHaut)
+      // Si la couleur n'est pas définie, il faut en définir une
+      si nCouleurFond = CouleurAutomatique ALORS
+      	// Définit l'indice de couleur par défaut (le nombre de rupture
+      	nIndiceCouleur est un entier = tableRuptureOccurrence(oTable)
+      	// Récupère la couleur correspondante
+      	nCouleurFond = donnecouleur(nIndiceCouleur)
+      	// Si cette couleur est déjà appliquée à une rupture
+      	tantque gtabRuptures.Seek(tclineaire, "Couleur", nCouleurFond) > 0
+      		// Passe à la couleur d'indice suivant
+      		nIndiceCouleur++
+      		nCouleurFond = DonneCouleur(nIndiceCouleur)
+      	FIN
+      	
+      FIN
+      // Applique la couleur de fond
+      oRupture..couleurfond = nCouleurFond
+      
+      // Ajoute un champ Libellé dans la rupture
+      oLibellé est un Champ <- ChampCrée(oRupture..NomComplet + ".LIB_RUPT_"+sNomCol, typLibellé, oRupture..X+32, oRupture..Y, oTable..largeur-32, oRupture..hauteur, Vrai)
+      // Applique le style de sous titre du gabarit
+      changestyle(oLibellé, "LIB_Sous-Titre")
+      // Applique une couleur lisible au libellé
+      oLibellé..Couleur = couleurlisible(nCouleurFond)
+      // Cadre le libellé verticalement
+      oLibellé..CadrageVertical = cvmilieu
+      
+      // Ajoute un champ Bouton dans la rupture pour la supprimer
+      oBouton est un champ <- champcree(oRupture..Nomcomplet + ".BTN_RUPT_"+sNomCol, typbouton, oRupture..X + oTable..largeur - 50, oRupture..Y + oRupture..hauteur/2-12, 24, 24, vrai)
+      // Supprime le libellé par défaut du bouton
+      oBouton..libelle = ""
+      // Applique le style de suppression sans libellé
+      ChangeStyle(oBouton, "BTN_Supprimer_SansLib")
+      // Ancre le bouton à droite
+      oBouton..Ancrage = ancreDroite
+      // Ajoute une bulle
+      oBouton..Bulle = "Cliquez pour supprimer cette rupture"
+      // Définit le traitement de clic du bouton, pour supprimer la rupture
+      oBouton..Traitement[trtClic] = SupprimeRupture
+      
+      	procedure interne SupprimeRupture()
+      	
+      	// Mémorise le nom de la rupture
+      	soit sNomRupture = oRupture..Nomcomplet
+      	
+      	// Supprime la rupture du tableau de mémorisation
+      	soit nIndice = gtabRuptures.Seek(tcLinéaire, "NomColonne", remplace(sNomRupture, ".RUPT_", "."))
+      	si nIndice > 0 ALORS
+      		gtabRuptures.Delete(nIndice)
+      	Fin
+      	
+      	// Supprime la rupture courante
+      	RuptureSupprime(oRupture..nom)
+      	
+      	FIN
+      
+      // Définit le traitement d'affichage de la rupture pour remplir le libellé
+      oRupture..Traitement[trtAffichageLigne] = AffichageRupture
+      
+      	PROCEDURE INTERNE AffichageRupture()
+      	
+      	// Remplit le libellé avec la valeur de la colonne
+      	oLibellé[IndiceEnCours] = oColonne
+      	
+      	FIN
+      
+      // Mémorise cette rupture
+      si gtabRuptures.Seek(tcLinéaire, "NomColonne", oColonne..nomcomplet) <= 0 alors
+      	gtabRuptures.Add([oRupture..nomcomplet, oColonne..nomcomplet, oColonne..libelle, nCouleurFond])
+      Fin
+      
+      // Force le réaffichage de la table pour afficher la rupture
+      TableAffiche(ParentObjet(oColonne))
+      
+      CAS EXCEPTION:
+      ExceptionPropage("Exception en ajout de rupture")
+     type : 458752
+   -
+     name : TableRuptureAjoute
+     internal_properties : IQAAACAAAAC1PKrya9V4bJ0j15jKpeWsPiauVRKGwzFwU2yQ9yxlZ0jtdmH3QRvCZwfOFmVsCu81soC/9C3LE78jwLLHayzaantiP0XZ+eW4VOOotH+2xflhyfZY+dqpisPQ11O+IFQ/t38ZfZghh1tmcQYNCHkcid/t9CqQdR51anEXMRAUBhO9ucM6QQ==
+     procedure_id : 1782740263423399940
+     type_code : 15
+     code : |1-
+      // Syntaxe :
+      // TableRuptureAjoute (<sNomColonne> est chaîne [, <nCouleurFond> est entier])
+      //
+      // Paramètres :
+      //	sNomColonne (chaîne ANSI) :  Nom complet de la colonne sur laquelle il faut appliquer la rupture
+      // 	nCouleurFond (entier - valeur par défaut=-3) : Couleur de fond de rupture
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Traitement automatique des exceptions :   exécuter le bloc de code CAS EXCEPTION:
+      //
+      PROCEDURE TableRuptureAjoute(LOCAL sNomColonne est une chaine, LOCAL nCouleurFond est un entier = CouleurAutomatique)
+      
+      // Récupère le champ correspondant à la colonne
+      oColonne est un champ <- {sNomColonne, indchamp}
+      
+      // Appelle la syntaxe avec le champ
+      TableRuptureAjoute(oColonne, nCouleurFond)
+      
+      CAS EXCEPTION:
+      ExceptionPropage("Exception en ajout de rupture")
+     type : 458753
+   -
+     name : TableRuptureListe
+     procedure_id : 1782993202635798588
+     type_code : 15
+     code : |1-
+      // Résumé : Liste les ruptures d'une table
+      // Syntaxe :
+      //[ <Résultat> = ] TableRuptureListe (<oTable> est champ [, <nTypeRupture> est entier [, <bDétail> est booléen]])
+      //
+      // Paramètres :
+      //	oTable (champ) : Champ Table
+      //	nTypeRupture (entier - valeur par défaut=1) : Type de rupture à lister (constantes WLangage ruptXXX)
+      // 	bDétail (booléen - valeur par défaut=0) : Vrai pour obtenir des informations détaillées sur chaque rupture, Faux pour lister uniquement les noms
+      // Valeur de retour :
+      // 	chaîne ANSI : Liste des noms de ruptures (séparées par RC). Si le détail est demandée, la liste est de la forme <Nom rupture> TAB <Nom colonne> TAB <Libellé colonne> RC ...
+      //
+      PROCEDURE PRIVEE TableRuptureListe(LOCAL oTable est un champ, LOCAl nTypeRupture est un entier = ruptHaut, LOCAL bDétail est un booleen = faux) : chaine
+      
+      sListeRuptures est une chaine
+      nIndiceRupture est un entier = 1
+      
+      // Récupère la description de la première rupture
+      sDescription est une chaîne = TableEnumèreRupture(oTable, nIndiceRupture)
+      
+      // Tant qu'il existe une description de rupture
+      TANTQUE sDescription <> ""
+      	
+      	// Seulement les ruptures de type demandé
+      	SI nTypeRupture <> ruptHautEtBas _et_ sDescription.ExtractString(2) <> nTypeRupture ALORS CONTINUER
+      	
+      	// Mémorise le nom de la rupture
+      	sListeRuptures += [RC] + sDescription.ExtractString(1)
+      	
+      	// S'il faut ajouter des détails
+      	si bDétail ALORS
+      		// Récupère la mémorisation de la rupture dans le tableau
+      		soit nIndice = gtabRuptures.Seek(tcLinéaire, "NomRupture", oTable..nomcomplet+"."+sDescription.ExtractString(1))
+      		SI nIndice > 0 ALORS
+      			sListeRuptures += TAB + gtabRuptures[nIndice].NomColonne +tab+ gtabRuptures[nIndice].Libellé
+      		FIN
+      	FIN
+      	
+      	CONTINUER:
+      	// Rupture suivante
+      	nIndiceRupture++
+      	
+      	// Récupère la description de la rupture suivante
+      	sDescription = TableEnumèreRupture(oTable, nIndiceRupture)
+      	
+      FIN
+      
+      renvoyer sListeRuptures
+     type : 458752
+   -
+     name : TableRuptureSupprimeTout
+     procedure_id : 1782996483990986486
+     type_code : 15
+     code : |1-
+      // Résumé : Supprime toutes les ruptures d'une table
+      // Syntaxe :
+      //TableRuptureSupprimeTout (<oTable> est champ)
+      //
+      // Paramètres :
+      //	oTable (champ) : Champ table
+      // Valeur de retour :
+      // 	Aucune
+      //
+      PROCEDURE TableRuptureSupprimeTout(oTable est un champ)
+      
+      // Parcourt le tableau des ruptures mémorisées pour supprimer celles de la table
+      pour tout element stUneRupture, nIndice de gtabruptures depuisfin
+      
+      	// Si le nom de la colonne source de rupture commence par le nom complet de la table
+      	si stUneRupture.NomColonne [~ oTable..nomcomplet alors
+      		// Supprime cette mémorisation
+      		gtabRuptures.Delete(nIndice)
+      	FIN
+      	
+      FIN
+      
+      // Supprime toutes les ruptures
+      RuptureSupprimeTout(oTable)
+     type : 458752
+   -
+     name : TableRuptureSupprime
+     procedure_id : 1783010399688396926
+     type_code : 15
+     code : |1+
+      // Résumé : Supprime une rupture
+      // Syntaxe :
+      //TableRuptureSupprime (<sNomRupture> est chaîne)
+      //
+      // Paramètres :
+      //	sNomRupture (chaîne ANSI) : Nom de la rupture
+      // Valeur de retour :
+      // 	Aucune
+      //
+      PROCEDURE TableRuptureSupprime(LOCAL sNomRupture est une chaine)
+      
+      // Supprime la rupture du tableau de mémorisation
+      soit nIndice = gtabRuptures.Seek(tcLinéaire, "NomRupture", sNomRupture)
+      SI nIndice > 0 ALORS
+      	gtabRuptures.Delete(nIndice)
+      FIN
+      
+      // Supprime la rupture
+      RuptureSupprime(sNomRupture)
+     type : 458752
+   -
+     name : TableRuptureMenuCtx
+     procedure_id : 1783023460684756854
+     type_code : 15
+     code : |1+
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //TableRuptureMenuCtx ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      PROCEDURE PRIVEE TableRuptureMenuCtx()
+      
+      // Par défaut, affiche l'option d'ajout de rupture
+      {"OPT_Rupture_Ajouter", indChamp}..Visible = vrai
+      
+      // Par défaut, cache les options de suppression de rupture
+      {"OPT_Rupture_Supprimer", indChamp}..Visible = Faux
+      {"OPT_Rupture_SupprimerTout", indChamp}..Visible = Faux
+      
+      // S'il existe au moins une rupture
+      
+      SI TableRuptureOccurrence(MoiMême) > 0 ALORS
+      	
+      	// Affiche les options de suppression
+      	{"OPT_Rupture_Supprimer", indchamp}..Visible = Vrai
+      	{"OPT_Rupture_SupprimerTout", indChamp}..Visible = Vrai
+      	
+      	// Supprime les options existantes de suppression d'une rupture 
+      	nIndice est un entier = 1
+      	TANTQUE MenuExiste("MENU_Ruptures.OPT_Rupture_Supprimer", "OPT_Rupture_Supprimer_"+nIndice)
+      		MenuSupprime("MENU_Ruptures.OPT_Rupture_Supprimer.OPT_Rupture_Supprimer_"+nIndice)
+      		nIndice++
+      	FIN
+      	
+      	// Remplit les sous-options pour supprimer une rupture
+      	nIndice = 1
+      	POUR TOUTE CHAÎNE sUneRupture de TableRuptureListe(moimeme, ruptHaut, vrai) separee par rc
+      		MenuAjouteOption("MENU_Ruptures.OPT_Rupture_Supprimer", "OPT_Rupture_Supprimer_"+nIndice, sUneRupture.ExtractString(3), TableRuptureSupprime, MoiMême..NomComplet +"."+ sUneRupture.ExtractString(1))
+      		nIndice++
+      	FIN
+      	
+      FIN
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x18bd906a0097bb9a
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

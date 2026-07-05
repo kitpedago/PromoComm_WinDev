@@ -1,0 +1,97 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FI_Graph_LIV
+ major_version : 31
+ minor_version : 0
+ type : 8
+ description : ""
+ subtype : 0
+window :
+ name : FI_Graph_LIV
+ identifier : 0x2a252e880dc3f3df
+ internal_properties : IQAAACAAAACWIdw52Biot6oXS/Xj+PIl91w4PaHZZKLmDtLjklCFsgKqSzxc+DnL8jtHPEUd8tu7cIDWCBEmki5xZRPOFBFuJ3UnRZKUFSuuQ2n4ldiIRpSge+T4sCNrWfXHUtfruasCgy1TuRFekeqKClTAryvuoTRSIU5TnBaEmgb0R7YKbjMAP87uyjrCQCTRFE9ky7N/YhFIzTiYKShqID8C50cZsLtYBsj4GSIvVBC6ua1aVIcDjVrgbk3J4WWkMFnC/H2NPkYogQDsV5px+DiASmMLaVABcjsLCIs6B3bkLRUc+QtPqp07t9dK74sR+ND6FFNDYgl10PJkhO90+QDCbnuPk6b1IUteu2mMjH0NTctGkGxztxszt6pIlZs1FlI5n0hcBjtGyPtQRi2Ln9IwmPqov5xRxvNThvs2PnZK7XiUDIdTmbuu4JU1MyKmK8oCnBodp9FYHrapbrmqPGmak9cQ40E68cM1EU3i+MpgJLoBprEXfZ+yCoLCzXBwNUS7AppJALne0qChQ0rHuzojnSF9riuPtlgOZugtFlyHPd9+qIzDY3GhL9zGiLXFdyPeykqdeaLdCy63tnMR0kJQ1lCHV4eCcYl/ohhdYwjLr5434jsu+8/swLmpNym8Kw8FetxjOt0b4U9Xjo94m/+2AV1BOChF3HTTo8Dq60ZX2gZOvmTOLM8gYF1hlo+1zEpUY6yS3cr8VYg/k1218Rpwlg6tLtU70RJ+suSBltM3y3LaVZR5lv6N0fzWtTaJPK6+VeGiNst1vxryhubKxLvkwHr6N3KZag==
+ properties :
+  width : 640
+  height : 480
+ controls :
+  -
+    name : FI_Graph_LIV
+    identifier : 0x2a252e880dc4f3fe
+    internal_properties : IQAAACAAAAApO4jtv3M0l4VFiimeqWkVCoylsUGSLEJTLiHUeDHYu43ENY4nWvWTTFEZPw6xyvBOrnwG9bJQyN0sTQRFHN2LpLeqgiLkTRMHDiYgndeXkvXccVGm5s/H0WXK5uv4B/SN/uLvyMgq3//GAvpQKDzQNt5Qy9dWeGnsd4MANlP7MQvJeic8hyq7No1jPjbe/vNvtHpjV85duwg37qjVbwcOvtTjzwcnEYc5Hzu/Dy2WpLpFf7mnvcZm0fzu+Go3Eg7iOq/Ox/VQuU7FwhPmQUD/e+UrFvj/jWaszekNEphyF5NmkSPVfuQzwjM5ObUJeQjHoW+0hLlAiLzlm/DQcPXiWZBAbWIS3VJ/9sqasODh9iRz0IZVeT1E8vGjuPf0s79NTGQkpC9/uwfrM7BDE8RvggWetCNbcXJjeRog455dsb4ldhIlSaMEWTM9B/S7MB+CEk2UCe97j9gPAa6R8m/cDQ==
+    properties :
+     width : 640
+     height : 480
+     tab_order : 0
+    controls :
+     -
+       name : GRF_SansNom1
+       identifier : 0x2a252f150dcc1ac6
+       internal_properties : IQAAACAAAACx3GngtBopM05BvwddYsU9TPGWW0fUveM+5qCaR/aEF3GwybCnzN/KRVFA2Th4DDPCl7Se+6isR1/oGrEdX9saCADX4ofDGriVH5L3s5sai1vXun/9sdJVbnGZn0JCee9/1A7D70BWWdXRLN4rEgwjZAefUIJjcW6vqF+/+Eni1pWhhn6segv0ViXiyuIBDFhplYO1XHVni2S2GVgbsSBgcVrmJOnKvKoWYhunG79KCmh3oPLyWe4rjqWiznuuc/FjWTCGKx9qfZ5/1RWg43Omq2bGnc9qMr7//YyX7a3nxbl+x6hpF7V2pZdHK1DwfGXkF2f602oGa9wmS95y85Q8k5GMeTy4HWyMXu2BFZdFEX+dkk6oTU3iXDHITN+MPz4md16VuDF2bf+T8ULZdTWgEm6op8EvtP4jo/ciOb9P88jnodeFytH+++yoKednPDYo+d+2KXie3k7aXIxhnSL5ckR5u13gj+pEWllvFZKey8UgFU9l1CSQDooVolArSnOtnD4xJ8JCu5P/+/7o7dlIeMLZgODwkrTp5FB1ZLTIuBKxMShghW7ayYyhaqKuNYm+T9pi440aYFmKuRkV6M5EY86yQLSA/bRGoJW4EkXytcEOpUedPu728ussIk7BZ8Q3TxiS7UUSMXHCo17RN14KBVC5e4o5jtv4GKL/gicfdyvhqeP41lodu3owzkuJsVdnxmcTFBQ3cy+FjDmZJenF5XVx7dNFRpc4Jd31mYejqdF7xCZJpWi90zV4vcRWeSgSCQQR77wMTQ2gPV9zYLkbFbDo5wOWJWjmam0UuVGoGwjd2WiRfr6sKlhCbNdYExDWmmOHMkNHYhe2A9dpiRGxvcVBfrp/P0ehaz4taWJjnncE+JLG4cbJFcoVqbsbVniLy8X8vJli6rtvS5806mA1n+3U4XvsEcf8cF9sruVBdglmSt7d+dUk0Xr4aPcAecdVGjLT26xo9yawFWN+cyK7udWhdCxjap9YJoJ9RF1+hf202xavQE3S4vYA6XdwDkvQGftR/1i4mwBZ65G7wtZcwFOF9EZtz+kdfLTAF24yx4K8x2vFUfcfdmtxLI4bcEkBwSggezA1hFl9o41AIF+HBOGSbEMH+QAFjs1XSS2++Ofy5Eo4pAKkpJh4u3tOmMU5/+wRhohZq9RrUwbuJ097ljtp25p7vin/3FE+XH5Uzsvlr9964ypMuMds5yBA+B86YZYXBE1fl6gEkb21L7TYfO+UBYkS8Xt6fP2FfiLFXmjaxj54uX/oKJWNBBk6YXR8S19traS5HpuUzOIcPWQRBVOuSSXmlSr0cYiioP4FSHp6IUjH/uLPf9w3PmhRvWVfZhYM4OuCvN3QaZUJMVxlFkfcIaPDYTYvsgOgxfQ5T0Ceawr57LKK0+cqKukC3QB3Q1QDA85E385Fgzu+oCGXa/u1voIMDTfhcdinJ8IzJXoR5zz0xVMOEU0NWqCoU0q1DyrUsgDGge+SwnVeJBueJhFyc1sQiLAAuGuYFmekTzvZBRZuj2jus6Baaqsr0gkZSJ5siSm/tH5VbBEqtf2dJ/+89K87w3oDBRh2wUaGMqK9L+i5YXoi+aT4zwM3G+q8LzJTwz/Xikdx6g+I+4OZLYA9OeuCat9pfffL2n1acS0IDEZK/IuHEV3KxIHbgO7PXy6b9Z/gJbYIQ64K
+       properties :
+        x : 16
+        y : 23
+        width : 618
+        height : 457
+        caption :
+         fr-FR : "&Graphe"
+        anchor : 10
+        tab_stop : 0
+        take_focus : 0
+        accelerator_key : 65535
+       type : 33
+       code_elements :
+        type_code : 72
+        p_codes : []
+     -
+       name : FRM_Titre
+       identifier : 0x2a2531e80e4623f8
+       internal_properties : IQAAACAAAABNSpQuHZ0iRKDQRxfO0XswKfFnpM4UHH3xvZfUNNpyQk+oea6gheraXc677DStgUxo+Zm7n3wvGn/HCkBq5B3FPH4BLxYdfhykBDg7Mit16eE5i/vItxGSBMZ0aQECWw0sdSIWjGl2o7EsmVrI0B7Sj/2i13o1MlcNHdFd83FsIAJImzzT9XJQIXECGfWHeo5nnYP7foHn5Pb3o0KsbHHdReflNAl5T5IhoGL6SSkpG91hK1PHtYqgSgNYrx37I0CMXt+S1rSfgaU9f0rBP+bVp29546qZmDATzFxnPRjGo49QkXY3UR2f5FKV3wtSqNLElhEwoVkXwM6oXDzkpZDLSOYOUhAYoVwabLOUjLBL+CfzmN9Opj2GSLsMuPFHGSqxxgHu4o0idM1UmJKxnqUO0LG+fpl9lchOtgc7pZv/u0DU
+       properties :
+        width : 654
+        height : 5
+        anchor : 8
+        tab_stop : 0
+        take_focus : 0
+       type : 20
+       code_elements :
+        type_code : 32
+        p_codes : []
+    type : 32
+    code_elements :
+     type_code : 70
+     p_codes :
+      -
+        code : |1-
+         Procédure MyWindow(gsImg is string, gsTitle is string, gsNbTitle is string, gsNbValeur is string, gsLink is string, gnCoul is int=0, gnFenParam="")
+         
+         //gdDate is date=datesys()
+         //gdDate..month-=3000
+         
+         //REQ_Tranche_Situation_DernierMois_LIV_Graphique.ExecuteQuery(PromoComm_data_SQLServer,hQueryWithoutCorrection)//,gdDate)
+         stop
+ menu :
+  name : _Menu
+  identifier : 0x2a252e7c0dc0c472
+  internal_properties : IQAAACAAAABYtCkCLhMWoJMWCFzFqZiVzPG7vZpAtgsnALVkvm7TT+jUkR3A0gj1O10sXiJEll9Qvwd2ergWvF7E97sE+S9D/p9k1JieHkkTUbwJEhK4m1ROheWqfQQbqdiL/hlPpS7mKeT5HtqnZFrvYWFwwAAYJC9UtzTAHS27ky4DwlvGaVcI7X9Bu4fpymOPkK+9mUNuHopFuKtYjtdT0kzY4DNqiti5e9cX8lN5RdAcx00O22xCYsqBJzPjXTa6mx/JZSrxu1GJFkToTrYiPaUpdwn0SQOtdiOi3hq8zOlN9Q2z17QfLcR5EHaFnAmVmiZTrQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar : {}
+ actionbar : {}
+ code_elements :
+  type_code : 71
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FI_SansNom1
+resources :
+ string_res :
+  identifier : 0x1a252e7c003dc472
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

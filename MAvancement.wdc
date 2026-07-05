@@ -1,0 +1,77 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : MAvancement
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1d4f358c02f2a53c
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      MAvancement est une Classe <mapping=Avancement>
+      
+      	// Le code se trouvant entre <MAPPING> et <FIN> est généré automatiquement.
+      	// Il sera effacé et recréé entièrement à chaque génération depuis le menu contextuel
+      	// du fichier dans l'explorateur de projet "..Regénérer la classe modèle".
+      	<MAPPING>
+      	m_nIDListeAvancement		est un entier				<mapping=IDListeAvancement, clé unique>
+      	m_sDomaine					est une chaîne UNICODE		<mapping=Domaine>
+      	m_sCode						est une chaîne UNICODE		<mapping=Code>
+      	m_sLibelle					est une chaîne UNICODE		<mapping=Libelle>
+      	m_sLibelleMission			est une chaîne UNICODE		<mapping=LibelleMission>
+      	m_bAvecHonoGestion			est un booléen				<mapping=AvecHonoGestion>
+      	m_bAvecAppelFondClient		est un booléen				<mapping=AvecAppelFondClient>
+      	m_bAvecEquivLgt				est un booléen				<mapping=AvecEquivLgt>
+      	m_nOrdre					est un entier				<mapping=Ordre>
+      	m_rPourcentageStandard		est un réel sur 4 octets	<mapping=PourcentageStandard>
+      	m_sPlanningTxt				est une chaîne UNICODE		<mapping=PlanningTxt>
+      	m_nCouleurJalonFond			est un entier				<mapping=CouleurJalonFond>
+      	m_nCouleurJalonPolice		est un entier				<mapping=CouleurJalonPolice>
+      	m_rPourcentageAvancement	est un réel sur 4 octets	<mapping=PourcentageAvancement>
+      	m_bGanttAffiche				est un booléen				<mapping=GanttAffiche>
+      	m_bGanttJalon				est un booléen				<mapping=GanttJalon>
+      	m_nGanttDureeDepuisStade	est un entier				<mapping=GanttDureeDepuisStade>
+      	m_nCouleurPeriodeFond		est un entier				<mapping=CouleurPeriodeFond>
+      	m_nCouleurPeriodePolice		est un entier				<mapping=CouleurPeriodePolice>
+      	m_nGanttDureeJusquaStade	est un entier				<mapping=GanttDureeJusquaStade>
+      	m_bAvecArchive				est un booléen				<mapping=AvecArchive>
+      	m_bAvecSuivi				est un booléen				<mapping=AvecSuivi>
+      	<FIN>
+      
+      	
+      FIN
+     type : 131072
+  procedures :
+   -
+     name : Constructeur
+     procedure_id : 2111965625721267516
+     type_code : 27
+     code : |1-
+      PROCEDURE Constructeur()
+     type : 589824
+   -
+     name : Destructeur
+     procedure_id : 2111965625721333052
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructeur()
+      
+     type : 655360
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1d4f358c02fba56b
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

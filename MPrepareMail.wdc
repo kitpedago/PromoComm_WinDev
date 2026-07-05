@@ -1,0 +1,70 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : MPrepareMail
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1c45a09c043683b6
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      MPrepareMail est une Classe <mapping=PrepareMail>
+      
+      	// Le code se trouvant entre <MAPPING> et <FIN> est généré automatiquement.
+      	// Il sera effacé et recréé entièrement à chaque génération depuis l'analyse.
+      	<MAPPING>
+      	m_nIDPrepareMail	est un entier			<mapping=IDPrepareMail, clé unique>
+      	m_nIDModeleMail		est un entier			<mapping=IDModeleMail>
+      	m_sSujet			est une chaîne UNICODE	<mapping=Sujet>
+      	m_sCorps			est une chaîne UNICODE	<mapping=Corps>
+      	m_bModeBrouillon	est un booléen			<mapping=ModeBrouillon>
+      	m_sDestinataire		est une chaîne UNICODE	<mapping=Destinataire>
+      	m_sDestinataireCC	est une chaîne UNICODE	<mapping=DestinataireCC>
+      	m_sDestinataireCCI	est une chaîne UNICODE	<mapping=DestinataireCCI>
+      	m_dhDateEnvoi		est une dateheure		<mapping=DateEnvoi>
+      	<FIN>
+      	
+      FIN
+     type : 131072
+  procedures :
+   -
+     name : Constructeur
+     procedure_id : 2037210998401303478
+     type_code : 27
+     code : |1-
+      PROCEDURE Constructeur()
+     type : 589824
+   -
+     name : Destructeur
+     procedure_id : 2037210998401369014
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructeur()
+     type : 655360
+   -
+     name : PrepareMail_Ajoute
+     procedure_id : 2037211981956842609
+     type_code : 12
+     code : |1+
+      Procédure PrepareMail_Ajoute()
+      MemoryToFile(MPrepareMail,PrepareMail)
+      PrepareMail.Add()
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x181202850006c2e1
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

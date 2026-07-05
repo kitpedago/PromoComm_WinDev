@@ -1,0 +1,95 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : ETAT_SansNom1
+ major_version : 31
+ minor_version : 0
+ type : 3
+ description : ""
+ subtype : 0
+report :
+ identifier : 0x59cdf53d0008d20d
+ internal_properties : IQAAACAAAADZZlWMi308aAzOylbvLI/M15qX8Qw4OzgwlVkectsKDAwobW+PitjGJapiwBOhiBUUx5NlufWD5pwRKYlGNv76WgPqjxIWnHBySpks8n4zuiqDTcDhFYPKTbYiXB9SzzB4YSeRjAe723MS42wiLIH6CQa9QriPwzyDrXxWz9kPaCTnXPhbss/3DAUE4O8tZ/yT/AafKPPhidm2ODmKHewClbARA4pxzQWVnHXNjzU4B+vYAOzGUQW6yXoj++B3RASB37U2VOsYiaqsvf4RD44hCGk3LgCn8zpS1/QHmfdDCF7HxQXSxaJU1vdMPXJ4ilml3Dl7H2yWFFTYijCNAo/BzGLBCYAa9F/5H3xDXTIhVMwyQ2+mt9aZQ8y0a0htvyijMBiylUYMrd74J3gyyVvTUD8lGP+h0yXW8VA2/CwsyF9YgF9vSkcQeljgZvisn36+mGQD3EYaa9wezw49EhPhZsYWp0DrUOLlxu2eHxpkWzpN0so8dBM5vpmjNDFDUVbSi3u2bbjg11k3ANcvSycYqBb4Sr+AxQCDB0f17zRLDnYW1ZbVh1ijxf9Y/2cmd/zUVV2YuXBatezTHHgpVBBLYM8dHqSjY/tvapQ55BOqkS20ZPEdb00V6xPPaEzzNySL2QzB8bzz+ehumRJDyC4j5zGSX+WTaWpkM5zkVgLGmLikpDUt+MBhqFxHgRXMBFBnpFghnAgARB4KDUcxQqjuUFCuZUiAANJMyxKxTcWW6d0akExklWbFcj04r/OY1HpGOhff7ZcaYqxTxq0TrbqSLDu+XhQdwrmHdHt/c9RW/wtHlqNnNoSqzUfZ/45TqyEt8l4nTBgkGvmrfg8ke+EYMvY6
+ languages :
+  - fr-FR
+ blocks :
+  -
+    name : DEBUT_DOCUMENT
+    identifier : 0x59cdf56b00358669
+    internal_properties : IQAAACAAAACvS8I/4WbfgY0r9PkyuYDFqLNHPnCbT+SlLGjStnvBrIQSdP5XPM/NPahonOFDHjFtdvNB3VJz6Ha/Q+aJknvmWz/JyQuo5mZGgTPAqK90sfmyC2Px3QqTAz71jumvBiE0AmskOU6vWvpptMMBODIr6yX7zr3HJu1P8GNg4i5CNuM9u4z558DgMnJVwlDMKDRzSSSiv/hBSpxLaTqPqDXQb5nbvr4atO1yjqrvDZ17f6G2oPnwVrN3ppqO0o/VUUriAISn/z0FeHKgrA==
+    properties :
+     width : 277.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes :
+      -
+        type : 327697
+        enabled : false
+  -
+    name : HAUT_DE_PAGE
+    identifier : 0x59cdf56b00388669
+    internal_properties : IQAAACAAAABvKE0VemGWpVcEvSy1voWwKPCsuzV9xV2teGFVgOA70De9j7dDXAI15YGKGbuZzHEOeQkyCAPwxFVwgOxCnMbU2kBlwp7H6ehuqobr7I0UQN2WmZsidp59rygBjktAX6gQl9kKfx7lSl+kHZXjMH2XumlpF1wS3Ea6o3k3ChQk72lhS2qwC/dPjwHe4GaCIOpqp3uOREhPPfSKu24K9s4GAdAoP54BawiKyBPz6NlaF/yMTK1zjKrOOiyD9viJ4mX1SW4CWEzmZw==
+    properties :
+     y : 10.
+     width : 277.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes :
+      -
+        type : 327697
+        enabled : false
+  -
+    name : CORPS
+    identifier : 0x59cdf56b003b8669
+    internal_properties : IQAAACAAAACDW1BSQq8Tw4XiHfZrXpmu1hoFcaFwiXLfh9LwpMNPnMrwDO9T6c7zCiBma2k36+/WMg7y09mJu45IqYAtZGOwCfpQnYnnpfPyJh0fEeG3SCDjbu1TJSuyjqQtP/mMQhBIP9MFsT7rMncxjIo/xeiO1MMnz+pEpKYtycQ7xs8VmmSIU+co+HVpMHTw3F5xDKG/U8ZhK7rrHl/xPB+AayxblyiEHQygnnX4VBSMTKg4M0lDmxrMdVuzJLIkXPg=
+    properties :
+     y : 20.
+     width : 277.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes :
+      -
+        type : 327697
+        enabled : false
+  -
+    name : BAS_DE_PAGE
+    identifier : 0x59cdf56b003e8669
+    internal_properties : IQAAACAAAABhLpM78GmOvUp2ecRV3ouseqJZift3gUvDghkSVlEZPqm/LSe9HUZhe1/a5+UWLYNSYUydqeQ2RctGkK0KtMKkykI9kH0YtuRGBvYQ+6ZH93Rf1DhiuW3Eqm2+vF481Jvfj8+HF+LJQOMogSl4hPERcMvlcP0HSzJ7rJL28xANW+0ONs9MejUzoQHs1jVfx5Ui17rNB61SIMlfjVMB542ZXnFHbW49i7RC4EqE6qmm9xhu3ttJzavdw7UGs/34m7tHGzTMAlroaQ==
+    properties :
+     y : 30.
+     width : 277.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes :
+      -
+        type : 327697
+        enabled : false
+  -
+    name : FIN_DOCUMENT
+    identifier : 0x59cdf56b00418678
+    internal_properties : IQAAACAAAACxSdolg1wZwz8Vjiuox8qLprlNwmVqBVIPCv7IYBvILfbr0JsdfjmlBVL8kYYCYLfW99NRv9AHG0Jzl9BoZ7zuWyMf1pMp6TF2Edr1/pVLNU6RRujsrFmXx/LhNu3FbklqtpEr9XnciS0oRRxa0kKxuV+JtJAvmdM+wUX6NdjL2xC3V/PgDk8GQCiTjGK2fp7pQBSccc4rPFrx6iMsE/AtSpLeveO3j26LXGgqwceVna8EVhNqpQVLWtpCYo/5rbZCkGAPj0kJdHSirg==
+    properties :
+     y : 40.
+     width : 277.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes :
+      -
+        type : 327697
+        enabled : false
+ code_elements :
+  type_code : 13
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+resources :
+ string_res :
+  identifier : 0x19cdf56b006e8659
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==

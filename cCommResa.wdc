@@ -1,0 +1,211 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : cCommResa
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1ab79463048b6d0c
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      cCommResa is a Class
+      	m_nIDLot is int
+      	m_nIDcommercialisation is int
+      	m_dDateResa is datetime=DATE_NULL
+      	m_dDateActe is datetime=DATE_NULL
+      	m_dDateAnnul is datetime=DATE_NULL
+      	m_ctrlTable is Control
+      	m_nPrixVentetReelTTC is currency
+      	m_nTxCommVendeur is real
+      	m_nTxRepartitionComm is real
+      	m_sAcquereur is string
+      	m_nIDAcquereur is int
+      	m_tabIDVendeur is array of int
+      	m_nEvenement is int
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 1925170518723161356
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 1925170518723226892
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+     type : 655360
+   -
+     name : CommVendeur_AnnulationResa
+     procedure_id : 1946333897057389229
+     type_code : 12
+     code : |1+
+      procedure CommVendeur_AnnulationResa()
+      
+      LoadCommercialSelonResa()
+      AddCommVendeur()
+     type : 458752
+   -
+     name : AddCommVendeur
+     procedure_id : 1925170961104961317
+     type_code : 12
+     code : |1+
+      Procédure AddCommVendeur()
+      dDateRglt is date=DATE_NULL
+      dMaDate is date
+      
+      if m_dDateResa<>DATE_NULL then
+      	//fin de mois suivant
+      	dMaDate=m_dDateResa
+      	dMaDate..month+=1
+      	dDateRglt=lastDayOfMonth(dMaDate)
+      else if m_dDateActe<>DATE_NULL then
+      	dMaDate=m_dDateActe
+      	dMaDate..Month+=1
+      	dDateRglt=lastDayOfMonth(dMaDate)
+      else if m_dDateAnnul<>DATE_NULL then
+      	dMaDate=m_dDateAnnul
+      	dMaDate..Month+=1
+      	dDateRglt=lastDayOfMonth(dMaDate)
+      END
+      //if not dDateRglt=DATE_NULL then dDateRglt..Month+=1
+      
+      FOR EACH nIDVendeur of m_tabIDVendeur
+      		CommVendeur.Reset()
+      		CommVendeur.IDCommercialisation=m_nIDcommercialisation
+      		CommVendeur.IDCommercial=nIDVendeur
+      		CommVendeur.DateRglt=dDateRglt
+      		CommVendeur.Pourcentage=m_nTxRepartitionComm
+      		CommVendeur.TxCommVendeur=m_nTxCommVendeur
+      		CommVendeur.Evenement=m_nEvenement
+      		CommVendeur.IDLot=m_nIDLot
+      		CommVendeur.MntCommVendeur=::CalcCommVendeur()
+      		CommVendeur.Add()
+      //		HReset(CommVendeur)
+      //		CommVendeur.IDCommercialisation=m_nIDcommercialisation
+      //		CommVendeur.MntCommVendeur=CalcCommVendeur()
+      //		CommVendeur.IDCommercial=nIDVendeur
+      //		CommVendeur.Pourcentage=m_nTxRepartitionComm
+      //		CommVendeur.TxCommVendeur=m_nTxCommVendeur
+      //		CommVendeur.Evenement=EVENEMENT_ACTE
+      //		CommVendeur.IDLot=m_nIDLot
+      //		HAdd(CommVendeur)
+      FIN
+     type : 458752
+   -
+     name : CalcCommVendeur
+     procedure_id : 1946280544901447516
+     type_code : 12
+     code : |1-
+      procédure CalcCommVendeur()
+      moMntComm is currency
+      
+      	moMntComm=Round(m_nPrixVentetReelTTC*m_nTxCommVendeur*m_nTxRepartitionComm,2)
+      	if m_nEvenement=EVENEMENT_ANNULATION then
+      		moMntComm=-moMntComm
+      	END
+      	
+      	result moMntComm
+     type : 458752
+   -
+     name : LoadCommercialisation
+     procedure_id : 1946083908427196542
+     type_code : 12
+     code : |1+
+      procédure LoadCommercialisation()
+      sdReq is SQL Query = 
+      [
+      	SELECT DateResa, DateAnnulation, IDLot, IDCommercialisation, PrixDeVenteReelTTC, IDAcquereur<§cs:6§>
+      	FROM Commercialisation<§cs:6§>
+      	WHERE Commercialisation.IDCommercialisation={paramIDCommercialisation}<§cs:6§>
+      	<§cs:6§>
+      ]
+      sdReq.paramIDCommercialisation=m_nIDcommercialisation
+      sdReq.ExecuteSQLQuery()
+      sdReq.ReadFirst()
+      m_dDateResa=sdReq.DateResa
+      m_dDateAnnul=sdReq.DateAnnulation
+      m_nIDLot=sdReq.IDLot
+      m_nIDcommercialisation=sdReq.IDCommercialisation
+      m_nPrixVentetReelTTC=sdReq.PrixDeVenteReelTTC
+      m_nIDAcquereur=sdReq.IDAcquereur
+      m_sAcquereur=DLookup("Patronyme","Acquereur","IDAcquereur=" + m_nIDAcquereur) + " " + DLookup("Prenom","Acquereur","IDAcquereur=" + m_nIDAcquereur)
+     type : 458752
+   -
+     name : LoadCommercialSelonResa
+     procedure_id : 1946334622906965795
+     type_code : 12
+     code : |1+
+      procédure LoadCommercialSelonResa() <zombie> //GD 22/12/2023
+      
+      RETURN
+      
+      sdReq is SQL Query = 
+      [
+      	SELECT *<§cs:6§>
+      	FROM CommVendeur<§cs:6§>
+      	WHERE CommVendeur.IDCommercialisation={paramIDCommercialisation} AND CommVendeur.Evenement=1<§cs:6§>
+      	<§cs:6§>
+      ]
+      sdReq.paramIDCommercialisation=m_nIDcommercialisation
+      if not sdReq.ExecuteSQLQuery() then
+      	Warning("Erreur LoadCommercialSelonResa: " + HErrorInfo())
+      	return
+      end
+      sdReq.ReadFirst()
+      for EACH sdReq 
+      	m_tabIDVendeur.Add(sdReq.IDCommercial)
+      END
+      
+     type : 458752
+   -
+     name : CommVendeurExists
+     procedure_id : 1956767575309029181
+     type_code : 12
+     code : |1+
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //[ <Résultat> = ] CommVendeurExists ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	booléen : // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      //	nIDLot (entier) : <indiquez ici le rôle de nIDLot>
+      //	nIDCommercialisation (entier) : <indiquez ici le rôle de nIDCommerialisation>
+      //	nEvenement (entier) : <indiquez ici le rôle de nEvenement>
+      PROCEDURE CommVendeurExists():boolean
+      
+      REQ_CommVendeur_simple.ParamEvenement=m_nEvenement
+      REQ_CommVendeur_simple.ParamIDCommercialisation=m_nIDCommercialisation
+      REQ_CommVendeur_simple.ParamIDLot=m_nIDLot
+      REQ_CommVendeur_simple.ExecuteQuery()
+      result (REQ_CommVendeur_simple.NbRec()>0)
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1ab7944b04881027
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

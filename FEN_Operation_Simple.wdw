@@ -1,0 +1,531 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Operation_Simple
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Operation_Simple
+ identifier : 0x23f3b4969d0dad35
+ internal_properties : IQAAACAAAACRU4/eMR2h9rndXXsDilGF9wjIR03cezulrjTYzcdfK/8QrT75bC1Ybz3mM30heiWZlGjPZXESJvE2fInr2/ghvVFt5gMzMfMKatDCEa0X+G12Zz5bfdeYjBAhoAK919/hMVBPwf49UlIBsbFV8k0e0FnmWeaNq4HkCJppzc6Qq+w08V/pK4YrGJHomDK+L4ymTXn8R8xMYHHBU9L0wzedVi2/4zmIxSuyywshWcE/peI3ivdm6cKrTgBjxqUu3OsXlHZgUcTO1PUfgbIQsxkDJzss73TNmyMypkVQHTLkf7fcvcCbYfVi/7F9TZDWiQknwbV9WoHH4lE0jsj/b9fLws3wWojJGKzmg67Gq73r3aAe9GkDOZZV2K9BIUnuIsSwv71O5VCEG4a4dcvwaimReEhhODlphbq0ykq1SQPOYYF/GT/PAfshqMwi0iww54Rin+kgItbeip1m4e02l6HIonn8+YeXY6UeChAqETKkC9hc182FroqQNQ7c70sfkOtNBzs7uHVxsSzNodLwyAdm1EUTJ4oqWmSaRKbF5MSH3KEjvW4n9fLb1CJgEPtXQXlW/9eeDVaI8EkRscwbwC6d4x7aK6E64HxKbOaxhPtIjdDbNG8nNgiqOECBqURFzEDm8kGoMxWvJ9gJ1FSpSTdMYhj1dJvQb0W2bwS8TNjZ1jde/Nhn5DggXpyj2aGaxylokJD6q7za8dVmGDvgDerOMQjn72VtGyAJ/O512KvPlFbqA17iCDLCbHDDBn19mGB5hOtTiirPMsv/u5ZPz1hhTppJiMp0YthX+IxRhEVtElDYqRpSQwXBWoSUanbDszAn7ceOiIO25vk3HMhv/Kpteb5y
+ properties :
+  width : 964
+  height : 477
+  widthClient : 962
+  heightClient : 445
+ controls :
+  -
+    name : BTN_Valider
+    identifier : 0x23f3b4ab9d15018f
+    internal_properties : IQAAACAAAAASdXP85b16aeYMCE8DQzC0AuLU8lxr0kDhLVCQL2ElNqgVM9zuLE5t/q3lGcFMlbUcx+xKj3p3+JBKoVEHygoi/4KDBmB3kuRj5qu+ckVFqYpYT1T/3r2Q57YZAJUqV8fYnOBV0R599RSb0nZjSVOpLiEQ5c/TosdvKzSQT2lmFCWnuEQmQMILQ8tLqWF07FgQwoMWQXT7b7cXyzYaAbLwl7r7M1Rors0dpfD4+cp1QMKN9URQxkay3+MyyxGDaZ9GFqW+DccfHiEwjOikMETFnotiEJnvcBU/ZZHGEfnnThcJOGd5umJt6QNojPgMS3Nf1fDZHKFE3jHyOMMu1ETmZwutBhzeHvVROnFBnlcVrsrc9A82uXaOx3PxA6ylWbN/4tBqTwFOhmk843YSwbDOzjKqphLFUJ7h6pCaOK9Nj3lVk+YFCionKCtkqR8V5KS/klv7kgwSliJpEbWE6TZ9Cu4Z/waKSmvQGP4WEs4bAN0aQr0PI+pwlvFf4gETIbJ7jtabJ1LMb2eUmF4V1ijA0fv4g/b242QG+dRC5RqFpbkFyuem3YYlQwR3VNinulzXVn4xUYMu2Unu85PWqKIDRhgYOVYV3fU8mqO2RtCUb1vbHeLvyuRGuF572i1M6FAVEns2l6FrkWAtdEGsWK2d5BWEZUrqLFhfafQyWy58E+g03dbp+qM4vSxvZH+TSmGDitnooHnzthcxaxPCGk/GdE3uYSrg+uvnZ/btthWlIUyYhHvaQu7M770YEAd9XhiYq6NgJyebbITaUtCD3hvud7aPquOE9S8jSI8tR9GPiP9jTkZoBPpn/koeu37QzEK8oECWYzy2VcKMmgCFAtmGZDjos2UsUQ2sWXex/yM5aqzy/BxexkqvypAhhU7HWKlzrsOuEr/vFkbZuKyV3uNbb1sCEklgW2FoZMtORwcvBxY=
+    properties :
+     x : 852
+     y : 6
+     width : 80
+     height : 24
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAADHcnM5DzcwzTInTFPVnGVrZZ2owaxs87zCtYSD6wIqhT2qFIkybmsOPXtZY2P18PwDwngP5VNMjpJ5fA0mqkjq8xfuCWX0Mqm99x7wSuIi/66U8o6FgV6c+gmbAA==
+        code : |1+
+         
+         
+         // Lecture des informations saisies
+         ecranversfichier()
+         	
+         // Ajoute / Modifie l'enregistrement
+         Operation.save()
+         Tranche.IDArchitecte_CoTraitant	= COMBO_IDArchitecte_CoTraitant
+         Tranche.IDArchitecte_Mandataire	= COMBO_IDArchitecte_Mandataire
+         Tranche.Save()
+         Ferme("",Vrai)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_Annuler
+    identifier : 0x23f3b4ab9d17018f
+    internal_properties : IQAAACAAAAALrTTfV/7MpspgViADJGrJXhB+w0DYCVEQhg8cs2tvCxpPgQAaIwEFZ114fcR0HZmbozCMVSr/wCf2w0Fe2qfyjpUVGh8Zc4q8f39NciVKC2rqTUA/BclZUk19OkMuTXpkPejyDo+r7k7VCe0p+fe/bgE81ADWmv2I0/uiZ9HbZU0S3PFP9k8x3NS4DH/4b908uE5n8YK/cwBTaqESTo3XzalKMUoJzA/GjTdp/Mah18Ay5UyGMNdyr4KhjNo/TVYqG82gQyvQb1Nk/Xy8IhbFj7PYwvXs8GjlGJuNz6mg5xs2/r7tJXkHvWuOOIinRSY79iwt8RquAQXJFqUWzlnAN88nG9+eqP4c0loDdHxsg3Nqx9QHtLi8/uyQtsqBpaiqu6rAlBzpW98npdhWdIyELpYB1vjQic1WGSHZAtS86t6H3z0uG1Mhvda48Nf9RbLLObC83jhV6eflC6XRNOmlvnBZayJUTVSibkR5B3cjNx+giKOtK6cJqvhu3s81unp0AfGwfHuu66p9sdQl3G1UtGgdkGtDfeBHnLe2n86aRXRSToMS31uZQNaZ+iTZam5AJ96GqkabLOUQPikBRx6dFw7e3TVgmDXkMGMF95PcHuY1vI446CFnQ65JN+cwNLHAs0RamrdtLHCOh0WJ07Zf4QJb4cgaF5nq+oXgVT6HHazdtv95FyvPphTaK6kYIR+YABkbKniFFuFPcu9YsPQTMMSvHTMxmn+FjpU/qpTH8KpGH4FGRFCwkemU8snlyXCbnhhHHnMIJXjWZtRkASM1xZz1sPQWewwE/1E5xNYrQb5/pf9yeQ6l8wmy9AG1olkPXc2M12RskI7MrMCzYbT4Lwdo9tJdKvxuRwV+gD7blYiRTZkjlj51Ra7Rwv91uYIBPSZdPA0uX9rW7ID5nBkcje3Sy5kKLDdzDmb2BqJYKWCaNUJDRY4=
+    properties :
+     x : 852
+     y : 38
+     width : 80
+     height : 24
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 2
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Ferme la fenêtre
+         Ferme()
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : SC_SansNom1
+    identifier : 0x23f3b7f59d56dadd
+    internal_properties : IQAAACAAAAAzBMgE8yXeKxANIn0S7WHUuLp9JjnHuK4xo3N5t5qnChG5S7uI+RdUSbZXg2XkJIzCCS6WLdrsMlJagfkO/LoVTyNkIV35Gs3ZpvXOjn2d4RyphsOBlH6yp7qs2BV+y2nAxGXc1bQTTeVYF+Zj7n8riIbbol1TZemYVyt+CBpNi6yNJLb5rNqOSDXHyQ0uanPvAlbwnctbnFQWlkEJf4wpp0n9/xVZlekV27YZij2sj1KWnoy2U7UJcGDzaKRBQVM/t55zxvHPiNLq4lXzK6rcQpfnGZHGG4MUni9P8rBFU5jco7IusmCOS1hbrdJAVc0vdWpaR9HLppQsPFZu7M1UiNdviuk8P35eihIrF3z1zhkP2s59MeGoKVU/SsCS11l9MH7dxGfxBt0iemv7jqhJnc9i3jfstV+FxNwRaKZyhAvjXws0mFbD7kys90teSk3CKfLJ/bHZ3NfX8cTdgighdHMe5hL541bNlnmx0q/R4d8pjQeqCNTnZ7Qt5tUyIH0V8Ue3A+2frm4qzEXPRD2YyqEBhZfNRHix4BYHU6I7pdWbcvu2hkOUihNd4dWrxHry0ZzV072ED9xQiNFvYmnlXD83ocwrvaIHj+HAsolE4dcvvVs5CIB5QeWR1h98CIaGdZYP1Jsne8o1jUpF4NfQcK0/xmpfXIqaTKKjL3nTrWXCQHqOk1VEHsD4SIliGPX+TntVPmp/Ni8Xcdu5PjUhBK8l9SzhDHt3Iz8BR1IhJv/xwqczU3IW+5PYPwTUhmHj1WO1+pelF/8NBTyMpRw3ELefN7n7230fDpURylSIGDPHUyHG3ymD4/gp6lKSKjOVc/xLXi8zzTk6Mg==
+    properties :
+     x : 16
+     y : 17
+     width : 804
+     height : 417
+     tab_order : 1
+    controls :
+     -
+       name : LIB_Notaires
+       identifier : 0x23f3b7ec9d27b709
+       internal_properties : IQAAACAAAAC6Ianj4BwZlZmXiY/TC7HkX+dc24cLVejpz/W1vNjJ2XUhY8/O1wJX4fUkgw3Xh3Y7DDmzNqPOaKqe7gM6PVFrIOPYXNUa7sF0t0g4SBh22juJVuVuzl+qlvz/YWMEM0s0xPNTbW4ptq9gKdQtPCn1GQ1tRPDWPbfimrg1M3gPJuSA4ZkkovsHD26lmJhDptbzqLRAjdZTZKC4F6DrcP6Em71/NT4EqMWcLUFC1kS4OBG9z32uT8Ep974kQm6Or1qgaaICupKZ2Ee46o6k6/cWIAIvp98KoUkeDXivwYitNM531zlla6EbISMoOUmsrek87CCUBopzqenndnnUhDoEh+88bow9VIFkrc2JtZ6iIN2gS3WE7w1ITsB/QRjD8O0EPGVaca7xlDSSah5rvk5sVrfX+CLk3xkH4eIYwm4icJej
+       properties :
+        x : 2
+        y : 164
+        width : 800
+        height : 17
+        caption :
+         fr-FR : "Notaires "
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : LIB_Investisseur
+       identifier : 0x23f3b7ec9d39b738
+       internal_properties : IQAAACAAAAC+g79uAWSQbgv1mO0G3Ej+IQC+RmA64TDxxrMyrk0FaM0Y4ahcwkhCoshc84umpqI4yp5yf/GVHjl3laBDGXdp5I6/qZ0AU2e5nsH2RHkuRY6OQeInNXqpAJRvwenEns/9DJtZOCOcfcBAQMmHOfzGYkDtiaqzvziEhjLtjmIuJZ7av01WYh+wRZVdyjsrtqrZ+AQ8sMas6NpUq6EFhwjEYW1B7jKzjVo61T2TrF/a1dZVBd6MEIQMi3wCM6zRnxnfM5BvfH1Cyf9CYi3gEhOJg/oZ5F8bPHwiTQS0OR1DzRsva8qljmKop5v0xg1Zs0zHDKhnYt2sellVoOwqbxzrkosa50AsMTaeP71qw72uW6DesUaaasb5cBbfFu5KSMwzsNnR/R/rVOmZYTy4Ut/8nNKy9lmskDhLEiAD2IjWEZVRnQ==
+       properties :
+        x : 2
+        y : 4
+        width : 393
+        height : 17
+        caption :
+         fr-FR : "Investisseur "
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : INT_PossibiliteInvestisseur
+       identifier : 0x23f3b7ec9d3cb748
+       internal_properties : IQAAACAAAACdZL3BfZsgheWIgcOCD164Ie5WeOIX/QYkRHnmRqRFezHbMmCWwMmK+GBI6puqhQkEpbrhTBAgZj0Wj2ZR2JOj3oy66oAt8ERRhL13wafsWZCOrJd2mYWqS9fsTLWPn0jySX8tjuthvKJs038YyMkkKxNxKj8v/9TADaH/0bLbWvSTehXKDZzYUWtgmLYANXIryoV/fAraAsQP9AOe5sLw9+cPwOgI+CpZ5O81gIR22WaG8JtpknLe+UbXTPKxyE9chbCDzFiaN8gGg5cTKR8ajOkcY9nkjrfXbO6ZSnFPZUgBLjnF0OcnRvAsK/Iap8KFGLudMJaQGXPneCAhZpUoUU5bengEwGQsGUM5VpOewTohxym6KTXYspd0wBopzMG0jflJaFUSfm6ffIuZ2cPHKPXjFf8S92tHUU1EhhDnkPxZWc5TAXlS/EvoTvjAQq0vNBycUVI2Ji7fSCShvmds8JPCKHEz8lzYg1UMawvflBLWieKXyCVaKX7ukTkFkguZfJ6hRDViwQDPPsjh1fTJLLYB85tnxUUJU2moZkANf5b8hxwmWdt4HHmgDRdSpGoJtwZcVS9KNGypEpfu6wJ2lun0OfVdlCUSpe9VWjzBq/oxSQeKm2aPsOGAOJ6bMTIoC24HvWUATuidl+qRJTu5lDnju8JXvgZD8BPPcDP+NztSohuDG3003DqThF/PtAjl6mg4ybvEYk9ki32jYXebWOv9IeaHDg6jzCpIfKbrVpppofQ2zEsN4In1KGzeAl5m3zzEYHbWNdgTFD225llPI5KNsY9ImV9zT7b9PAjQMREhDymk0ulYY9BDtKpeTh8mab4ZvgB8dvkzr3tQt/FCiTJu2DZ40pYQ3RzVH0o9NBu6rVo/pBWUj1NBxPnJx9W1SU3bSKGwPYduppo1Jo63F5zp6kAbJ2yZVkShDBT5kb/QQWHANsOxj7eT6zBSy8g99NpfdmlJxX4c5OUOLWodWZBMPydYH9YHrjcx0xStCfmYrR4auygnZ07SHkhlo1ceESNDAxyerLZVLkR/qwBw7cKFpYov2KQZ6dBPe6qT6A/X7r4F70ld6GLJS/81Oqcp4mxYCz1B1XBJPZVgWhwcozrHQrmsS8j6gHaB/Kc=
+       properties :
+        x : 36
+        y : 30
+        width : 168
+        height : 29
+        initial_value :
+         fr-FR : "0"
+        data_binding : Operation.PossibiliteInvestisseur
+        accelerator_key : 65535
+        tab_order : 1
+       options :
+        -
+          internal_properties : IQAAACAAAAB0byR0JVPL9Y9DQeT2hHzOyrF+Wi1QotOh5ga0K1INIV4qt+AC5Ulv01vw02G0Mh71V7FCnFn3A1qsGyxhey+9LYNqfi1iosytEnI7aau3kir7WdG40uqyuanYl0yodeNh4g4fLQXxg8b5qWVe96J6BvcKjMxRJDCfXzQnX1BjMbVZJc8q4UFJKUuybEAw3ibhZQ==
+          properties : {}
+       type : 5
+       controls : []
+       code_elements :
+        type_code : 5
+        p_codes : []
+     -
+       name : SAI_Taux_investisseur_autorisé
+       identifier : 0x23f3b7ec9d3fb748
+       internal_properties : IQAAACAAAABDbA2j/vJJ2wPfPOBP0muHfGjAGkukMYXw6GnpaWLnRQRQMtLvTqCv7rxNBYKOv8iF677QrA6KfG4jrM7h+eZ8l2IcL/lr2Y11+EGa2nQlbMV/8R+7NEz+eXUIsnKapCCv4z1fPZRjt/2zsIPj1R4MK47JXyW5BsxEYJ0v7xz5UcIH8rxpAJGoe8yjYJAql2Ad75VhnhyfWyyfyHdsjMefIFTnZbHRuJVUMbdvOjcWWpPmVPFu+EmFu8ozoKZxvQfTwHL9AXsCXdiWXJ8DmI+cv6Luysgnxdgn4VSeHXPfq8U8JtKdT93koLyugI/D3SZn74Xvc7TmUDK9rRYSARu5UW2R+Cjlh4rimBW9JEmKCZ3GNbAvg7eiIt2BU5xMMrMHUly9/p4UYHcooq7jdEVijwAkMISFIrF+TtrMaInnjktdoi13GNAIkxG/VmcbhgzQsSCkpj7qubRwV+LCZwSK2LBc/LD70bT0a6+OoNAe8eAELgH63HIVE9yEKLhgTFH9DcV6kKb70EWrgwE+QeuPSZTV4FK5DE8P486m35b+00AYQHOarObZEftr8+wrElBAu28vnu5SxaKFo0cDmRC8KB9jmlEXY8CPPM9f8TA7XUYl2InD5HUQo2GX4Tkg3KCN6QfnjqjIYNQ3wCwK+g6Ys3iNtiKNRBvroJnGZIIW6Fyth5juTnAB3biSfDppuyEUpGVOmG0lRTyxRUKygabGj+GIt8bys9h2NbUIIYXs6Z+A0mJ7iZxrc/t1gKEbP2JxjEX9aAdmrq3/Dlm/fxbUWEIM6YcI1JBOvQsPbGcf1xCyyRXS8V1V9Hxsa/VffNi2aaNdc11mEdglqAwWm+FpUmYd7F53yONf/nibNjuheFE2HShkMflNmg0eDgeFaF1TS+85COj0h8Xrrwtiwyo83dDVXxQbsMk8S6nwPQDlsQRHit5mCxqvU+NRtODib1sXQfvp72nGsI8wyft8XxyceH+8yubUFxcbNx/b2guBnSDbC4HWTwLSpzq5Dhqdf/bNYI15qwy6W8uxDhVr20Ihg5fYbQMbfRFEnVCjCQmFRBEVUW4ijXKePS+F21ngphxEu9709o8sjS+LHZvO7v+6BV1e38mfG1+g0tPrpUYMuyokTCod2B5rC3cqsjRrZBKqQ4cqXxf9EUG4mWFOnklWDLYuTZbq1fv+1t2uHl3eMGblDLHqrmTRs8ULnk4INXLX9TEprhpZIixDtjLgHqtmVtPn9IIfzAn71K0cb0zSbQbBbhS66As3whdZ/0S9oJ90PkoBBvK7keuC9E+keUApEQu4VufLGuqeDn5ym9hacgdM07Jn1/MANbRO19D3
+       properties :
+        x : 35
+        y : 61
+        width : 226
+        height : 25
+        caption :
+         fr-FR : Taux investisseur autorisé
+        data_binding : Operation.TauxInvestisseurAutorise
+        accelerator_key : 65535
+        tab_order : 3
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Commentaire_investisseur
+       identifier : 0x23f3b7ec9d41b758
+       internal_properties : IQAAACAAAAAiuPEHl3UwfT6rL/+DNyv04pVIOENy2C0FlqKZTmsT8I2C3NcpjTvFfSIG1MKT2cKczJJ8Z12KlR/t43BhKL6GWhfZOHdJGEJiCZAN1xkjlJaVqw+nskCcGPgVeavA+rd6vn0PvqZPg4+A86veYUg9yrS7gyy+RVnz8cvkOBNgQjnGtr6gWvcO3SQO1iznVQ3JkOrvh40T5JUJ2iqM3dY4DCSDPl09HNILgS8wSyMhJCTELYNux/1yhj/1cQcwHDEWU+8QYKk3s8XkrR4RBNvALgJ7yDcbkb/qmF0Z6qxfWP2p6tsVA0pGJo0xo1e8cFMTC0Uam6AU7ujyNn+sVI313of2WpEyjU8C0iY99XTvT08Np1/q9VXg3V70Vpk+wwMlWdlbLuRNfIGVT1gTa6cYwTM32UICGRD9yUwik7Bl93iR2QKFndp/jKtdUCghimpO9pCFRdq9XvW/d8tgF//mozYpYh4gsnOQpX8ymq73RlRNG0ctK/Ftgxv5qjRihoPH86OvWCJybAyKJLeeM3rzSYqyNqcj/iZXsGWuGdzjHVfGD+ZDY7hmnUx7CYEQdIfYEGhDIWYmnww/APZbeC7qqCfJF95SH3DLfEuOtuYnH28xK5ht1Jhuq0uh3g9G5zYsj+6bkm/RxeAS8D46psur3CdjUw0im92WqIfUC9QtP2/Hom8P8OARdEKGpAPJhpA95Mg5NQEdzeNXCzC5oTu/4NmbjnWIJfIbuZH4IkFjyDZIle3m8+ZtNEsrVlx1TCfKwu6Cba+Wnk4PJF9OIam7waydCuIAvnofLyENeV8sHOsIlGiZe/cXLcR2PeapwxctrSYMxu06pSt57KT9FwbOZ6Ika9Ndym3uPrapYdvM33JeSkF7ef0RxWtEnLaf6f62W4wWSzbyfR4DIxunGxWrgo7CJLnRpIXx4S9WhJC+HkOx6ZUT85K/5plt/N1eMjIQFVbEiGXgMljGD8HJp70RNTmvZUU02Ynm1Q1BW3PCsvdnmMqfFfREGlDTyDHzWC/K+P4iGmbOJyzT0kVis++exIlNRjSNwbWZkewTlO1030h/TCHnezJO1BPVz3JeKyU3JbFng49cfWbj8ZPjHlQbjBX70G5f1RGjJukxvBwdqE1S0Vtoamj9gL/egsOZzePbg66lflvpnWQ49SkjWDIP58SpXGGqvQsLIof4gW9Xubcf7/wH6s7rVPch/JNQCqu0Rc4io/5bhF95LOmf6XvzgfVYCg+VvqkiNr6/Qegm+aZcdB8zxtYM+gC7OO9dB7cwKmC1/MJ1suHgGgz8nHFik41QVj3NePbAKA==
+       properties :
+        x : 35
+        y : 93
+        width : 353
+        height : 58
+        caption :
+         fr-FR : Commentaire investisseur
+        data_binding : Operation.CommentaireInvestisseur
+        accelerator_key : 65535
+        tab_order : 5
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : COMBO_IDInterlocuteurNotaire_Notaire_Foncier
+       identifier : 0x23f3b9ffb5dbd086
+       internal_properties : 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
+       properties :
+        x : 35
+        y : 194
+        width : 370
+        height : 24
+        caption :
+         fr-FR : Notaire Vente
+        data_binding : Operation.IDInterlocuteurNotaire_Notaire_Vente
+        accelerator_key : 65535
+        tab_order : 6
+       dropdown :
+        internal_properties : IQAAACAAAAAO2epapw9CYOx4tAdjZHmYPjBjd5XieRoHg8rKxoIzJB3n/OPnRURsmBKOQyHSMVPvooqaLg+LltTU5XirFxWBhWq3nX4mnxPm1z1L0nmOw20jrZNOYNpU0Y/nv2irzsQqpIDq0OYyrvbsHz/BH6QIR08/RtSJQ5kGhv+K2BtPVOKDEl7Sp1FUlOZJxg4m1mH9Xj0WnsN0XeowCmx1sb0TRFtxn9p6yGjNFlDe2xi3jSKaGHB4C2VbOb6k7VA88o+vqCxFHvJN9muUTWRz9GksgJ/6PyTTnp/kkELhwo1I+ocBjW/oIMMWguknlIRYke8+TemQXtb/6RLvAwTY/JTmJVrRxzYH7ihnidONT02drVcbIVRMsA2s1JUgFrr11AcR+Rys/uLRzEyGEEmbGilDRGwtbPvkaEPiJWvOW83PuvVnd84MXkyQOa+mQeke9HMlUQJZOFaxYwa/bqpp6dJRvnoOXpelHQeSgW34Ukzq2N8U5zpO1xEen2ccgFMMrmfd7y9ogNX9QFcgbZr4ZNPcMjyb1p/oCXGAopmAjDQ4s9iCCXkKIQYDuOIGRt+fY9Msxk8JbUqjSJGgVAaaEK1lNqNeFTCSZhnQ5Io9zId7g73va/KjjIz4opPSZ7SrodDaqvcjcRQXnSBBdN7/kuNl+OXGieIYW8JEGpXRLz7mXBIfK+Ueoj/e9iI7niNWycB70/6BzIRyBVk9kL5qLWuTCyroNMGYGiERQ3LnBYhLkIzLPfxryBaIUT5AAu+cTleKNqSQwZNcnTKijuFOJe/76Gzd+KI9dYLiWv1MvhFP1HxzBYLXagIs0maQqFpXGfOT9YJLx7CqvGM9Tfe12PeBem2IKoi0wnpNpFsd8NUHYKRW9DVt0ANpLtrpJJ1L29zyVIbu9VwHeluIBep9+3E=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : COMBO_IDInterlocuteurNotaire_Notaire_Vente
+       identifier : 0x23f3b9ffb5dfd0a5
+       internal_properties : IQAAACAAAAArRU2AeKXLFlV+3xk9fapggsadwtZEo18qp8GFaz6yQo6pXeXL5F8YgX23331ewlFvGwwRimZWBA4UXa0sai832AYLwLyLkVrupXdfgRoo6tNdf6BLm2c8oHgEOR8ewltlCX2ENUWuKe9UjajaS7HDkjifAUj9OeVfdMNAjEKWuBRMc+ZnvILBqWlPqfgp5GFEi2GHui31/QRdYYXNCV4n+NkjQbzN2vT85iqOtEZ2kmXhgcXVGeMkFoW0VKRkOufYSLxr4xyGYs6lw+wCOnLJFsPuYdaomWhc5yITjaJc6fkAndb7nVC0rdNUAdu+AJUi+UZnTqqZ+be/boPH8flmLFn9MkK/pWybBYtp2hxZMXKhRkaVrwVlZEBU5CX2+I7EQUWiwIyvVuY+ckrKvpS20RKVdNG5uNV9bzT2EQznhJ1iBAG6P3cJl1wIVrnF4LbIVUnnbFYotCap5rD763V5cdvSvMVQYyPMyjLtCHNVpCJM4YMElbcA1EB8+VLlta6hPYvgaWKPMvC3Rp6JGCcKLsWLfl24CHBvIurAHA6N9ur4YqeBy8SAWL0PMANZddqQoXjjKp0CvJkMNRsv6DDAIetTVVqoscqTof0rns/NaC/hfCiyAFAk0ugzxsKYvFhNTfTxhWMJc4rHszDSfIxDNUIIbFkBbhb2/2edNE8iQL13vmaek6O7mYmarWuiHX2bL1E50f3eTZcbs5EmxJTdWFc5WxeeQNLCamC9XkZl0BeYSXOXJLw1mATtP0JUNPINXaBtcduuhKpEjV9zdcuyrsKTDNy59/GrjNyigzb+278l2YtSjbd/yliDpI1WNqNByBZsErYZ+mtL7WLdxeApOKjS7Z8CNRUH8pOU7JcvpaZpIw+oNAUmjJ8xk84vTDyLyP+JcDADA30t41RoMAye4V4PvoeQHBJPIkPIY25jWP8TiAwIMjkxE77nLLlvxjl+A17C9LlF//AHZbPou+ICOdtVHSYy5BqPnSpQYGRseDZB2YfgYRm7VIPFnPmKw49esOSbql29MPNGPJg/JGjpWoe6iXzhBt70meH1ptHo6IxPKgqeVZiCcyXcYtPRMGmBFxPPsTY5YMsdSOf97U5Eq4HFrobu2+HXOh9kJqPXp77jDzTFRAheO3OrmNjyqC5dKm9o9iSOauY020fZXENncmMePuQfpmx021FPUn+y1q2yWn1bFFNPu2CmMxcxfvjkQfWntir9QeBRXMJqBzRzkZBsfy29x7V0yGmzZXJ6vNbt3a8g93vdvkAgwB163de2YQfpxQjCWxLI/hoi7N86jVKfTrZgGHAYcf3ax5e455yXMT8Nev/kyLTMzrl7j4MNU6KtxqLfFw9ompBOoJnUoH4/LN01EspbvCu3zHevNIcBytn3RZEfyY+SQk4rYaIfcor75c6TTkbFuKbFpDYxVN23GOgY71b02DYXY5evxuXDHpYI15Hx7rXwds9V+ZC7m0WgdXJ5dj1yLCT0N+ZUQ0aXO52Cism470cao7vy3H74btQez+ysqSOBQOQ5Yj6sA+kMA1uQWeSLIFhkknl0qPCXr49kDgXBhUoIgW62hIof+v5f24De/aW9iv6aMRcqhxTXR265bv8GpN9iPTvhe6OLjoMPiJ0H0AKSCwna56kuJiqrOeGj7CxgFhllzQI+qmEM2D/Is8MStKc5KEPkPBrD2l0139IddctVtH98fQFPYPfSBw7tAcVjZ3BiutrHisTLdYD1kgH8E6jx8YM/prXluID/OMJZXSq+AX5RuRawJqYSg2ZQPUk2+lqq3X1Zt0hSBEtr1OmO3q/6te/6R1wAiwybVGov9d8X0ungTR3yg9EwQXbxTSK9BaivRJNgTq+t0wgvyE/CuILzwGv5Vd4TFQBmgH8PZRhuGX+wU5Pciv18htOQnH+9Z1Fhp/DS0ml4fTYMVpv8ZVpIbeQksoSN4P/xcE/Wwn8bldJSTJvjBSH1whuen99O6EDoUDtTFTR/mwp6Bj1Tvh57YJ1kWphpYqgovqf+Pv1XkLkvdwOKTGUN+SDD4E9UbKJ3RYkqmuWgBUeg
+       properties :
+        x : 35
+        y : 225
+        width : 370
+        height : 24
+        caption :
+         fr-FR : "&Notaire Foncier"
+        data_binding : Operation.IDInterlocuteurNotaire_Notaire_Foncier
+        accelerator_key : 65535
+        tab_order : 8
+       dropdown :
+        internal_properties : IQAAACAAAAAO2epapw9CYOx4tAdjZHmYPjBjd5XieRoHg8rKxoIzJB3n/OPnRURsmBKOQyHSMVPvooqaLg+LltTU5XirFxWBhWq3nX4mnxPm1z1L0nmOw20jrZNOYNpU0Y/nv2irzsQqpIDq0OYyrvbsHz/BH6QIR08/RtSJQ5kGhv+K2BtPVOKDEl7Sp1FUlOZJxg4m1mH9Xj0WnsN0XeowCmx1sb0TRFtxn9p6yGjNFlDe2xi3jSKaGHB4C2VbOb6k7VA88o+vqCxFHvJN9muUTWRz9GksgJ/6PyTTnp/kkELhwo1I+ocBjW/oIMMWguknlIRYke8+TemQXtb/6RLvAwTY/JTmJVrRxzYH7ihnidONT02drVcbIVRMsA2s1JUgFrr11AcR+Rys/uLRzEyGEEmbGilDRGwtbPvkaEPiJWvOW83PuvVnd84MXkyQOa+mQeke9HMlUQJZOFaxYwa/bqpp6dJRvnoOXpelHQeSgW34Ukzq2N8U5zpO1xEen2ccgFMMrmfd7y9ogNX9QFcgbZr4ZNPcMjyb1p/oCXGAopmAjDQ4s9iCCXkKIQYDuOIGRt+fY9Msxk8JbUqjSJGgVAaaEK1lNqNeFTCSZhnQ5Io9zId7g73va/KjjIz4opPSZ7SrodDaqvcjcRQXnSBBdN7/kuNl+OXGieIYW8JEGpXRLz7mXBIfK+Ueoj/e9iI7niNWycB70/6BzIRyBVk9kL5qLWuTCyroNMGYGiERQ3LnBYhLkIzLPfxryBaIUT5AAu+cTleKNqSQwZNcnTKijuFOJe/76Gzd+KI9dYLiWv1MvhFP1HxzBYLXagIs0maQqFpXGfOT9YJLx7CqvGM9Tfe12PeBem2IKoi0wnpNpFsd8NUHYKRW9DVt0ANpLtrpJJ1L29zyVIbu9VwHeluIBep9+3E=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : COMBO_IDInterlocuteurNotaire_Clerc_Foncier
+       identifier : 0x23f3b9ffb5e3d0b5
+       internal_properties : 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
+       properties :
+        x : 423
+        y : 225
+        width : 370
+        height : 24
+        caption :
+         fr-FR : Clerc Foncier
+        data_binding : Operation.IDInterlocuteurNotaire_Clerc_Foncier
+        accelerator_key : 65535
+        tab_order : 9
+       dropdown :
+        internal_properties : IQAAACAAAAAO2epapw9CYOx4tAdjZHmYPjBjd5XieRoHg8rKxoIzJB3n/OPnRURsmBKOQyHSMVPvooqaLg+LltTU5XirFxWBhWq3nX4mnxPm1z1L0nmOw20jrZNOYNpU0Y/nv2irzsQqpIDq0OYyrvbsHz/BH6QIR08/RtSJQ5kGhv+K2BtPVOKDEl7Sp1FUlOZJxg4m1mH9Xj0WnsN0XeowCmx1sb0TRFtxn9p6yGjNFlDe2xi3jSKaGHB4C2VbOb6k7VA88o+vqCxFHvJN9muUTWRz9GksgJ/6PyTTnp/kkELhwo1I+ocBjW/oIMMWguknlIRYke8+TemQXtb/6RLvAwTY/JTmJVrRxzYH7ihnidONT02drVcbIVRMsA2s1JUgFrr11AcR+Rys/uLRzEyGEEmbGilDRGwtbPvkaEPiJWvOW83PuvVnd84MXkyQOa+mQeke9HMlUQJZOFaxYwa/bqpp6dJRvnoOXpelHQeSgW34Ukzq2N8U5zpO1xEen2ccgFMMrmfd7y9ogNX9QFcgbZr4ZNPcMjyb1p/oCXGAopmAjDQ4s9iCCXkKIQYDuOIGRt+fY9Msxk8JbUqjSJGgVAaaEK1lNqNeFTCSZhnQ5Io9zId7g73va/KjjIz4opPSZ7SrodDaqvcjcRQXnSBBdN7/kuNl+OXGieIYW8JEGpXRLz7mXBIfK+Ueoj/e9iI7niNWycB70/6BzIRyBVk9kL5qLWuTCyroNMGYGiERQ3LnBYhLkIzLPfxryBaIUT5AAu+cTleKNqSQwZNcnTKijuFOJe/76Gzd+KI9dYLiWv1MvhFP1HxzBYLXagIs0maQqFpXGfOT9YJLx7CqvGM9Tfe12PeBem2IKoi0wnpNpFsd8NUHYKRW9DVt0ANpLtrpJJ1L29zyVIbu9VwHeluIBep9+3E=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : COMBO_IDInterlocuteurNotaire_Clerc_Vente
+       identifier : 0x23f3b9ffb5e7d0d4
+       internal_properties : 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
+       properties :
+        x : 423
+        y : 194
+        width : 370
+        height : 24
+        caption :
+         fr-FR : Clerc Vente
+        data_binding : Operation.IDInterlocuteurNotaire_Clerc_Vente
+        accelerator_key : 65535
+        tab_order : 7
+       dropdown :
+        internal_properties : IQAAACAAAAAO2epapw9CYOx4tAdjZHmYPjBjd5XieRoHg8rKxoIzJB3n/OPnRURsmBKOQyHSMVPvooqaLg+LltTU5XirFxWBhWq3nX4mnxPm1z1L0nmOw20jrZNOYNpU0Y/nv2irzsQqpIDq0OYyrvbsHz/BH6QIR08/RtSJQ5kGhv+K2BtPVOKDEl7Sp1FUlOZJxg4m1mH9Xj0WnsN0XeowCmx1sb0TRFtxn9p6yGjNFlDe2xi3jSKaGHB4C2VbOb6k7VA88o+vqCxFHvJN9muUTWRz9GksgJ/6PyTTnp/kkELhwo1I+ocBjW/oIMMWguknlIRYke8+TemQXtb/6RLvAwTY/JTmJVrRxzYH7ihnidONT02drVcbIVRMsA2s1JUgFrr11AcR+Rys/uLRzEyGEEmbGilDRGwtbPvkaEPiJWvOW83PuvVnd84MXkyQOa+mQeke9HMlUQJZOFaxYwa/bqpp6dJRvnoOXpelHQeSgW34Ukzq2N8U5zpO1xEen2ccgFMMrmfd7y9ogNX9QFcgbZr4ZNPcMjyb1p/oCXGAopmAjDQ4s9iCCXkKIQYDuOIGRt+fY9Msxk8JbUqjSJGgVAaaEK1lNqNeFTCSZhnQ5Io9zId7g73va/KjjIz4opPSZ7SrodDaqvcjcRQXnSBBdN7/kuNl+OXGieIYW8JEGpXRLz7mXBIfK+Ueoj/e9iI7niNWycB70/6BzIRyBVk9kL5qLWuTCyroNMGYGiERQ3LnBYhLkIzLPfxryBaIUT5AAu+cTleKNqSQwZNcnTKijuFOJe/76Gzd+KI9dYLiWv1MvhFP1HxzBYLXagIs0maQqFpXGfOT9YJLx7CqvGM9Tfe12PeBem2IKoi0wnpNpFsd8NUHYKRW9DVt0ANpLtrpJJ1L29zyVIbu9VwHeluIBep9+3E=
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : INT_MasquerCommercial
+       identifier : 0x2536d95a424240b8
+       internal_properties : IQAAACAAAADv2GaSR+ObK25QQK/yVoFyE2/iMkoreQ3p8i38wVUF2u27U2L+Hzx4Gv81YnH0RdU1fqjSdLXsQ06z/m8UsM+LKmJXKV+qMeIjo7nbUdkeAlaiv/14fdAxgT3KEzkZ3U1W7BTTJuJrc0ZGLcXphrxq9UkuGOvZdFdpVkgVYDN/Om/KTPh8PnBGUOW0OpQCa+/cXdyhsxduypuTvEAsap/XiItRo3cWSTld+RNwRjMoRTwnjbkNcLSPiwFyH/a+SJmAmMR0alb8wnTNtND+smezHYfYPFUA9ZT3XJ+gCqiv7n4PDBy/YTWiCYDM2E6lWB0j0VpeofG+5bUX2YwP+D+BzNOcu1wpLgBC7IwVoCsEp/bnxQFtSBie7Ya4bMfzcRHPQTboG8jtyt7Wfha+BA69aJvGvyOPZhts2xv3K2/OHeG8RMMK0vS2QhoYoC3SF3MNBOL2v/c7AqLEOMH4gbwIJHjd1GJtmggppgshWX/M22tLROJHv+39ofUCkMAaEeY6V2aUqRomDu8AjBVrr4YyqoK2FKdrX1k2x8OeSYBSvS/fLVlUserkZUPHp8+ZibYwMQTUVGCZdptZnRtUku12V03EHzzW8dt/tTrzQhM0MSN7l8d9TAmlWy0RBpKE9jyHTWwXwnARDBcJ4KKzOjpD33ORO3eGxWba5kQH5gARcYJA1Kdg0lT+v+wYXnNmF0rmBGa0rExTJAQceH9THCrT08P5pwXEK9j6UNsG2E+iIofBVWrzK9DFuwPa0sxjmy5rd3AOmfkd0VENS2e2teJZnrBHEcxLhJeQ7zHhKgH1vUoDPSnfB2pQ+prSzmKXiwFLo3ydyX8bDvxDCgEEPHKIvHg4SA/FZUKPP6mn/7VAgBgSmYA28TjI/rNksL9ekIsMSYlR1WR9/Sywq7Zr4b/vkLB5pIWQmo7K1nndnkWAjfxgNc+Lo2Bh8vcOwRAr7EDAzE458TYcUTGsr6EY9odnRC4+mx6JLGzuZpQza2vi1+Yqg9pplANZbLJj1qogNhGXaR+pUIPHioVTcSo7qgcyfoatv6OLZGuzFEZhWlvyy0T4O6ZK7IOS35YAcD2LKEpLsxAFi6Vws9h3WwVsw0FGqhh1g3n9u8bh0zw93toQ
+       properties :
+        x : 537
+        y : 27
+        width : 154
+        height : 26
+        caption :
+         fr-FR : Masquer Commercial
+        initial_value :
+         fr-FR : "0"
+        data_binding : Operation.MasquerCommercial
+        accelerator_key : 65535
+        tab_order : 0
+       options :
+        -
+          internal_properties : IQAAACAAAACOoIEZjOnBV1p9mIXZFiTD/JBjLwz6eueGrbSF+SaKrAg00C2ca5lDYnQnh6aZ5tuGRopd4WPKjeoaBJWVTcEcuQh9DGLPGdRMznSQZSBZfCTNjbYuj40IMEtgsEo95SftN/v7kZ7eFf1ByRYWjmSBM4oB8iFdyrIjG4PcdKTACNEKnkb9OAg2kISO
+          properties : {}
+       type : 5
+       controls : []
+       code_elements :
+        type_code : 5
+        p_codes : []
+     -
+       name : INT_MasquerComptable
+       identifier : 0x2536d95a424640d7
+       internal_properties : IQAAACAAAACqBSPfOmQAXL8BEX5BCdIhYpxXj/Ec3uJCC5Y3iOw25diwWG/9iKnp62jGPUA/jqz8t3EL/zJI5yk9VpD91TIYXz0a4HAd6M3a+ux0ovJZ2yfVm2PSuTDr819ge+MhX7POdqihHJp/3TSUb8GX2haw7dfeWj0FpLVz+IrVQlsJqHMQgP6OUuD01qtu6sYqbXWMF+CfdVM2lN2lEuhWOtlNPEWhvZ2upS9T/z1sfEfSsxTZZWOn5CyNMX9wHyj+zpPMzsx+9OKUGIKrpszc5r2dTekkKu9kVd4t+h0gJEgl1PIJcOrxVWUs+1IuwJj9br8PC3asl6lKI1fRY7hNdA0DQEHsnUrJClY8rtZR1scKJVKBAS9j2PSEz4C6wN3vm8uX+0I2wSAZMJTspLociOwzUIXu4aUDprESudFbUTOI0zH6lJ307tSkNFwmbLPW5bUh7mJwrX+feACaXiXW9XrmzFIp8oRBup5T2MkZw7eOFat9OCiF34lvmy/olAZek2BmlS6mz3pKLL1mnh1lL1gsalhqor1TmxeMDUGyN6z80/99wWcOnapFwnLmxsZKlN3JZDfBxZXy8wRE+HpL81DdPEQ7iNF7mnzUVFma4bBXkABaPnD6SRJuEOS4Wd1FtX9IiB9kf2UiIXisA0Ue26kuKD6kmBCj5gu/nfvWrQlMCKtjN4RBG3n/dEP/uZ6PsoEPPymhjSEsYVk7F5IWUeXywMLgwPJduAGbMz4dP+wFieyohNtkoGFuGMJpTZ9s5vVATleHGvYWAkbEos4NutUwR9t6TqGc8WTtplgEFSLgpCNmgLZAHHt93wlB3YlkSrwE9odCbgi470UORVQf7cFbkVcfUfh26iOUHqgqeh4fI625eOEXdqGVs2q7k3qL80p9NLwOSuH+dl1z3kHmjn7KzWeohZbh5z/76SxgwW4/MAF/3JjIaAnis6pRDAOIF28Rr+HmCmtNeq67bvQTL3JuzbF5YFtW/UmDzQuGjlT5ssN5kpvanQj2gWlKrRmln7Q4ngT0Xzxy2yKEElECB3Rhj4PqsmXg0/Ucjc+YkRS7Eg3BDFWZXfIDTAP9cziAPV18bFlMMv7XGH2sAFi/kHJ1e2nGMsiuandWWLGAGZ/V
+       properties :
+        x : 537
+        y : 59
+        width : 149
+        height : 26
+        caption :
+         fr-FR : Masquer Comptable
+        initial_value :
+         fr-FR : "0"
+        data_binding : Operation.MasquerComptable
+        accelerator_key : 65535
+        tab_order : 2
+       options :
+        -
+          internal_properties : IQAAACAAAADoztsKrqyIDI8KN8amTQfilc+Kdqh2TJsGd2Sq3Us4cM78bM8CUaVdnEQ94Z6zCPtETtJX34nma4Bu+ldVQ1egD2yhwsC+Kmkxo/fruP84HQMiSDXl0rqt/VCzA5XcSFjglFZSQKnD8g42xBlhRIjILNG2j4YqzS9EGOyvh70hf7Lzm0X8rXPsWt5o
+          properties : {}
+       type : 5
+       controls : []
+       code_elements :
+        type_code : 5
+        p_codes : []
+     -
+       name : INT_MasquerPromo
+       identifier : 0x2536d95a424a40f7
+       internal_properties : IQAAACAAAABQU+kVwH4GRoU/5xRrP+BXSDLFZVc2hKSA2YQt8kqcY0Y27h1TIj9LyQ6cmzqtFAqClVepHZwCjLN/s8jlFTrwJ+3SkDDNgG1yQpyEwtr5G4eNW3vy2YgrC3cA2wMpTwNe7tiJdFIvNYREpxlvul4YRXfGCq1ljBVLIPqV4rOZqPM4sEa2eqAsZnvWEi7K1X1kR9g/JTOehNW9AqhmojmtnH3RJfWW5VdjP3WkNIfqi3zpzbOnpKT9efdw77jmLgNcxtxmzDrkUNKr7gQUVmXVlXlcmq9kPS6VIv2AVPC11HLxEJIJLQX0e4JGaCAd9re3W568J/nCs8+p04g9PA3z0En8lcJxyq4c/t7JnqeSHZrR2X8DSCy0N4jasE1nu8vXM5JOOSj5qIQsnPKU+BTLGMXm4aVz7oH6IZF7wTs442GyRMWMVnQcpJzuVCsWvf35LtpATS8H6KiijrX27UomLGrJqkwZmgbTuNHhq9cmrZOdIPh1jwEfozeo9FaG06Cm7c4el8IK5E2mpnVNP+A0ooiycs2Ts0dUFQHCd1T8Q4914V9GBXqpPh5y+ir+OOHdYDMlGcEOR5AgNI5Pl+RxQLCnPBU3VkCQYHU+RSTbFARmykTO5a7CvMC0rXGpOYNcpDvYE4Eu9XRYr4myPz1i7GqQ3LRPko9LaTeKAb0AvP8vc2i1B2WTAC/bHTKjVkXzG7Vl4Y2INRVnI5Ya9ZkGdH585AZ55NWnDxpB04Cp7fC0gP+4jF2StB7VUaOAmsk0SgMrTgJCFlIAXpLB/gkEq7dGEsW47ZiZEtQ4ibYEiIcyrPo06FcB6zV94U2ojgBYQkO2stR044E6UfgDQVXvBdOLVQzCZqdgqjRertLDJyE1tAWrEj2ZT0bnt+4fRx6h4OhS/h0qKhmvqrVqUhK+wVNUmfptc7MXFciUBcJTBEU7WExMFOXGrzbNAHfMa+OVGx0KDndpPio3ysgXA/bSoY1VFH/iiQ2PaUf6klhNBrd1Xp8e2VRqPfU2AY2586iMWrBow7gef44wThU2q3il82+G5tRTOkN6K206czKleJNPgu/zO9Rl4mlTJer+v+Piyj9WJMyZWrOSZjJR7pwjiX/sHNKkZHFcXre6U1Wf
+       properties :
+        x : 537
+        y : 91
+        width : 129
+        height : 26
+        caption :
+         fr-FR : Masquer Promo
+        initial_value :
+         fr-FR : "0"
+        data_binding : Operation.MasquerPromo
+        accelerator_key : 65535
+        tab_order : 4
+       options :
+        -
+          internal_properties : IQAAACAAAACh0gIaLgbNNZvl/5e/OPfK10+DOHjsEISmBOGex08sj66LtJ2ySFwwUM95p6npikmbgotzlvp2EoZ5MmdKcXTq/ppWuSaUm82qqs8MDLVTBn3RTXH/OI2NiisvrksoF4G8y7dqsh3GcEdxSwkzb1ExuAjhpFnkwnov0NPvDQjhesb7d2WONQ==
+          properties : {}
+       type : 5
+       controls : []
+       code_elements :
+        type_code : 5
+        p_codes : []
+     -
+       name : LIB_Masquer
+       identifier : 0x2536d95a424d4106
+       internal_properties : IQAAACAAAADyT/sqzbBsym/pfMEa8GzineSSKoQe1UQdYh3UWxigw65jEPumTdv9Z59f8oqlpaM5y51XnGh8bWamxNMSSP7mXTfGJgKf2t4+EUgNf0wRXrvLBFG+Lz9/xjyBYQM2JAs78O+ZxO18G1bAXlWlr2beqGTZOcZ9h3bKjqxdlBhkkQweo62yrM+WJ8mnSjWFQLrLYEiQmLhEZnTwXZW7FfYQ12K8Qf2atjWNEvhiM9ph4IM+TCW7y3mzPqk9MqM8GpBEWGtiH4wTWApbCQD7cZIMJFOQG5Y+mVv1El8b4Kje5KC05kWojVvjJpD/tXQkbomCR1PMD2gxgVBcp+UjZifwmZIR8Enb4mnN7uw7nNSRuB9dMMcb6Ud482miS9tNvkBRjjVzX//LNFW1DUiMbjtYeDYuCjWIdBxv9gRnRDyaVVmdUQ==
+       properties :
+        x : 414
+        y : 4
+        width : 390
+        height : 17
+        caption :
+         fr-FR : Masquer
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : COMBO_IDArchitecte_CoTraitant
+       identifier : 0x2638f82c550de0a5
+       internal_properties : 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
+       properties :
+        x : 36
+        y : 316
+        width : 424
+        height : 23
+        caption :
+         fr-FR : Architecte cotraitant
+        accelerator_key : 65535
+        tab_order : 11
+       dropdown :
+        internal_properties : IQAAACAAAACmt16ZBnrLSbkycUzNY7TedNfOPakqCF5heNENG1gUcOUT6Q73rkknhVloeyY6PJ3t8iBoMry42V2/ZrnQB0HGfayEM7G2T+eqvuy+gPlNJYn/GpO9iPrnxNMvp++Qu+NqjW4zQgyzXhJRtWOaaZ52JPk1GuumPQeKv6gUu08veJR1H0rkgQccj3RBQkPV9XpcQgzF2CWZtKv2rPbHOlM95ZqAK9fPYh9E/flQXspnVuR4UrT5M6CzBB/gJFxsPYnVyRC7ECMvZJOHshNKPjTZxr4WMQM5TI3S3Q74KMo1cBj2zc++aljbJgcepYGlcHzedRn15IX5TjmdIXu9+KXP46SNqaQGVOSc9Yw/B9rHpWrFRldXJYF0AnAafxcbDmxs2WyFxI/ixM7FmtFvR8w1wq/tJrgH4dKaD5Y50hsGa6rcyeZbe8gtnWdBU6kfRgM+VK5IkfuFyS6XEdxExArMBCBfKXt2GDVG2a48k5V2IYumPFHGQqD+6QHNSnhtCKCJCxwfYgD8Qnsi5Gi1IZ8JrJ7sEcOZFkEqPI4YJQGk9ha6WoSqpNu1PERvUg6Cg+5C4MIq9Y+cQsHwvQjnYf8QfFffEJK7uy/4uqUn9y6jYp/P2h+9bT8yaslR7fvqA1lw0Bpk+e+w2fKhC9Q0+9uiKq1H/GzbyLT0GHopanUaI1Q/DEiIFVbcokqqmtxT56MrYeOA4BWx4603L1oj9oF2CRgVU2tBB/PSzYstc40pe7qfBzeNh6xkYBFf8H7I51Orq4tTG3Zmwuavc9MAdpcy+LE6ut2T2YQKOhUfUT0YeBv+vRn1oA9kmL/Xklc6f+C8P6c9kbiNvpwZof78EFDMW+OF0Xe1KalkzA==
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : COMBO_IDArchitecte_Mandataire
+       identifier : 0x2638f82c5511e0d4
+       internal_properties : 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
+       properties :
+        x : 36
+        y : 285
+        width : 424
+        height : 23
+        caption :
+         fr-FR : Architecte mandataire
+        accelerator_key : 65535
+        tab_order : 10
+       dropdown :
+        internal_properties : IQAAACAAAACmt16ZBnrLSbkycUzNY7TedNfOPakqCF5heNENG1gUcOUT6Q73rkknhVloeyY6PJ3t8iBoMry42V2/ZrnQB0HGfayEM7G2T+eqvuy+gPlNJYn/GpO9iPrnxNMvp++Qu+NqjW4zQgyzXhJRtWOaaZ52JPk1GuumPQeKv6gUu08veJR1H0rkgQccj3RBQkPV9XpcQgzF2CWZtKv2rPbHOlM95ZqAK9fPYh9E/flQXspnVuR4UrT5M6CzBB/gJFxsPYnVyRC7ECMvZJOHshNKPjTZxr4WMQM5TI3S3Q74KMo1cBj2zc++aljbJgcepYGlcHzedRn15IX5TjmdIXu9+KXP46SNqaQGVOSc9Yw/B9rHpWrFRldXJYF0AnAafxcbDmxs2WyFxI/ixM7FmtFvR8w1wq/tJrgH4dKaD5Y50hsGa6rcyeZbe8gtnWdBU6kfRgM+VK5IkfuFyS6XEdxExArMBCBfKXt2GDVG2a48k5V2IYumPFHGQqD+6QHNSnhtCKCJCxwfYgD8Qnsi5Gi1IZ8JrJ7sEcOZFkEqPI4YJQGk9ha6WoSqpNu1PERvUg6Cg+5C4MIq9Y+cQsHwvQjnYf8QfFffEJK7uy/4uqUn9y6jYp/P2h+9bT8yaslR7fvqA1lw0Bpk+e+w2fKhC9Q0+9uiKq1H/GzbyLT0GHopanUaI1Q/DEiIFVbcokqqmtxT56MrYeOA4BWx4603L1oj9oF2CRgVU2tBB/PSzYstc40pe7qfBzeNh6xkYBFf8H7I51Orq4tTG3Zmwuavc9MAdpcy+LE6ut2T2YQKOhUfUT0YeBv+vRn1oA9kmL/Xklc6f+C8P6c9kbiNvpwZof78EFDMW+OF0Xe1KalkzA==
+        properties :
+         width : 88
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : LIB_Architectes
+       identifier : 0x2638f82c5513e0e4
+       internal_properties : IQAAACAAAADh7uAioV3aXEYAptiMTQBb6rarYm6CCLVqTjpNocyHu1e/fboWt0KvAQ30u1Uft+7LfHkzphsGeBJOVgMKnfmLmAtARO0afolEz8iAEFCWUiupZgCjE7UfO/z/YWMEM0s0xPNTbW4ptq9gKdQtPCn1GQ1tRPDWPbfimrg1M3gPJuSA4ZkkovsHD26lmJhDptbzqLRAjdZTZKC4F6DrcP6Em71/NT4EqMWcLUFC1kS4OBG9z32uT8Ep974kQm6Or1qgaaICupKZ2Ee46o6k6/cWIAIvp98KoUkeDXivwYitNM531zlla6EbISEUDXeOQSWQuDSQGvaXtU1j+sWYwP5AiyvgyjBJWP2YeUElabqGbGFs32Goy7G0QvxzHQzf4ZRXabCP7JObHiyYTnKNjP6MdjV3WDGVjkZwmivXga9jN9xo
+       properties :
+        x : 2
+        y : 262
+        width : 804
+        height : 17
+        caption :
+         fr-FR : "Architectes "
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+    type : 40
+    code_elements :
+     type_code : 34
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE MaFenêtre(local gnIDTranche is 8-byte int)
+      
+      
+      
+      MyWindow.ReturnedValue = true
+   -
+     code : |1-
+      
+      MyWindow.FromFile(Operation)
+      tranche.ReadSeekFirst(IDTranche, gnIDTranche)
+      COMBO_IDArchitecte_CoTraitant=Tranche.IDArchitecte_CoTraitant
+      COMBO_IDArchitecte_Mandataire=Tranche.IDArchitecte_Mandataire
+     type : 34
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAABqt4mRPZ3JT3qLViyrXoacDq9W0mGD6Np0KOT0u9iLDgWhRAb5pcNS4CNGFuRllVTZ06J3nvoeHtZd1oeyrdH/bg==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x13f3b48d03d48d59
+  internal_properties : IQAAACAAAAA44NJSI4AGXjRroRque163YTrUxH02FKIWCWKMVmPY3mAhSSeNd7M4NBvU7w==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

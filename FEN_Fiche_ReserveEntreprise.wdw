@@ -1,0 +1,659 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Fiche_ReserveEntreprise
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Fiche_ReserveEntreprise
+ identifier : 0x2964da0316403d63
+ internal_properties : IQAAACAAAACywuXvHnsE7UBCP/pR4zPnzxc5YLwnrFJjvRTbglBP+JHiF/W3TOa5RoqV9dCayholdYmeEn65t9gNNRmQJCbFG53MlxS2sctxXBWvxBFIaqE32oqLnA1tjxgCLhjZ89du3TMZGQXpOKUfTRJ8h8kGalr/b/vntxek7uc0mJ+HbTy851Es4/ArKHF1uXSDXGwO0Ffp1CKETpIIJKkpbDVAYTPTiRN3sn7kDWIq+GGItnXdyq18Gfhf3M2OajvY45xp+5S7qgROpKLgmXs/FPekPgO3VFPiYCaVTaHHrbbjxiz96olr2+PBGjQ9myL/0C1XlvZ8tNtuDLwQhoWHqqGPXheKOiXyXPhGOMcH1ohmwUxGLD8sCocWrABiIuFrdZxlbdvzPN0IuOfLbOHGoGOWOn3NZtqvFBO2B6LDXY9N6zKwzZ7qUyIFJ9XsgrQf60PcJAsaSLeNLk+0rmmWvLHeiGuJJa7qO1yOlED+izgK1UKFabtmxo/WuexwJ/dJdu4u/wc+4tW4Rmyn0lpQ8X+VlmR0k6LBq6nIQpn4cEy4sTMFTi6hHhi2N34JZmm6IgyHZzDbKlpnHt8BtGDZTqnL3RFaH+NZZN3O2s4hSD4WzGRQgDd6Git1oHfZ3cOgJpEN3V4a47UxM1KWKZ8eIqgjTqx1bjO26345uXJdfx6u6kBGO8w/wms2n6kASxg7cNfX9Thm4KgfDAqAGLYCKnDYzNftpKNTE3CNxRvmWRITqc4U93H2k3qyOr1comx5R2nqHT4T3rsBAb3l1xvOvR4hIfC1QpQWs3hWwopkH/cSBui9lrZ6hSO3+RsyeEqBfBu/ldY8IUPKuEu6pWdcpXhTawgbHnF1ONjw9knW0kg+IRAOnTYl7jIvLL4YQD52vF5JeesD8Qbm1BSkzrTh6nPvfIia+G9czaMRufTxTp9rGmVh2lYIdcoWx9HdnTpnj22BNnUAc6Z7KPism9s2tYiDmrKxhdYGXE4Rm6v2x/in6gFvuMA3QOpcHNFOF2VqfWKwPg+dFO4p
+ properties :
+  width : 486
+  height : 400
+  widthClient : 484
+  heightClient : 368
+ controls :
+  -
+    name : BTN_Valider
+    identifier : 0x2964da0316413d63
+    internal_properties : IQAAACAAAAB1mym4ksUsj5wc5wE1DDYZboLbHxoZwITFpdwzDLGyAYI8a6QcBp++Bihh7eL1gGy6n42g2GfXukLZ4aiyo1UUf1dCWNknPrA7FAYj9JBz1u5sbMXlpQqpJ7kjYZRtSJTKycn75iGQhxcDceraVd3RTPXIgKXBFvYhWsVfdcJhV2wcQnmuwkOxVciYVxyCZX6LYj2K2eJwhoPkDYtr1yshCf4PAWv/Eil/64lJ1qiRdaqhWIpmbhKHwsBRO2WYlDpwwqsNeL3VjGinQhlkloYhp7q2moesXFmXbZXAsWI2NEt7W5ZxdyyzvYy7ROExAcBFwUuG1ye+aOi7lqWcCAinTJbTaVEX/87eZRbUml4tqs0qk3BSRirBm4wxmAg3WwotplCj4PwHuZ6WsEImkBHfzgsLtusiWATH0wNrBXqF1bRQyTyR+t0znnfsa21ysRPPOKBFpDYB6VxmJPV7OXrOUlYDU4daZS0zuAe8D+DSUtlnto1aSPyciaQ8g2inn+mwOw1kSCRepp9kl0+XPbDmQAhg0GLaNoobnCjKQBfx3ym8Z+agT8EpGKWmc+sFt6gOPLci+n7NkerzaIaCaxQ4PmklWWHzduRiU1o4hbMDEUSXYbT9VRFNL/G7yIxLpdINfA5WrpBOpQVYDpe/jJNtcX2HnfwfZfgzuvRiDDCprnGTYwgnfPxPfLGytPw8BPwOWUrbALAFmc+RSIoPPMwTvtTF7OpaO4U74K7j2s/LWyi8SyOrljTEIk0XOib+Ikp7YuJBKwv8uSyheVpSJoBWlv/nzFEXWvGO0OXwpH175mBwkfHhP+2Jx5jgS7HuNqBBENQX+AT3RVSV0432GchH3b4/ryBxxYrc2hhhj3OdZFh458mUf7xj/zMuyc071WpxsJkWF4vNXZZmRGaimqFRW9eWI4Ho/Lay2XdRy2SxBtMa2O8=
+    properties :
+     x : 398
+     y : 6
+     width : 80
+     height : 24
+     anchor : 4
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAADHcnM5DzcwzTInTFPVnGVrZZ2owaxs87zCtYSD6wIqhT2qFIkybmsOPXtZY2P18PwDwngP5VNMjpJ5fA0mqkjq8xfuCWX0Mqm99x7wSuIi/66U8o6FgV6c+gmbAA==
+        code : |1+
+         if SAI_RS="" then
+         	warning("Saisissez une raison sociale")
+         	return
+         END
+         
+         // Lecture des informations saisies
+         ecranversfichier()
+         
+         // Ajoute / Modifie l'enregistrement
+         ReserveEntreprise.Save()
+         
+         // Ferme la fenêtre
+         Ferme("",Vrai)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_Annuler
+    identifier : 0x2964da0316423d63
+    internal_properties : IQAAACAAAADbWsiG6NeU3TXx1KsQrvsB7h8/vf1yQXxKON3FzbMZHzGhxVJaYHLFudDiAHAfVp6IIeMTSLtLewZEhyCaLKAQv/f8wlhfDlYJygO4ZNmOHHu2wRi6WddcAoPE42aBIr3h4pWQV/pktHUgeetR0Vfsct81oVxXLAnsHBPjH3AXnV+GJQ/5hwFbpAr8Lz0yKB97PHQklVy3EoYnpokxtx+TIOTr1ahRejaZOmtOR5OuZ7X28R5Ve8Lo4NH/dKmltKftNW5od4pxqt0ZvTVt76OBR4uNBUoC2ax/JiBzCuNoYC5qHIo0VqG5n7Tr1mxKumDLhm3jkhGGsfHkt7rY+JQZLmfWJUIx3fBywZMLV9dlxVcy7k9yKmHHJEyFkr46rGLJqJEF6tUMGlnicWDt3bpa5y+W6UxteFOqDB5Livl8SBoLCG0vZhj3XcB0OQZWOoaw78BhVY+L64qJmcu7yxRAb9l3CFYZRBdn5bZvioxgSLgmnx3JfdMiURdqcEgRSm2EknIEeqPFi8c/UcDRALVdA4VaDub6ngu8cPIOq4u6jKLq7Xw7hODAXAhIMdKvoImXiygd6wE7WDbBV9scuXBOgKo1X4D63t0lOKyLRb0frdiLm8eWBv060VBYSkHTnKbfTIaLhpmRyS+nPvlwc/GMl7NuDE8tCvKbTJ/wzXv5AekDSRwxni5TVRGSr12desaQPjnm+3W97pQHzadtH+lYdsc2r7ZksGuLXZ4eOrvuTIxtENutiPqUaay7VanMoMeuN49CD54+rj7A0VoUrfIeeL67/KHWQpWZmzoEdmOBonJvDjS9wKkSZ8Wn2rDebqdrrS2cInSiMAbkXYKivuPhBrHBTfdfU4JiWhDYV/rqcXHAQ1EDI88RNMzpClAYp07o+xM2rS5LHYOBxxAp5B3cp41i87XPK2RWaEtbmGWOepcEtr39xIfmtqrzBCeCPMhd
+    properties :
+     x : 398
+     y : 38
+     width : 80
+     height : 24
+     anchor : 4
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 1
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Ferme la fenêtre
+         Ferme()
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : SC_Fiche
+    identifier : 0x2964da0316433d63
+    internal_properties : IQAAACAAAABJgia+4hZBHljVcEcZ9UZVEcg0zyPMJuJxul4p2BEk874Vnr3HtQAPzJ+d9RWUeKzY7/YRRT7KR4tjbeev9JuZi1tnWSEw3bDppnTx27olrslvbYsFCNLjfDD0E7H+MoilCtoxiTO9MqyUchN2YQepPdPwrOXGwus2qcBnODVUpYp+SFzjbgInV424T5xKwuYjbnJAMpAX83t5V2Hl69j3E0M1SVZZYzwIPzbBmpH5k0s95zyGW1ooLvrTwnSJI1CyF3XM18/PmF7HHRGlnhHDoJC/61WVeRH3s1yq8mSc8sw5PBBuzf7Gcgqcy66u3jrlqOHcd10dlVtTKlZQqoY4Sy0KOWuEnQld1+dqcBTEgnGBNECMCRuXIsX3nE8QIdlpZhSTsazYlMgpYIQmBWRPzU+K1bzHiUQ6vOLFGsT15XE/JLDD4MsEtSwAproHygJEO5ZWe3IWue8dRzfYht2hxaXmDZDkgq05dJnkbQHW5cRnDTReR8MW6ZQvU3qEKZcwpWcgy4yqoUoAaNy2lHSW9RtH9IfSwdXZTsAgpCRIq5opQCY4C1gvqGs1uEzlk4jh3+Ck++wbeHpY3kpwbgqd6WtJeo5SGBOfyYsrRRWp5fLZl6BFJ//Ew4HLBZ4yjRDzcexg7lqOZPwt0ZMeBhYabZO7MxZmB3WKdmpOogl4oY4y5n2q9GZhpJDGEcJI7WkV9M9chlWyRZWTmURC2Ap3Ueuj3JRgz04hy0nUUiAavtjjjoj1KPdpy8W66H0sf7eiZemYrCyCoDV5oS8/OxEtDXsNzk8IkPhfcB1k1Z6X2nSv/XhEfiBu3RAjIynAdsvKGe2DcPxup8ardfPDbVqfBL+Oox0INbgJ1GhSPdIlBGvp92joKKjs+/AouwT2zEATtgKgD2ZAwQ==
+    properties :
+     x : 6
+     y : 6
+     width : 386
+     height : 356
+     anchor : 10
+     tab_order : 2
+    controls :
+     -
+       name : SAI_IDReserveEntreprise
+       identifier : 0x2964da0316793f09
+       internal_properties : IQAAACAAAAB4ihs/1xzbxeTgYEn2Dk3bZ0f04Np9ZOBmii3NquWrcAJzZP5EW/tCqTEhZGf1BGpmvjORC+UEDyuZqyAw24DJeeQTTqdsZIEq8YX6lSC9gPb3X8vOr1KpbWFA8H4tmPwcicev71kpAOkUe/0GXOlLfbZjnBuO61QgEAm09PIlff3g9Vr1mMTfnJtucRCw9bocCdDHyTLJ9mywcn8m3KK9TzCfvc1UZvl5+fNn3dbxJIAUKjPNKyOqMLoUC7SQDzeEJJ+aPtJCy/REWfq9j81gJsa21dGYTsp3vyqcNB/f1u8vjN88X1kfr3NvDw+oDYoMsvUi3qRqckipjYx9/w2/lqNEe3IF8KWWze0vxP2EoHR02NXrPTK894NAxyO/EkTt9R3TeYqVispIJAtqtgwzrlDTKshaBEs/E096W7qcm2VSOq9QbkRdNOv8+zUbekkytHqnVbLfMdnhz9pNRLZgm5rUjRS5ZRrCox+yKi9ClVVHcpLlAduhutt0dYBNjwpnWn1EL0c0xzmletOhNfdKK/zZwH8WSyOYHEvwzI77o+7GQppNQjNf6LvJ/3KlwlCNENKfMW6x6eaFmoUYJv5Fsu/Za5lz5K9dChfB3N6TidnamCvzrCJp3/G8zjWWsuQ6VhR87sNnFD54PiSJzkM8gMAwUVdBlSn9eATB4LxGElaJhwBHlieWIn1yR9bc3cPT0UiLDvQoRsBYZ2v79vqIM81+emYsubv5a1OYqQr9fJrXqclThgJSRuirGGTw9Ymq/U/GO/TNgzV8/8i6aAD3p6Iyhl124kQEs0CzyZGLoBtdpW9XClSuSEshENWxeNc0e74iMTNm2D7w0vRCivipZvKn5s1Nf0IF24Rth0dO5tBVtC6IUOvQkKCxlQp5DAE9VV+IEo6lEn+CnRb5AGSN9cD5d6XX9kUQlqahz1VtFp+uwplkusYo0oUtafxCXXF58xaMzVLcen34h2zdCf90xOdF9WoQFp9++k21FCEZNzVdKPo2nfl8fCCdGg63TcYxQd4aGYk5AUttssc7TrmwcNgyHjVLxMvYM/cfdxQaOsGZVulcOk4Aj2EfP3US+AH+ivPJG6BM+1UG2ikt2sZc4q7dD2asFZHJhROpkTcZepUlhscTJ1CaLtGbNRCZivoKctMHLWOO2yeIKuYybLG34vpYZPHvSgJC+wP4robANm9ipccFExuunrWoWgkvoa+AcmlTSsTSsgjff5wjNyv6jieZ7xYZfZsEpUhns8lr59OlOqSMh1EbXbCQVT5xXtW5+xXfSvdzj1Cj4S+EApli03lbnlHGGeQnlmt+vqCSEmMuyTQ02B543MNPzmynSwoUfB2OXtSoMbKGTgSiok8ookbiHxSGJPcliZQXqtp1QFZirWSrO1ASnUYhsPfc2A/s96+NZZskerKPeE1t03HtJjP4BjoZM4KqeqGtRRaeJX7lAllaeRf+T7G/B2M=
+       properties :
+        width : 189
+        height : 23
+        state : 1
+        caption :
+         fr-FR : IDReserveEntreprise
+        anchor : 8
+        data_binding : ReserveEntreprise.IDReserveEntreprise
+        accelerator_key : 65535
+        tab_order : 0
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_RS
+       identifier : 0x2964da0316863f18
+       internal_properties : IQAAACAAAAAAqdOtFX76P8NkDcw2wAVhU4vs1q/W8l3GOTL1QuX88SkhK+zMh7BwDvd5w1IeGCWzoNEmLFjICJH2X8PEmnzL6l6aIZpaX3jAwO7cbERtzfmpjKD6jZzFYzeySvQBf6J3o2QX6ZMRKG/Kl6zHOalhuy6vOm9aGsxqAdWn4twhEZ6+M5o7cn2MOEKrtU+ZsUZSRLRvxjH0G9/fTKDJIEG1nucin+bdxKV+xTPOtzJ16CdQJXu/D/Wj81TMFUfNR5OtuJefYX7chvqlvbymqcvYAejBIg2gUr5LLktTqm9oG1aaaW9kmCqp+gI5RsoIu2l8o8mUUT3Vs6E42tlYBKJJ/x8qqHZ8XuPGKmItlytOefjClUBTIlBhebWdzDaLojGM/VjF0fpmG3iWxpGALw/RuUzUbq+YapYd/wSHyYJS0fJnLz7KDsjYr29ASMaOjDq0NqrTqjPkYk8zlV31oTIBh/2aE+H0UAUiCTl1H3c0RfwBGuDT0YTtrHL1z5Z9+DKNJKaRuKZVwW2FOAxmJfyiACwllpnu3KKXCHMc6XKvAg3+1NUSAZV7QahNllAcX/Hbe2Xh9Iz+K38mPjlH/CIP5kcGxE0KxaWPAQMQ9Lwb+X82T9F3ODFSqzhxfxvtQEC90Ffa5f2oBYPoz4/8oQ35PoDbvliy8vkADwJjftUwN5FwHd0zi99vS8VfcF2FUD1ZqMake6KQrh88le//+yrOGRL4a+YBtXFEIcJ/cy6uFmY+CVW9BskXKWI4AqljBEhgnncYXTTN47i0dyakMCin0VRWcRjdjtHeEGA5TWpxFC5fTmBjYfvnCGoEwJ3R6U1ZO21VhSHO8PEPVDXSXPI+JD4/Qn66gKhxaiB7iEDi8Aq2fFBjF9eEHi7HtQ9v1h10ci2GK5aD/iLYgTK+rdfTp0FZ/efXiSlLndf5dvRUGcSLWNAHEVo1BlGBYMVbdjCh93l7ViDw73wYPQ4qVwRv2J+yDhLE7xgIMsXggDMNCCh67thtQB4Q9hG//uGIlV4DEbmsJD80pxUrjpLB/+mweeiouCwTglhNevRmOTDdvQ2ooz4HYUuTSb/M/5WFHTZ1pP5zPBx0R/XXKBTAjtJjgCZmffBQ9SFRUk9oWQAQr0ELx3He4I753TZq4tRd5qPX5r58fB+bCkSB2mdb3L1hrMAycA6b0WxRXfEIqT2AUV1N2Ib6/JZfdpyIC+LAC86jKmTxPMaib5HAZVAWAjfh2P3nMxU3auZ1fvrerIfBE0b/8rqo2tckn7x3A5yeqYmolTRFU0ST
+       properties :
+        y : 29
+        width : 388
+        height : 25
+        caption :
+         fr-FR : RS
+        anchor : 8
+        data_binding : ReserveEntreprise.RS
+        accelerator_key : 65535
+        tab_order : 1
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Adresse_1
+       identifier : 0x2964da0316883f18
+       internal_properties : IQAAACAAAABt+17HEeC9LxfVNTcvLb4kic08KOZPkbvoFNFFuu9IYfyCPEc6scUoqxlOwVFn9pWqKpz76e6gl7m6YXA6UJ/FF+QAdOok+bn4tqVHP3/xBy1XzKte8pQsl6BdT2ny+ExE1CbD6dRlPMW8/TK1kY2tyTtq4nVv5rFS6oT2bD/YauSV+uJiirSlUqn0FmFEUxdBL3HVcTCJqpCMEs5sDgMB4iyJoVzpyGFRevlR6zZ+TumXSoD7W7ceUJNoyS72eUoe3sXa9lL1mGQLjO/g/k0L2oYAbjgW5pMeLDNxT7+APJYo6YJ6z6kWM6BIRvDpj6XYGaduM+CnrtZ3JayZbjYOme+SvNk9tKwuc+g+brFkwMrngB9yJ4j5/d/or+XAep9chhBnsjVCwzzt+ZKdpldsMsL0MAg3rXxZmNx2zm07lAaGjJkBxNHlwSAOK/hBe4XhtZoLMLqBrV9vicz2VMWorrWtTAHBPsCI4i9oWf+pC3lLt7PxAcoRW+q1nmT9gs85vVQlOT5wdpvt51v85cOLqAcj6TpDEwskxTXEcX3xUA3iNxiMej+Rvc+YyAGW9mrperzivv0IgPQ1EaOvbzk8NpmX/WiqbTzVvoFRDxOw5atnGi9qD47EnC6zOOm6I5moAI/9Rl9wPcIX54b8GkaXTtAxBMrJ1GpxE/ENDCXdGqo4FhxrRMjB45aRXi46901VyuBUwzIHANvYp8NaGMVrbHmWxhjoWWqGFrBSH6IBGRCsRFD1tffn45KqEr7VC1FmLQCksqDaNXLgFV2SWfZrLdV+oTyme2hXECYe0nQwa/ZSKPK/6NMEBoa+GPe7rvsrhLnWBtLehfTszsQTESuHF4BEMDAHVexiHQOf0pxoMxy0jHbzQX5rqEZIShEi26QBg9lDr925n6I06olV2q1exKiFtYjBWy+zZ0LV0VOIS1DuAL1ul9CLUDtKluqOIQ/B3FADsGx6hgjogpwuh8lrYxl9mTiyFe1cHJQbl1Tg7cM/A0CXubcWN0C9r8m+ZgExRIzYFC0SVI6/G3FsogYc9o5lPuBeFELopBT74CPyJl83PFjQiA03GjC3ScoEcARdjJruViu80x2pyeAkPMuKmHBrAB+2DYj6N3GD70Wr6wcomWYVFXazhn5349AaKNB60IbTvWdqxz73tA23iNzCjxKV6t65q1hjDyidtqwH2H+fxdAzV5M80CuuM6Tp4OQWbQsI8mdUjqKKrdUDgW/VLIa5Z5FmhwJKFudxmSS9TDKf8UqaN+WQN5FgnygdGJPNXuI=
+       properties :
+        y : 58
+        width : 388
+        height : 25
+        caption :
+         fr-FR : Adresse 1
+        anchor : 8
+        data_binding : ReserveEntreprise.Adresse1
+        accelerator_key : 65535
+        tab_order : 2
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Adresse_2
+       identifier : 0x2964da03168a3f18
+       internal_properties : IQAAACAAAAAkIIcdvCcbk1Pp3o8AZXSoLoREdVfVq1/FjUGw27Q8RCgYMGXAH2ORkQKbrhE+KscmcAPEHW9JlFaaUJxuLVBRvr/erp6nO1NUClhgC0rpqLQvO7esrYnyOO2AF/Ug+CyFVFKvQEuYJ+32CjjZjlyGApAAqmhPAD8MCKxMBX1rp7rhG66M7BFWqdIa6Mah+up/teyV6MVAhfLyYBHe+nAv/kvcDj+9JoDmK9qnUpRII2OhLBagSmg2nA23YifBGPsyyTyjOkshXRmcFxa3Z8bvA6BRc3KHsUaNVpHkf+A+aTGmtXhudsU6IkX7vEF2lsEu5unDZ4ozt1tIxhgUtCVmPpDSWrnZ+WzCTNmIUnPCykBBxzfh9m16II9eRdIWhc5bkSKbgVudH7MbTm4DoYEVo+3WzYMifAZ/UoZfoNysE0YJjPnOuaTbNBAjfJcrqyR04GkDQuf202ToWXoxcEef8Sx1oW5z/FYKNYyKESJIxFvvdnuGUwe+eUTezSWhc22GQxt9FTPiLFurHknJRM+Qh5h8HA3VkE/RPmFST/fmvMpctOlEPYB+zJqLrFra6sXJWRDFuGvJAAG/c3D/f1/Rca9EBPpeKP4aet2q8hy+asFuIOxnsXsHJt8uquh0R13lMZQvVT/8pxV+erIFHn/VRjuAkHnHKsZ6JE6711lMDIbDBfjMRlINiC8sNoeevrU33dGOtKb3vqqJ9NdpDJyj5uCxFh1QXWxpaQeWzHRoEyyP3dC0GfepGhUtBE05+PXofO3QazhWy7sPOMdb3Z9hKcKrCQlyC24EBSE0xZ5dB8SbhZzASNf6OYOVFDwHDzHnP6D6J0p6qwnVHUD8pVirIa3Vpp1HSQb1SuxlcQ7VF96FNYSSBxynwUuVcKDy1npZlKj7JDl5PVE9x0ecNnTwRAkoB+UR/43g6uf50BMnNfhzsTelB7yNAQTnxjEmzGOr1W37CWC6SEW1F5SJDX7Ff46CqWkiyX8tl33NAAx3N/f8rKJyQwGSfFkaTa7mbZO5g1sEve/MpAngGjXJAuvYCFN45IlAdvb/78OzG6kr3Pdiz2oNJrMbXZPKEdnE/zS7b63QNec0iTIqrIqpZlpC6i/WmkbqTcpliiStoJMo1R8n4Mrwnbo52+HU/Q0QWU7ys+9lXNEscw/caYWa5sWYx7V8aplb/dwYPP1fFwry7CUsoOBMYnl/drvRpIUwDGR1MzOPUP1G0p1riGO4ZPuhGZyAvpVTBer1lkqHDeW+c7EUQhDwt3aRQxXeODsFM0sxNQ==
+       properties :
+        y : 87
+        width : 388
+        height : 25
+        caption :
+         fr-FR : Adresse 2
+        anchor : 8
+        data_binding : ReserveEntreprise.Adresse2
+        accelerator_key : 65535
+        tab_order : 3
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_CP
+       identifier : 0x2964da03168c3f18
+       internal_properties : IQAAACAAAAD7e8ybPbSSyxmHYwXe3rro5G4abFZuGyD30jOPTgDBTN38JCUPDhd5gudwsp7PXizoyQK95dOGJMYcjnwXotR0FFn/OG+aHykF84WNI2peSFvDy6RIt3rxa0AAVjti3ExKrT+PH07s6lqEM5szT/Fz5Kdln7BUJdEIFyejunPEXrAEGnamwxuZ2wFgvapClH+dv2yNl5Vas4gelZ9sFKBfka8Cf1rrmN6hpBBNSgicdxg3KXGdEDmV6DUKa5tgvsBzwAciwQ1Gq4QVCsbV1OUFTv8R+P4s53V/wmjDrS8LSFo9R9aPp4up4Mhh9Ht4MWBE8l/DgNnZP3k6j6Y3v+lTJrqVnaSJt0VDg15NXNCggx1iVjPZNC+fa+JMlLVrrfqkBRsku693CMCDTgF/YjJqOq3EfbAsC6w55YCOshP9WnxHvJatBSwQmSPmS+L0fli7ngBmIn0n+I2fbUEiyA9H2RcMpLnzmp0591Mn761daK29pwUulQ2hTjd83p25oA6ejZc0hBfXYxxzwQ75v5Q70BkNiuQinLRhPRaw+ENjd739mJ6liRVuFQy9dPHuI6b3xuG3s1X3aU4FJdxmOJ6TC8dd37b3gd+ur7AUiKGL41eTRnFK5VzIeFnTLgH5Zygb/577spMb74rnoqF0xnFJXXEYeQeQ57NPxhXjoI7goYrJyq4QVaTn3BLIShFEekE0J5FRPHB9XGyvvDf5nIpOCGV/WIeLLOltUt91h23WmnWjyrj8sFSDOJu1THW0tFrHySZposhMi4fvXkwEXQRlxg/1/Oevi+eNO/exa4l/xIWabdVswRijIWk/Dr02eWHW8E74RH9fDCC46S1EjTT04cWq4ZGScZa8S2WtaHvWAKl/qZPSz2Q0b/vIq4+afkdZ0eDnKMKEij+hZnZc0m+nRGYKJDpnLLdKQuhbDsEwgzteh7+6Dcune4pWVIPo7shM0AZgx9iZOVkfqCacYsBTT4KBk/M2ml7ffbRGGOg5evF7i8/AxpMwhyxuLrfPG8RuSLSZpdHXx5bwb/KDSHXGiJUxPdXTE/T+kwlOqzvDv/wzIr8UY1yLVnBpD2dA+wwYvUsSN3ozUeyoBdBm3cjd4+mFNMsM3kXkr0gUr3+Gnfo4iMTtqmNzPpWlPt6gIP92nZGTn0miEhmqF6epUynNsfvB5ymf8iRMbi6msUioFRLebevbxvnbLQ0ijImEmHSDcODGQbdVXW5EJgj5xP2PU7INR543tohPoNLGhgmQmrIFnrXH5zknMcWruAUDKmEVY7cIq4STuVM=
+       properties :
+        y : 116
+        width : 165
+        height : 23
+        caption :
+         fr-FR : CP
+        anchor : 8
+        data_binding : ReserveEntreprise.CP
+        accelerator_key : 65535
+        tab_order : 4
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Commune
+       identifier : 0x2964da03168e3f18
+       internal_properties : IQAAACAAAADNQTa9527IjVNpHe8wgBQGTqTcpoio2RpJVLXxwIq7+idaBsdZcA1jjOF6TChpgD3tyRgL27m4AowKrELCYGhwxJ8bTJOgB3sZd733g4TQfCu1G4S4pbovX3D8WAuUatym15e/42R0ZJLkw4XjGRvfaAX5C0g+oV8UEx+xjnk6xggWMpZeTV8Tk7Uw72IMipdZfSgx5x8mvbAWGZHExmbn1eVqById/MyxlKw3wlKaV0DhZX1twiU3qB0aRZtSZLjHrgei0R/SmfCxxoDNHss1uml9hDZ2w9en9lC9vQFZGHY/9w4ncR8v6Dz9YvdOayTMkC9zLK+pwfUWO/yTDRPXVthlFcyzU2NvI8LbKFYmA1noQt81Gn8h7zb01gUd6yLQD2sMr62nQtx7WjM/pMTeMpswWRyK2w65YaAACrWvHgCNVMatb6geBfOimYaaiETDyPDG1msPtmWHxQe2zv1HKT3EnJ2pwpch09e18+tT6DW7O5me5xFrFmfIDIFfdkaqR8sYJBGTRQAbVVS1TQZfJFftsoDwbJaBoabC+L0lI+nffKLRx214YWA5emVMxeq3OMEXW2fL075diWqCHuRT33Wdh84JpSkG54w+6LvtPxPF3tGO40wavNlzLCVnETwbKZ47HWYIjn8O2XRHc+La6vRbwL4jXHqgKYhq76/dwotgGUl7WHnC3R1T6ejt+07ZYlQwcz+uD/2SD+ZgRbtnyTxGg1p+abT6YX6I2qr7O/o+VZ8rw5lOwfYg28RVLf8QSP38LcdNkpj6+ZtTbn1a03IQQ74SmJ5ediJIOhqQPQIdoCQDfN2eFrD2Qejr4qr//4VTH66gH2F7vAwTns2ZCozhrKS9nkkVFqBEx+wHVTr2EDYtKonrwJbDgmZDk9A+HKP2D90BEUCMUX1ja6BM6eE1m6F2DZr71XvCrTK5IFx9ppKlkEDikJF9H1YVyyUpKxHHbvPutDYmH7FnN/WAGMlYfgah9zUY+K99n5FyVwpK0noLBeSHGP8xHeZwqNEb24fQbIgQ7vN//m0G1eoTTZD05ExeyPePDmQ1kmRY0O3iKUKnnlFWH+tUFmYR6PVhrPrlcjmcPE2zoG/FDllqTFg8n14/MwyZNs+PIuwfIn9Dg9vEnUhSK8xscdGN5UTDYORCHtRvSUq9KlYY1E4OruaMDhB2W78FqWl1SAGRIn+haPLCJYKWynQDcUOKYmLxJu4449Wn1YFWyK6nNgORVbwHXXQZlObpCkxMDJMOFAzf4POFIX/tyy8FZustALvPpXHO0V5pj2U=
+       properties :
+        y : 145
+        width : 299
+        height : 25
+        caption :
+         fr-FR : Commune
+        anchor : 8
+        data_binding : ReserveEntreprise.Commune
+        accelerator_key : 65535
+        tab_order : 5
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Telephone
+       identifier : 0x2964da0316903f18
+       internal_properties : IQAAACAAAACISWom21eIeedUaBBCAhgeE6UVy1Q4GAjeI/InYyK1bu7fDkv6SjnGGKVuTRmG6mgLe4odzBMxEsOr+c+lI7326vP55UYHDxP5/zaOq1awz3SQ/2nr/yXlIKrFhDVd1h+uMDbJTlbZKyBlELVF+2a4IHW648HmAa7vtJbS8PpAWl724Jw0KgsVmBEymefg0iepMMGTLvBYdxpeBNsqioXQ4m1RjzgNq7Cpe5g1i+wrmnVYbGGM/eJsIggB4qegdjsAPJxZsvqexxibRnl2eImQN4wGlNti1ybD1Xq1DOU7xxyHX3VVn+s1bA7qTW0ZI+JQE4wG8XEnlTpse7IpXYqkMzgQ8dPhc7o5S3WycCFcHcYROYjhUSbhf66xrm59hhN7N42bxKNuS6GmYsIxHa8IN/PxrgFY1Uf+nEbjbw5Eq4/3sEVDyc0TLI+NFWkShcklkbQp6/j3DyJhSxFJQjnSEzwhNFAvA1B97Nf7BQjceVjHmxjzTh5F1DM52wh1rZfFJXTftkLBvkbbOX5go+MnzqHoorlu1RlNkahsc46N+/n0GKXDreAjMM4eNCrECUGRrDq6KT9NElWEtN6M8+9l3bEgbCtOf+O1XyudDzJ197Aimf4bnY24cG2ohUQJp/HIJQbT2kGcm5Gm3xPT7Tpvl3tUjIZyVG4EhmpCuIgCDOM/8CP5YK7RdgO8LmBTK9OqNqzeuyx+vcbjT7iNSTnboJohI5hoAhHv/DtCkmtM04RXYsZzru76TOw8Dzu1jH0TYNnTMqx6o/Gt1/K38cFr4LMJ0acpv5tW5DCv0VjD9gYALrlTfOQiw8iY/vdps3kScbtqakoWxzVesRPYvX/EI9KKCsl8vJqCOMDfjgVk/Hi8jG+PApNszbwbloxuJHxtZcWGprI2Od8xAJEN++GYTdBYP7kr0wLTgyVxujT0WmaCx3iHqMlbH7ms/kfDSkgSD7GGFNuLeIP5+oF2eghQKLPsTBfbIHED8MChvlpbyg8TYkJ2omgrpPqYSkHEO1m94goCi/qb4VNytUrx44KKH5ipYUc0WUeYvVsrXgxvBsc5hUN6Zu6iLk1Li8l+FOz0JJewH9Z+/6kSE5ZLV4nHVO1XzY79nqt0F96a+WVGAO1Hl5/uUWnYyhrMziCdrOH9Rr3lK434nLhnQvzcjGJduKUoewi2KyLhEByKgnuNT5roOCHGfNWM9DUT7SAd3efNNS5jbCVy100PU2FUPBUv7NVT4Us/3QSQjUvZztNyU1TEo7bG9mDiUnET4hu8
+       properties :
+        y : 174
+        width : 209
+        height : 25
+        caption :
+         fr-FR : Téléphone
+        anchor : 8
+        data_binding : ReserveEntreprise.Telephone
+        accelerator_key : 65535
+        tab_order : 6
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Fax
+       identifier : 0x2964da0316923f18
+       internal_properties : IQAAACAAAACghq4Gy/3wpOOf1c6O7zfd64VeqeqOQclx7Zh25fcdZTweo1f67YVmnM57IQrhmumKOWwmjw1SmSDFI06TNzIfmTJSntpxaQc+JP6XGRPdd1i3xRqhLayw1Q0ItXkwhgzngEv62IXQGZSawGmf7xPxspNIvL5744Ufq10dRpEV8VFtliMSc60mptLS5FYcUfcR6/f2LrVVM5zR+5KdDT4H4Ajt7S8yooYDfsOdokamgX31+CDNZoAG1SX3g94y7Txg8mSAUSSk6c4Lair4gYtzaYimjpXAbsDJC8sNQBx1QM76BWHifl/KIq244iB9Vknab8mnwO2Cx74AxSgjNnUaf68Bq7EzlkSvbCLYTw3llFslV1Z0Q6s1TFiEbKlBMkQbKIIMx4C7Kk/q5l6RqJjkb8HhIxPSVoGIW3Ohl7aQL6cGsUFvsbS5pVjWM8QYoRRmW5P3RX1lM+EDzsOpzUjRhNNwZryekJERVPqJOgWysMXSL08x48y3MDm1btR8hah3xWumox9NzkB8IYztCecZ7f/+XSd+WUAdB8NKibavj0mm7G5V5rHES1yMg1VYpUgCoY0sW3ZgBhmko5KJtxwjHwMx9EklJQLmqbzl/yujEC6j3Q8UtTyykWL2a8fR7yzm6EoKAL1/hAU6mo3EWAZbAjHl00H344G6Cd0NilsvyrKwgbX/7KMmQPaKeMKNptnVdFFqenWowmiN0RRWPPSt7qK5eJVVnDvls4DQep1/WUYrQj+xoU8ipVzr8Fws4+Ot2O59V5C6NwaY3lQNX+Dp23K3jJe52SPSGA9o1gNzsizS1B7kgAFVmlLpht0XqHQoUYQbZyzqOwUkN4x7hKiCEOmsFwpEECPbfMlTzmK+8EqT0EKCa2GD7pgC6dUTPXBzJMydo4lAlyrPVzX6cE4p5r+m0rjs6v8b310f08RZbztNJgld846Ny2eaIbJqoBc4g6CoWf/4asHkt2I2Uuzp2/PXiKGTK35tRuz1E/CrGmZmPcrVf1OOwlPvf4lRNHeX/j6qX/AJTEfG0UntanHBnq07iru8Rj54EoeCwE2UVqL2oy+LxD42ZEKWCRmRmHMp07e9QgvCuADkqajlPynqNEwroSiCA0KfxVgwDm8twpTYLOsCdvue1aQvUdqGtGkkyByBF157ZCIeEb/ZaVa+RBPv6Gir70pRar88tzXZk0/BK0StOiXCJSNhwuXf/XxvDOo9YREVkyHXKmERX31nuwe0oEUASCrLyBY4IJxrxaXgPjkb3etQlC81+KFWbO2Ci5c=
+       properties :
+        y : 203
+        width : 209
+        height : 25
+        caption :
+         fr-FR : Fax
+        anchor : 8
+        data_binding : ReserveEntreprise.Fax
+        accelerator_key : 65535
+        tab_order : 7
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Contact
+       identifier : 0x2964da0316943f18
+       internal_properties : IQAAACAAAAAnl5jHCUAWR5UT35FqSs58eOKe4Mrip1QLlvezAlRtKCkIULHrOkslzqM8jpq7MuBdX6Aj988IoNwOOMwy4mbYdFGrFJ+eDxmt1+2R025eTHNrtzD4K4Jx4+Tgitu+RMiSLXObhxqEqnLI60c7O4kv1Gf5u5DI3aHos/9vcteUEpj0LsKOL7vpMzXA6VLeRCM1XxiR18lS83CidavM8LAjAQ/+05IH+D5xMPhxqvzEi/Bn3Y1dPGmNGJGS13v8FmRTiLv+6bl2IwwZajJt8P2ZZg8FhGbIv63/jrCP5ZsD9DKFw2LHawNxKIypwHuU2VQs4qPv6J1Zv5EOT1KHYym/3rrJ8bRNLyVzH0ZxdLw4F40K6q/hKP/PA+bU+BUPBb4MZZcgw5vv2MBPDg1P1iJuMjXAuaB4y1SRCfhSyvfVdix3IFKdWZwYSf/Gf0oIhtwzBuQ6mvnfOG3rZd2CRD/r6ddAANG30t35w2Mz/6l1TAWtA2GOEYU5phs04l2F0PKmrePoBLvvm1yPaVrpA3Rn6CEpluTOjDRxKc60kG8rGzUNDJJtnV3GZShlgDHi80qfntXL4zknwa7RBeA+nGbXY49ZKx5zgUeeS6BYSB2DB7fzmm1SuZTwQD17cjENJxRbN8rvqGUR0ezFAA8iyEOfD4/mJ0VSvcWpZMMh5mjav4QfmPzmN0LBLqDWaHduXMe2XR/Hyuoz/p7d6t0ftixMAuv17u1tWqOXyEXzRf8gADfpgF5qOuoligE78hu+jlD558Q3sPLK1YnNPFoKV25zkH1jco3BeYFfaZUv4QPhCnfAC4OiCzatM1+V5IvYi08gZjweEjHdhqo+b1NiH4bqgwNQP0fcb8DuOUOLDqU4ZgulB9FwYRJ+sbn2UXWUAL0Lr4YlvvTyxDHfNKRKFAlVjmQI2lCJIrkkwGbZzCOi8YUMzVUA/0nxrdA8UoGKmG7uXpQ2HQrP6zt99pRCPCoxiWCv8cFg0ADRI1qU9jpbuIuZqXUeoJE66QrchA1JTdIIzvL3e7NN6ahm1XgRurcEYuuf21vN8d7gEWcEodWlHVbhUH16TdoVaKafzd2KfQoi46mwpdSBK44Wc6Y8d6KzJfdDcpn+pEcOZY76TeHgYzzGXtq75GE98MNDpERaik3QE1/pVQs4ZEOYdQ3XNctrK3lHbacZWLYubCykvyra66RE83lJWLdVv7NCLMb3MzveMSmPiuikIKIIevz1+MHTF/7BE8LLQhTbPH4SytVM1k6ZKjlDY72rtVk/LLF3vvWJ3zv0v6i/ZQ8=
+       properties :
+        y : 232
+        width : 239
+        height : 25
+        caption :
+         fr-FR : Contact
+        anchor : 8
+        data_binding : ReserveEntreprise.Contact
+        accelerator_key : 65535
+        tab_order : 8
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Tél_contact
+       identifier : 0x2964da0316963f18
+       internal_properties : IQAAACAAAACOBCNXEGIu0yGYkVrc434w0IH+ijgZD80ssIB7fbqEkJQpuUE5Yg1P7vVFJGZnoYDeCyNHvgqL0BhyliZzyW0YJMCWMAQ9ZZcEQiw89u6wo8iAuIrigus03r9n1DyKx8zKpBY5ULwcQzlGVOEI2nWU56J5QSLgOq9FitM+/w7O3eQIxSzRlovLUX2DskbOvWtvHUOh/Z7DYAfF407/IjoF9LVnMuGUUiL8dZHkpBcVyc/xPfjiUeEUELuw0ewXnfpBKdW8weUvhimoyu/jEzILIXjJLD74Oll8MwUPD6Jv58HwNcJ4UeTevivCE6N/HnCNDR/83rCZfXAPlQyyyttpcaZ/ypl80DQ8FeWUp6TxJXHrLKaKwYt3SbZtPjVpzZlU+wjygJ674q6WNQxckVWzQB4U36Z6/sAzRVAMhRnC6F+zKl56vO8opQ881WSK2SsX68joULeec4qjB3TZ8GnXOwbZO+Z8NNIvk6DEbGPs4fxPAVDLLyw2GjfAbxXOhbgIR05HOvsJ7u8X+IyVZ6lRE2Zwj2QnEvYdZwmBzTp83cZalTH//TS9B5yU7fxTuZim5F2ozzEB8vnyGdsh9QBoyxYHK+DnDAywJCwfO46EkWzeMZulPNbmbLky15FC4vXplZw8qAEytnYIfV2bVSwr4Ug67v3BBwuJi3ZpZ3u7uiAVo0+kg8UHwhwTORrtlBDg27jtZ1STv8dC7gHz8IyEYwvVIRnv1W/ZOlxwct9ztVvaMsMNrpVQwQ8ZRBLyehIC2y7TyzJUbg0U/lrNVYBJbqTU6PFYxwFSwCx9MNFi/XPY+7ZVT9VlJV56gq0FUpOl3bFNBlEcfjDUzJDsH+hw8pg15ha3tLpsS8B4E4E+3KqdyfH9YpKJowEXIs6NybpB3flCCtHAQ1aEd+pF6sLgN5xehCC3TBTUNLhyFpv4j7Gt7ZsQchQxvO10UdklAoLduZRnMxeChWoCgUPUgRGQKQpxRnuFRAHNNl0vtBOvFp1pqH4tzBGHlVVNMddqsSar7whHVNVG5G+w9yyF6R+s/qg8+ylTndMwTRM2Uk12Yiozm87sU61YOOpbB27Cvq+G2Ub2vX+nHl8emr+cbQskqyx80//hduFfgL1+lImygv2MgboHtlB3QHLvH1SG5CUaOTPJPDYqDNVDBXMtvwpIgQ40MQ+PjG0BNNTqU1pRzWjMK4aBizJH8H4khlA0/TrqaZ/cM95g4PORjG3GB1aOwNs/oJyQu7PKYdszC7Gln9niUVKckAhproWjwPCkNObeCmhS/pUHXyBrKg0UY9k=
+       properties :
+        y : 261
+        width : 209
+        height : 25
+        caption :
+         fr-FR : Tél. contact
+        anchor : 8
+        data_binding : ReserveEntreprise.TelContact
+        accelerator_key : 65535
+        tab_order : 9
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Corps_d_Etat
+       identifier : 0x2964da0316983f18
+       internal_properties : IQAAACAAAAB5z1LLFdTh84NxgQObeVqAXbkIFPJLjYes2LW5HhMcJcj2kCvelek8V/XKfe3T8pGetggHRXr8g00eBRTj5F/n50qaLghAV1mcXClhH2dJcfWN0nmgxroAcz4nJ29oujQm1MqfTRIxbg/gR7Jzn7Npb/+iRsGJhlP44rqCClXaUlqZHrbWPLxjtK3+Hg+SvX+HqyGh5QbtTObkSAY67DXpTJypHaiHJBebhiOlqXS8ghdTnoyDvdcEktf+pTykK1oo9j0WJtRVtq4vpuNeDMvvlO5wynCAluUQEA3ZPc1GKFhgqe7WIcGwkQAemqb3ad26Scum06brZEwnz7y33FTac09SrLVzOB74dwpWzF/KBKw/oFdGSYBDg9/Cew/KGPvWDkh7Ils2VS4R3/7vCFlsLMrgPBgZlRK/6MpCjOstbNj2XAWhin1HH9BEgzbP3f2bfUbjqOy5OxHLD2QgXhfAiG1tjJ3nes52WgFIOxFnD/vbO1t5k6JrzWafhkrDoBOT7SRVfTAYgNm1TWuaeyFP/ss/NaqBF9U+caOcixevHLd6q2Q4VB9zPxPqTK/McBo/Blh6Bou8ZlbBy3eZcTOcEFF3HbxsVYp7pkt5YcWSreVHwidq+dYG+gZBbKt8+d06rXL42d7pNM18cj2rJU2ed8kI0/nkKfGEZEAYH6S89T8dIWeOG5kQCm/AyVFBzqQqJ2N3HplgS2Y1IqpBMxA2AZrlDdc7dil9G1OxvgW0yFmdS+fsiMy6vh/dsV1YvoA3ftdbGSNn4NEhzPi9iMEufoKxPIdldCPWlbH96acHxgsXe+0iV0yfkRcl88pKeT6EmTzJkXF/BKNVVZcmyOK6KJFbF99Sogu1op4uob9fJhG1g236dLOOj/v7mahdJvP20JQmWhz6juFJ1QCM9egVdYmURH/UsBJasGHY3KrDgrkHlyyNgr1m1widXanhtCqaYeMeK5tzsbfhia/BBrjSEEY4/EupzmQH8ecKRoc3SKwwUtcODMwdFhmMuiQtwdAOUZfDP9T7vyUE3lgLPe0Pw8MQgaOdVRWr+cdCZw6JNUTEX0OL12YuWfH2fEXLGzeuofWhkfKFOqAmVHfzXz79fU2uS9LVLpvZSBAmEiRqMsRpQAVkwNsmLa8+/uvR0wNHaX2CDMqPmuUgbwhqY5uBLHdsZeGsYE9CVOccffNOH/zg6J9itjdgNM/CJ1BddHiK2f8E9hsAOh422eEXnUsxiFqFK93S6+Zuyis1pSixQAbrReb+izFcw+3Ma/wpFI/JUu4=
+       properties :
+        y : 290
+        width : 388
+        height : 25
+        caption :
+         fr-FR : Corps d'Etat
+        anchor : 8
+        data_binding : ReserveEntreprise.CorpsDEtat
+        accelerator_key : 65535
+        tab_order : 10
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_EMail
+       identifier : 0x2964da03169a3f28
+       internal_properties : IQAAACAAAAA2x6hsDZ0iFlGUnLDObKJ4OfvnzagCUn6MGfajdyTrrKRNmFs4mGk9CqBIIwoOpms1J2olYmMlplcnt5UJA0lqWstFGdyDz6eh9/yAWeYo11j08/1NP31V1DwRTvulwhMSjNrF7LplU2zpim9rK0bg2F1Ot/PmaZa3tFB8hjpQwmJ6rGDG6sf9IJHcy8WARssF/GkrdIw0O07y2lEM3l0Qmi0BL15BH8B1T9qH+ex/vkXIRPmerSbcAkA3iIFEZktwjEzRzIqWq6wfBEMEKFW0h1wqsBVqK1oXwVD/+j1LtxAb2xlvZ0+dIGKMV0MxkwpIi+gS/51PPVLUoVRfXc5od0y4iWltKwopW7toOvUwuSZBATBT0Rrxa5rLXFhJUs9PGzWj3qsa6xUi6KR3dY+w+9fdQmtgLT8WPCy1TabkEw+n+H0V8UGLpBf345smPaElkehNCRxXrzKJ4c9TNrXei5x9mIq3KwRxsCVlc9jciTwrMzg1piq1dMvfVUZtbc+p6XgjZPZ9Vr7LW4iey1czmoUAereyFV0dUZbS1XptCzlUyA2pETwTgH7c1jCs1X0FGI5mt4vRfq3M3pQmx4fdfWGkGFUeP2sxGyGDEQapS4Rm4SaxGd2gXJHya4ZF/xSXvP004UDbELhtLCbSzAeqUn4XdakV17tnKYPRE/uryyKGD9yki/HKbSpVnU8ChKqFyW+zvg9RjoVyxEtQdDbGj4EIwFu7naqaN2QZtV6dos9SlTd2qdnn/18pYkbARSSit/AcgROhiHBcmGnq7I7GXzIoUsI0IkSNq/Wi2BdsnVEL0cLa6yMjRksdSQaAhNjlDE43GZlllHTtQvLPZDALkrnhoyjTA2NZT9XCeVi141NPf2SOKbodUD+oueMlof+QwIiTEW3hWpJkNUzI/ibjOHszkGh6Ysvubp64DY/dMVE9yi2Kq9xscnzhySYyh4vZFuj7v6a2LepwbzSRrXE/K/avcRYijx7iH/0szemUgV4iQaORTVvUk+lxiUDjHLhsCYGPfuWm4sb1wr0kPguBfgfYfjIXbCDHfJA2abckSZoU+OzNyYn3YQB8ClThTSu3b/rRUpFJwGRd1N1a5jL+b8hqXuFYSdTDtnvNEHzrO7hS6hBVwPhpWYm9FTdU0QSY2UjGXrA7WXPSIxvb02dgr1wHTKfVUtPMKzllETLurqVRYcyXtTYvNebKnuVQR1MbYHskXoN3yKwQ0PzbZy62C7TyehpyJMWjkEw4AVKzApv7Lmv3G4qMCKfZJKUC
+       properties :
+        y : 319
+        width : 388
+        height : 25
+        caption :
+         fr-FR : Email
+        anchor : 8
+        data_binding : ReserveEntreprise.EMail
+        accelerator_key : 65535
+        tab_order : 11
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+    type : 40
+    code_elements :
+     type_code : 34
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x273afca111f3c66a
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACRi5NZ/n7jVjxhe3/9PImsxthGXyjcYandL+cPxtK5rw5HZKojJa17/lm1sBvv04pHySUb1+JVyBUZJd85UXrHcLsufzl4+BysEiwl7zXK8bq4NOEokv/YGU+S6SzCQEjUcA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     internal_properties : IQAAACAAAACCOgxT9x0pSa2Y3QTBrNWiT0fZnpxS0QVj5IqFpyswcs6Vb4WXaUrf8ec4sFAWRPc7pI9DSYCrQ9/apg7ak2cvy83hyzENzIhQ105PPlWS+uN08fob1BUx/oyO4BC1
+     code : |1+
+      // Résumé : Fenêtre fiche de saisie ou de modification d'un ReserveEntreprise
+      // Syntaxe :
+      //FEN_Fiche_ReserveEntreprise ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Ouvre(Fen_Fiche_ReserveEntreprise)
+      // Traitement automatique des erreurs :   afficher l'erreur, puis quitter ou relancer l'application
+      //
+      
+      PROCEDURE FEN_Fiche_ReserveEntreprise()
+      
+   -
+     code : |1+
+      // Affichage des enregistrements
+      FichierVersEcran()
+      
+      // Valeur de retour par défaut
+      MaFenêtre..ValeurRenvoyée = Faux
+     type : 34
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+  procedures :
+   -
+     name : SetTitleWindow
+     internal_properties : IQAAACAAAACGidThomvON/4mujiuuboe+1itd7CIc5xWnJYKz7ob8MdPutAxjbkbwW4LJTLUPRzqrORBWLXhwRTpm74OTyO9YZDG8oZNde4OAE2Yht8/Mz/GuS2ZT7ml5y8b+wk8dEAjWMu8
+     procedure_id : 1925664220847827014
+     type_code : 14
+     code : |1-
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //SetTitleWindow ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      Procédure SetTitleWindow()
+      MyWindow..Title=MyWindow..Title + " [" + MyWindow..Name + "]"
+     type : 458752
+  templates :
+   -
+     name : FEN_Fiche_ReserveEntreprise
+     identifier : 0x1960fed60889303e
+     code_elements :
+      internal_properties : IQAAACAAAACBCgRCEP6A4LgYbyzmWtpF4r9WgxfmtAKR5Vss2YyKq8Ma9laAP6vkUMpY3WiD9HRL843ekSwC5dqwgUxvgvHLv9199aW2rmzaj59uUZONTqTYRJ0KW4HQobIkIGaZbu2urmI=
+      type_code : 1
+      p_codes :
+       -
+         internal_properties : IQAAACAAAAB1qud10+HVwEzWUTsGMgdPPlhCc3tGK00xlLLWBT2ZN84lsSaznM7mZU1c++uzl1343M7hN9LmPFMiKERYKbL0jcR2r8JseeGmoXTZddas7zvYUF4PgKAhvbJw9/QHaEXL0L/ZjmwJ6eznWrD38B5RP3OtulcUxwOxDb+5OhZf1YhIxb6ErpIkyY8CwZQClfZgliTteEWI1BChCoOEf3OaU3Tu6nDm6s7qSwu32LRGMgTu7QqtF00S3L8rGvIy1KLGLOp0VSRUpEl79t5GI8CLnekkY3nWx6Jlmk3F/iSWjJfsPJnlhomamBz9maP50mjp
+         code : |1-
+          SetTitleWindow()
+          sdReq	is data source	<description=Droit>
+          sCtrl	is string
+          //
+          //nTheEtat is int
+          //nTheVisible is int
+          
+          sSQL	is string	= "SELECT * FROM Droit WHERE Fenetre='" + MyWindow..Name + "' AND IDService=" + gstCurService..Value
+          
+          sdReq.ExecuteSQLQuery(Null,sSQL)
+          sdReq.ReadFirst()
+          
+          if sdReq.NbRec()>0 then
+          	FOR EACH sdReq 
+          		sCtrl=sdReq.Fenetre + "." + sdReq.Controle
+          		if sdReq.Indice>0 then
+          			sCtrl+="[" + sdReq.Indice + "]"
+          		end
+          		WHEN EXCEPTION IN
+          			switch sdReq.IDTypeDroit
+          				case DROIT_LECTURE_SEULE
+          					{sCtrl,indControl}..State=DisplayOnly
+          				case DROIT_MASQUER
+          					{sCtrl,indControl}..Visible=False
+          				other case
+          			end
+          			
+          		DO
+          			Trace(sCtrl + " " + ErrorInfo())	
+          		END
+          	end
+          end
+          
+          
+          Event(SurMiseALEchelle,MyWindow..Name, 0x02E0)
+          
+          	INTERNAL PROCEDURE SurMiseALEchelle(nParam1 int, nParam2 int, nParam3 int)
+          		soit rNouveauFacteur = LargeFontFactor()
+          	end
+       -
+         code : |1+
+          
+          
+          
+          <§aad:0§>
+          
+         type : 34
+       -
+         code : |1+
+          
+          
+         type : 234
+       -
+         code : |1+
+          
+          
+         type : 165
+       -
+         code : |1+
+          
+          
+         type : 177
+       -
+         type : 180
+         enabled : false
+       -
+         type : 230
+         enabled : false
+       -
+         code : |1+
+          
+          
+         type : 2
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAbNPhLUQbEtc0l5EtcVL7hlO/Ux1I37GIGMr5vc9rpSmh/ILd3OvoW3/5dswGUHBiO1Zf8VcB3XzEKXxF+JWx5ggexOMtna3VfMbmukQj3eu1RdSjv60iVp7jR8l+xDz7GJLuSiTZ/
+  original_name : FEN_Fenêtre1
+resources :
+ string_res :
+  identifier : 0x1964d9fa00b31c00
+  internal_properties : IQAAACAAAAAhfesbm8rWXoQfzt1m2KlvHSHsj/z/qAOfcst3WfE3yZZ6UjtVBziHDf0Dkl5m7laFQ+vBkc/AruBK
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAAB0TBycMYWLrDlvQIfD1xvPAaetNmJS8GZrWVbuEU13MJWdY5nWgAZUkovpCR0Kmc7koIGsJbJ4HGGPnwuChT1AzKGH3oITkQO2Dhg4WaXdzvUSZAb5LAiCgBTJrfsGQkF/HRN+KcxT/3QHFetCJ3jAlntUH2P+leb69EXOBbnjOx1KhveO+k82c+WULvtAFjZgUfVg8hN+pDgagb+U0ssAKefN1YwPO/rmxFgic41/v0nd

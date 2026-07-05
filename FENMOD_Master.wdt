@@ -1,0 +1,144 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FENMOD_Master
+ major_version : 31
+ minor_version : 0
+ type : 18
+ description : ""
+ subtype : 0
+window :
+ name : FENMOD_Master
+ identifier : 0x2ab78cb6099c7115
+ internal_properties : IQAAACAAAADuwekYRT98wkbuSVjDT8jjD9Wa8oy3hP9fQXfusQ7Pwagy2ysmy9xCNXiBiNhgiYS7S1TiXUfwmTAFO4xZ9njOdYZemUYtIjOIv/p+fagQZC6NMeXFC/SzdykFInPO52NivlDeA2DUMa36LmgZ8lJMIHCNe9sw9e6mPjBDFmkjD4RwURzu2tAr8NJKPRHgZBOqkGMXNBnoQV9PD3Q6rfkaXp3gX7VFwWFlaLf/UxrGU9nnVho5aXR3xeoApfV2tNxc6NGDviv9qnpShc1xySCccLsW0ocamwS33y+a0Q8ZRbMZgEJkrFjWtF6SqaCbOovM4oGGDMP6rMSihg9+IG4WgfULWhC3maOBaSjbATfsEkHtsrjnnErF4U7uFzbdk9yFCoF88aIc8mm03SwV6gmVroSMM6sL0n1BTIPCsxatP/hBp0z/B7qeDV04YWLAv72InuLPnbmiXkIxM5jOsWMOIuBNfQBXvYyGQCQH7ePzKSPGfyURuFZuNs5vbNxMlUGwCCxO6RFtKvH/94dokti9yi0fycMLqO8b5bcB60bpx7RYahtySk0wnkoiFeq/qFGIooWUYfAaN5UKaCyZD8d7yWCnSVVTgSB1/PZYwfQdPPEnJleyKBy+2UfqU/2SjeswmBreLcdBQAPvetb7bSASNHdAa+KtaS9luKLPtsBtlwXFOnMwFKx3XfEEdppzVgh6+0pWHS1Aw7WnDYyFAeP7ag==
+ properties :
+  width : 1280
+  height : 1024
+  widthClient : 1278
+  heightClient : 992
+ controls : []
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     internal_properties : IQAAACAAAAB1qud10+HVwEzWUTsGMgdPPlhCc3tGK00xlLLWBT2ZN84lsSaznM7mZU1c++uzl1343M7hN9LmPFMiKERYKbL0jcR2r8JseeGmoXTZddas7zvYUF4PgKAhvbJw9/QHaEXL0L/ZjmwJ6eznWrD38B5RP3OtulcUxwOxDb+5OhZf1YhIxb6ErpIkyY8CwZQClfZgliTteEWI1BChCoOEf3OaU3Tu6nDm6s7qSwu32LRGMgTu7QqtF00S3L8rGvIy1KLGLOp0VSRUpEl79t5GI8CLnekkY3nWx6Jlmk3F/iSWjJfsPJnlhomamBz9maP50mjp
+     code : |1-
+      SetTitleWindow()
+      sdReq	is data source	<description=Droit>
+      sCtrl	is string
+      //
+      //nTheEtat is int
+      //nTheVisible is int
+      
+      sSQL	is string	= "SELECT * FROM Droit WHERE Fenetre='" + MyWindow..Name + "' AND IDService=" + gstCurService..Value
+      
+      sdReq.ExecuteSQLQuery(Null,sSQL)
+      sdReq.ReadFirst()
+      
+      if sdReq.NbRec()>0 then
+      	FOR EACH sdReq 
+      		sCtrl=sdReq.Fenetre + "." + sdReq.Controle
+      		if sdReq.Indice>0 then
+      			sCtrl+="[" + sdReq.Indice + "]"
+      		end
+      		WHEN EXCEPTION IN
+      			switch sdReq.IDTypeDroit
+      				case DROIT_LECTURE_SEULE
+      					{sCtrl,indControl}..State=DisplayOnly
+      				case DROIT_MASQUER
+      					{sCtrl,indControl}..Visible=False
+      				other case
+      			end
+      			
+      		DO
+      			Trace(sCtrl + " " + ErrorInfo())	
+      		END
+      	end
+      end
+      
+      
+      Event(SurMiseALEchelle,MyWindow..Name, 0x02E0)
+      
+      	INTERNAL PROCEDURE SurMiseALEchelle(nParam1 int, nParam2 int, nParam3 int)
+      		soit rNouveauFacteur = LargeFontFactor()
+      	end
+   -
+     code : |1+
+      
+      
+      
+      <§aad:0§>
+      
+     type : 34
+   -
+     code : |1+
+      
+      
+     type : 234
+   -
+     code : |1+
+      
+      
+     type : 165
+   -
+     code : |1+
+      
+      
+     type : 177
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1+
+      
+      
+     type : 2
+  procedures :
+   -
+     name : SetTitleWindow
+     procedure_id : 1925162530082393424
+     type_code : 14
+     code : |1-
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //SetTitleWindow ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      Procédure SetTitleWindow()
+      MyWindow..Title=MyWindow..Title + " [" + MyWindow..Name + "]"
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAADUbOjaFI/uPavIq9M4QKVvp5VfqhBfcwGMgSm/SLme8RSF2krzI07VUk25eBzMa6ddSs8jfhbXj2ZtIUK/wm88WsidAtKedG50SoICNFjgkNNCHSgf1Y66ZveIEw==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x1ab78cae047351c5
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

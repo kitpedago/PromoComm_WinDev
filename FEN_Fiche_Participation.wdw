@@ -1,0 +1,680 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Fiche_Participation
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Fiche_Participation
+ identifier : 0x25c61dc144396ebc
+ internal_properties : IQAAACAAAAD8blezwIs8E7pPJabXqTwV7/aTntggp/1rBbEu7O6TvSFpCzFmArXi5yTaY3Ry+Nf5T5tKiBH7wxA1SDfV6B3z/rRrWcCiPRcnzKC6x00pHgoBR/uC/eQENm4Sl4blE47zLF/EtXH8RF9QiIrAORxN8skWGLIWM30OnL/uZ/FTec+7bKzg3fXJs/QRrVBO1X1tVLiiOYzVvNJ9hnRK6m9QfXFrG5A7e6MWRpmCfpWPNxPTmzFJEo+LIBxywWFJae/tfJ+V0QKyw9lhcCpTVrreaQfv35y93Gchb1/PHRLV2csAjc5/JbxH4PJin0sB9cvJdI2Et188TmdVWzqC7zygGY0Ddn8y0JQGvgwXPusAVh7yDpqfLTU0iSKnDPmcL1NiqWEwmfyjEEJ1NvHi6pbdbljT/ux0QtRXX4LWd7m0YPSXkeFogJG381vAdm/NrfawAMUyH43/4GKcJ07Fi5pz70r8vRp1jwOvYfWf9d/E5cgOUmBrNjW0c5PyuxVgCAqOft/IQXcrV0omU3Ml+MIn69cVN3RoKEthalPx0bQ4wLJV8+pkG2MKsyORTmHBVYRlwzgfV7HF5Got/8jUXmSW/C+V5sd2H2XesUAEiP3yZSe6FBcG2sDOaVo1sLEnm+gdQsswkpB7p7CZPrttAI0FJVYaHvijQvQaaf7/DwkCn2Yrda8JS4qY+KOQ6jVPhNRH5TiTyjbqcDrpbNtz8N3Bz5kOxvpcGUtXr7UlL/e8tr3gPl5kDSyIBaGkcph+I+BpFJxLyQuVE7yl0HtwSR0MUHKy5qY4aW6vkh5qXFY6OqKlm2DYXGoOkeyp1xu9rlc8VF4G03NL5XtMSqOJVJJqhZ0v0Su9g3minQRZmUMRskoEmjpMpvKXy7bssMNJlS5pi7doYbUgBvrEjxo84In5mzMWbM+0lgkrlSuZsv6h1Yu+hszJYlT+zFUHKpTleZh2h7tJpyEyFuXXMFtFGIWrsSb4SVE/cV+I/Q76wAIi6Wc9rv3haPpfwQh/t7/pgCFJPunfpRucRzqs6ALBXzuDXqWrYYTOXXiSAx65
+ properties :
+  width : 482
+  height : 418
+  widthClient : 480
+  heightClient : 386
+ controls :
+  -
+    name : SAI_IDParticipation
+    identifier : 0x25c61e0744587d10
+    internal_properties : IQAAACAAAAAwxej2iDG7NnxsTimBzJVgoKr8aF5edqQZd5ommo/HZwfv2EBTruaRznb4UnXHEgyHRcUlgUKAnfkWXJ0WV7x31ro3jh8wBzbDkTQpbMJoVtCSX8NEj1JrgyTO62VSrHhFNAoS4GtJQXJoQkvnhnUOv+vYe7cyaV7Kpu+7AR5yK6iS3/yAInQiyS3VtHWXY1128pxQZKEBFOwYzhV1DWC1yYt7WjKGuXRQESx3pkD1MQIPihJiOfoDhNPnrSZuRMtYYsN1AElw4ENtZ64nimfiYsY3kllK1JXMkvlGPr8W/S3zx6BKb8n9Cq0AgT1xDk/rs0ripQRecVIDVDes5ZhNK10CQvfJYJ8KKjkEQhDljBsOGViX0QC5iZE8Z7/1lxkBAeZs2hyFS89qCmnEXzZZLXDyTgcdGxmDxu0eSUiQvZAtI6e5/seDCHsPl4jhrM4y8rWEixlF4qXtHn+NumejpFXTvlblZ5x1hztUau96WTEAzVUnocOQqprut1d5YBm923JvdtB2LUW5+zbLpUVZIsxc6u++rbNuZSDWaIO+60LRoPcE0EOZofgg9pDj6aCN6upt0hB0Dt91t35b4K2QYZgIse2hKfy3puwwmaGI+23TEHBNkHAvyodz7R3xRx04o9GD9L6lSEsSLSIT/s0p6RzXQEyPEZIeTHTlsqbJ+ujscJARaxlQA0zkOWxxQWlf/jv2LWj+ERwUb7aYAKgDPEqxEAsLLUvA5g5jTVf6u+jWHL0fSnD+rOtkGb/4RgB/8xTkVVLRh/6zWLFOdu/2LYqeL9UvnQ6A9kB++v0XenyhNY3Q7bw+xDvTMfSaAej1IBWoWrdpP/9nNLuimLe/X2qtwsV8k926ze9M+kGJDDLRw+jmGxgd0a/YfGTOA0/6kMvUzSm8aQBhPMj0W7BhcuCUX0dMKOBxmh+cVuRhKLHGhpbWhYtYuWSh9qXSj/kOZTbI3DrGX9YQStEeaiVXZl2GupD/BezFN2aNQx6BNh+0Ih0DyaAzxjJye1KDwQn6vA3Fy5FZ36r1ivK9m+ZhCEGNgS1+Eyv38QhNUoZOGLyZgO0n1lkMQcn5SZEUI0ytLLioAWHD28dTqERhxkVURlAcsvslWBH579CqCj7jK8z+585DIRZmAjaDOPmAPuZu8Ga1Z0iDHvgCXXvyMP8mE0Do5KhzIpL+VikeJ0jXN5+/1hoZizTKiqHGnvJ4goCqkXp/46+iVwy3Gk0RWT80rNiT6PihvdMAJhIWLxOV9tASOrjBUyW+BhvcVbdIURcV3rodN/Y2vvnNVLQqVi+DR31WPxsJIdNvfqTDfJJrz/jJTW57YUMyDHUdL7gYwbT/Fys=
+    properties :
+     x : -226
+     y : -13
+     width : 220
+     height : 23
+     state : 1
+     caption :
+      fr-FR : IDParticipation
+     data_binding : Participation.IDParticipation
+     accelerator_key : 65535
+     tab_order : 0
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_IDStructureJuridique
+    identifier : 0x25c61e07445b7d4e
+    internal_properties : IQAAACAAAACmqzEmQ2wvQrU368Sap5toZHOxHlz+goJmPhR5xWrHAfEm/OWcgv4ZgZQzCmUh0DhMA+dYOiyzX7n3h2N5GAQu0R2hnlUcDh3FZy+OG7WFDFolSUYpmNCbxvs53w/GyzHTkpM+Hi3pu/B58b20dnc4XZ5ldtM6CCHk4Rv5BgvjTHrK0dzLGqsTBZYX2jkmhJDzZ5D/+ZwqbfE88Ft9xm32gYDc1ky6iawjtDD0YI4KE61wwbEDf068lpnUAMhMuCZ0JfKm8Ar6jIjdrN+9EupuIdjZz1QcLHXm6XKBBEBYQjSCElBh0zRUZW9B42QM/QFa+ZR86qNcFWJeO2zxolp2uur9Qj33pu46KXfd0lholcQPiIuxdaTtUQzvUunDH4zMac/YGe6ZT4BJW6Qz3h07WZ6EYMsHp0z8yWTHMTxgHU7C03miGhoYd+qVg6r4xEqw0Bd9Jd3E2vkW9Qwot7EHmIKrvRsXBpRd/i+tWg2M7JsF0my2aRNbzS/BS2gSE80WoRPjkrsfxfW6kMeJakyD/2lePEma/QTz609dhlMeSzpUMiJ3ivTMWSWkIuYZS37TruiMFvsNHmVKWOKWms/IZuqAe1W83IKCw0bWbRXTKsptCJX3G1tJW6i1D0cRDxWzxKesDmXLMqM4eCNB+MlH0ICXqSLV/q0QAluNsfqa2T8WH8xFrh8Dy2YSwDosgEtD/mB/Y6eaUl+5/DUO6JTMIwxmTj7ET/HoBJP74AXMoNSeVfoZ5UvzKRXV0qxG8MLWqs/r31lXQf6bHF7vwygvpZL4CiQ+sK0WOac/VNc74tATVg37iqM3LE/P4NjcSZt7xz38k+b8iGVEq8lrua6IgpAtBfL5jpTJjwcfbUkGSJY2SPvrfmEUWvvaHVZgcj0AjLO728WFupoRKHbDSDt1LdVhUp8Il8+JuiKzDa+I/QznoDeXsOx9slx21qTUJHJvKZ+u5LE8eW4ptAwBQkJVwm9ml2xPZYCc04x0M6TDBMB8JDmrb47YKgY2wupT3e5H1RGnRhgs+UcMdTAQzAs8kfTISV58BpTdVwsMxDtlvWFuBX878Os5xwrZxUgQBbjD8oBazHPO1fsss0wvRdKPkEL++GTbW9k9L2723qtkC8GVxegUtbz/M0+p+ANMRoNr+o6FeFp9eCLMZ/9ynanxKLSKC1Q+r3x1XlwITqbo/f13Ps1Wv2SlXEGH0ZV/VXNgg/KRvOEqcsWgeRXMxrN67xzjUN+AVkYi0j68wPcvfZ4rqkM4y/mTWj1b63YqE4FvBd7YLudShHu1QEzX2mFWHdqJR/8=
+    properties :
+     x : -226
+     y : 16
+     width : 220
+     height : 23
+     caption :
+      fr-FR : IDStructureJuridique
+     data_binding : Participation.IDStructureJuridique
+     accelerator_key : 65535
+     tab_order : 3
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Pourcentage
+    identifier : 0x25c61e0744617d8d
+    internal_properties : IQAAACAAAABQ9/PNfu+55y5hzfeTwb3v5lYyN5v5JiMvA20xA0wtWjRNm++rT0x5P2Lr/YqPWvO2QRqIGnGkfDvJG4hnZIhf5QToZ3nK0mh1xZvcW7NTUTzreW6xgLjoSwC4A6NCP8AmpxYZlFoms0F/UlNTqnXGmjidH8hFy8Di7gS1p3IetgmPbibYfZXJ4ShrhTj22b+t0pT2F4IrxCsre57kLRqoZELyXxq3FISiDvZr6aE+hYNYE+D2V0IP7o/vm/FsUoq5/B7ZJu0Y0k/U4ZII96ZJhOHdE1/6GjUQitsDpSFsou+69Teua+RM6H3ekYZParY9XFJu8roABOgkROxfC5+CMQa+gJdc6socXX1FhGJhkFt5JxJPS2qnlYS9VAklonKGk4Y6EgfsgprHKEahCJRQh3Y2WxkGD9tvwSeQkqvxwOKt7u80Wi6GdyDrWxo0/W6E3QgpQshvlBIyDnk+UV+VsaUS1AFvYAP4+JVDnbqoCyL+kPqvBe1ZNWcmldKcDZLkSsrwB/kxTSDHBrdkubRvfaU11X7Q7q3WHolslCMYprmRvXcGpsGgkVIV2haEFvAg0XC65iJaySlFJnBVt4JDdQFjBHTEEVWMoonRpiDdaK9JMbR3Ol/d23m5QNsK+wI7weGwv16/3ldW71Pu8Ym673hJJZLcwlI0ab028XYfk9fmiRg4qRDTxHnlFKDkrHgBgEuRehnk3jer+u3omcCMxd7bi3FNZZ3aD5HN6uIu0kZsnDd3BbjmpX1HvbNWYkteq6cxrcsePBcKw5fRCwQJKOA/Ev1D7YucmigjJ5+/m4gUxk5QMYVx3lUC1fErWR7Ec+iKrD6xofozsRXV8GyESdHw7KPQ1wT40LSpsfMCMhefmB2+2SadYnlnnMvhj9qVKIOvW6FuH4UgR26QihKktX1F3xN9srenDSo4WjTZOnq6IX0neqmp34RVdM56zQe//TP2GlIfLWpt8W5Lbzyx5bcibFoH2Z4kpWZL0ZxENtS22Oilldkc8uoScyI+sjQCv0NNn1NjzteVk496SS5She30PRQIwv4JPOHbGiPX2KS6yynepS5ZL0kSc2tDhni1eRRiSY+e1BO4W0Vv8eK3Y0NW+L1WDQWjIv2EQ/OxPN6Aj8AXerxQQJh42SnF5bTOy9wds/K+PekhRXyQdd4g3GD/FG+xVOQJw79o7HPBjWo+BH23bvhJ5NCZrzc58e4Xf647ZHa70oZOrEYtTKCBQvNTgEZO8R1sdD1pgnzr/sF2cF+2lp/Lifgv09XApIZ2Q31jImDqFIKeXTl2XfaKqxUdMwTG6/RcZt2xhPywN7C4ZiDwTptzMerZtw1XbL/RgrcqpTI=
+    properties :
+     x : 12
+     y : 35
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Pourcentage
+     data_binding : Participation.Pourcentage
+     accelerator_key : 65535
+     tab_order : 5
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Commmentaires
+    identifier : 0x25c61e0744647d8d
+    internal_properties : IQAAACAAAACTKWw7ZQo5y1doe4Me5arbhvztK+S3ahuNm/fCpucGFElQ7E5JEYT0ZJKs+Hi7bWdXgduXyapOUXuz5R3Wt3JSbtDcpwHDw0w77bQnQGIzAlOKGJ2aC6IbrjB/fcqfOl8YvJGNk4dz9ySlWNx4Fb3exYRjPRtICJRyU17vMAY6UykCu+AgqmqfXnVLCULgq70BGJqmb4FMsPhk0KyknZVpRyBLgr2Ji3ZRvBRXqe8RJ/tg2DcKPuaIxgjsTsXHBOwHY/IzEbAP6nnhhbUsC6kOqRThqZXPIeS6cAgsT+/cl8aB8emWt88oxdzV8JTc1KwOZkjReb0QxEKq9H1yg3v294WeBGQUb8h5iII7DBAjG4CJ1WemZjwTL7irwxL80omwbJp9RqttWsA+nFkB+rkPuXD6/u6Lsg7vjH2VoQKV7fhe/3WGdA5P8xSJ6Mn+djmmr/J9VbTQzkMIgE9opomgkXld1xZ+RxqE2o5Bc5YVCpYHFOrHdvZ5zyIFKaYbWmgzfAGCxrqrkp4jauY5ltnCgVR61Pr/oL4eDthTVMUzvAJhBVRJ+jXlrS46TLBaTv9YopjVq6xkeGbFN0DHu0Xjgg+V27wYhSViKqRNS2wkENoaC3fg0eZr2bsliqoJd77MLISuzjweqU1TvdQ0BYG22p1Hr+c/f5FP786faQ5ZQiERhEte7gDX+hst+0/rB+ILJxpLymYwq5oQaFtlom644PRgbQEjnsHrM0IA4iM1yAaLMJevzFbsXRJ9jOgkpclnvbDsMnCzstD/Vre/seSxldJj3TuF+3BWhNrKAjAg9ExjJFWphmbCYSLPOx7weWv6B/aIWrQknzJRIGtZ0ZKC7ikB5vT3T7voIsq9tEmoKfPCv/evdzwX/TXTDDrAuaf8DHEYOrVM58cBRaiOX36XOI5oKGIZD1Gx6hBdzvPyonrH5Eeq7kIYamVBcnq/g4aoni+aPTNuxKbfNLQhIK7CyjLYr0+jthxCwB9yhvf4D+PPhYkaPhiouRoj/xM0chj7vFntxR8ScIvGJSTdjZ0y1R86CWMHWOcLWkvV+ugLo/rTnQkJI+xNfgmrQRBvSAdznW6qv+belajLgnqkpx3+7MnlQ+SgMp2pxyzbsF7d7iQniJCRBbzGFevX9e1j1HylUnF/B1et72PuzcPl3xuz/RqnD8zO5pbmookRWS/X6wDp/xZLRa/1kAsx0izmJGzrX0RIS7vi+S5ux9LKtbVUsvkHpGQ1eGGVQKogmGzN8iKNAf/CyPDQQHCf0Au0GYOT3I3tfAactsMYgBbndAHq9AUF3OcFARGNP5WV/3sI+e+ckA==
+    properties :
+     x : 12
+     y : 297
+     width : 342
+     height : 73
+     caption :
+      fr-FR : Commmentaires
+     data_binding : Participation.Commmentaires
+     accelerator_key : 65535
+     tab_order : 14
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_DateFinRemuneration
+    identifier : 0x25c61e07446b7dbb
+    internal_properties : IQAAACAAAAAa3LxdHwnHnHooROpOqogyiam6qiBSekJpD1n07qyhOGqPnTyFfe3eAIuvlKxDJ0/pWL3SOBWDoWnrZjWLpS4lOLPQxNI7wFmc+PvHJHaqMTCCmsVJ9jvxJf0Sft0aeRw6z4fj7IMMrRvhR8iQ3rUmGlq4rFvwh6EFyJC2bYbkJP2Y41tlHOIUeaNO8mti8CC/u/gaA1tUqM0IU3CPbpVPvSIFo1ujbeIHQdpNu+UnzQjfYj2dJq9TgRa7jXAlvDdVopo47qg0+K22dSQNYbpMM72FTsEUaI+z1GtRera2a53JIuxg1HzURGg3DS7qMmvSbGSgsdaaoKgTwQ0vBuLfuXF9E64/qDdZz+m04Jp7G3ZeRqFDCJnRqqGc7OwWBfGsT1ayykQbmP6Vfi8VV5zR3HA77Q9p2RleuzQNKz1t1ZheLCFl7ipIXYND5I1Cpr90HNtDyOFIWpsAxiHEJJ0b3JU+s3byahGUBGAEpmRfYy1DtOaBemJhbhmfsj9pKnGn0gsuUgOTzHnxBxYpEkoH0zVyGTmXgbQ80nEP6mVLXNTI8z6cH963h/+BUfo3FscpbhbBGFSgL2HcZ7fQVe2KwxKPorfOfI/HrcEXbxTmkckkK700Jvid4pHDvR6o8wh383TmiPnfiJo0tI6hRttu7WJaKGfxqz+22QKZJc/XFoHhghrYjeP6XmIfC/M9/qm0h+L13VRjh56DAsPOkrF2HsWZDMOsNyHY4kaPH9mxZF2ePjle5Y4dPor9nJSs0I3RbMPnCypFzh44OJ/FbMP4RFTXaB2cZcmkLK0tCCY80L/snYNtXLFwiHfAfMW7HW6LwYGGD0mFmU5WOtHyYhHhZsGy61xJEuTTZt/Othd/7mgrC3f5LgmazPiMllomPU1wSMjDSIg25hpJM8uK5Xlc9RdvFNVKRARcIoyQAQJH3XQbiVH4Rorws1KMj2JNBjqhEHUy2SFlK9CFA3FTkquuyoyxYnyFSn4GLxTOEAhBIeYj15DR1HKIEeoW21B71DFSKhH+jvHik1qikozZ1kVev+qgzj/GIWXlzRhvuceK9Ej6eJzr+GCpnKtq/SzsBt3bna4BcK0BYWJssuQVy56ZJd60j/9edmcAig/l06ysM9HrfHLdwotGuiFW7PhPX+P3Zg8vFEqMlxBqfPVZZfuv91aiKj3cgoNQTa7FvNzSS5etkKBMRocqamVC5GgEtRhnYlK9qFVNZfLsp43/JVSklITSbK43rKI0c39z3tMk+pIOXZ8FG+rRxkjqP9FWrMXiRE8TxBDLm7JXS27Xwvo/7jjxMIhAUmxubqn11QqBnqk6SXsAOE2nJC25/7Ko0Yo4GEJ/6eb4s19hB17S+EwHphPj4xblx85m9uep59/6/8L2GZTY16b33xHYq5jnaWBiQTVTWGQmIE0Xze3BjiHuGQak6ULv7RLZA73Ul/uUiRgO54C1yI0PB++qEQc6ByBMLFViOLrp4nv6VoUDk3MU5hSfjL0GyL/vR/FKW4p2mHpTIfO1HOErSNyhZYE=
+    properties :
+     x : 12
+     y : 93
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Date fin rémunération
+     data_binding : Participation.DateFinRemuneration
+     accelerator_key : 65535
+     tab_order : 7
+    calendar :
+     internal_properties : IQAAACAAAACP6q/VwrDr/rEik4UaEYv2iaubGHLdaF6KE3Ci0uRIGKm9AhoooAJabWFTJCty2gpIJ8Gez4AJwZNSU5wwR4n18aVas51ZFP50eh3d0ToiwnFF0jdTCgSG9XyiHnCwEIS1bieyEmfMw2bg1Jxksj95/vbwCloGpOoFE5ruNFg/nHVxCNZpXbjCZD284sXqvqtleUTzivPWKZtYGzQupdoV1K00c8hnWWVv4bKrkq4ajSSYPCaOqI4XVyXlMRyTqL+oF12fe/2Q+xMERBzANVphcpsyNZ/wgF6PbslT7LOnqEcepr9DJF4+fCzaFhJxiez2JZSYSjZl+5pKslpwM1vG2YR7X8nomu6vp5Jgp3VgyhwWA6JaceeoP2t2Qvm7KXejcLI9HNRntjLny/SdGT4rF7Ke8sAK33kQTP+Ni1+oDFMvz/FqMEzpKbGAzi2rInfvCylIvs/HiP+y3vWNMaO3e+KkST0Jk70quuGWR4dXrdyXmO/8HYnBKGYM0cFe1VaXEUPMHT2ELzHfLKQ32TdFMXdyTLzPk1F+9UVUTcd25CKxSTaWzu5NX5yw658TyFU69R+Y+8eaRG5cI5s9kw7X6vo2yXK2Oi9FixP41LvEbAnstss+NFWIX/tgtZn1lLYScv7c9YM9j1JgvrgxW2a2DUaaOAxIoEYljGq98mbkzm1FFq1FC3Lgwl/PDqNRWEx5BYRs4KRrziBcg9mmJo+JublA+TyoW7nQrwoJ4NKmv0+q2kbw9bDM51Ako5lqY3qOvjP0Cv/gfHwr5Gzz/N0LrvdvqMue+9A+SAvlEmJmJZ+ckn+iBJFXp2F4kEaybs7Stzi4sqq2SUN0d4P8MtJ2RlDaajc+6MVMsM2JFejf/2+cAx6pB/uCqd5oELDl5kMtmfwpunjHR0D7jb4ibXHv9gVQ4b7zqnTDf/r5144zfIBp+TtG0HPwEQUq3AsAG9BBxzxg5c7omCINSUSdWswjKSWu9b0LZySB0nUhe7hWmTQ/nGHk0T/1s6uH2w26zCBYjzW3ZPCSS3EluPRqeFrdGwxlT5SiVSJzs5SC9kYmRC+cLxmUsqe/GKbHI1p4afB5wkTvIQkpC6I8Uc44T3bAV4iaDKEvGPY1OcaZeGM9FrddHQ0Pa4Nl8pvc372NaUtrHNFC9O+5BhmYfx8Zk8M3x58b9zs069/5GdIgz74phUb9PCVC7ggOmbHr9udrZXCfB7BVScWKuCrqV11FU7uUoCVVYMK7UJKBJ/jRXVm8yYQCEDbMQToHtlQh/gxeQTnqxLOcM+DycStKgByeUxHKnu2isP9Lfawh7fUOYwfzZoXTQt5c/SOz+AXMZXSKs5uqSP84ZCv4+O/erwAYv0XqiwwPvqesnnTM8mxMeMTjBQJQQ9i08obhA+lZ0YMTM4NWndZF7JzCvCFQEHDLKdczh7GGXXBi66sD7nM8VhtJ2mgZzc3zpzEQRADSPMF3qM9nEPZTV/IndGCUL5q61oy1VKtHAQuKPuy1y9O7e+O1gvFQGaQI2Mza/haNBUPOyXlQjk050TKnXaH/t8ubay2T+v3oDtBGAJSqH3vWrErrWYf2dP8p/843F/WuXN+yqcQ8eI2PkYbS6xFddXuKXjJ88oDSdkQ61nc=
+     properties : {}
+     type : 47
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_IDMotifRemunerationAssocie
+    identifier : 0x25c61e07446e7ddb
+    internal_properties : IQAAACAAAAD62zkrDnotLWS7YL4l5NVheRkMNW0h5xrbvg1hbc/0LjDqDsPTljK8IOu/d50X/G5THcmQ1XPrb7HZeL2H7R24cVYSElkaLaSNTv3lv8WpawzIdkU0PpfdW/LJSqgwh6C6ZJC/rDRi6ilLvGi3AC3HMpkWQAXP2jlsYxj+tLaSTktvPBd80G25zexbUzx7awj58Xd1/te1+UAPnSBJvA+ZBs0KqBb9EUVyd969XmNPOksh2WY7gjC159c0yLvEyBM6YPHZe0E3vOZansGA2amwxB38S3Az3SzdEQpHxk58EZ7KHpT6J83sie4QAl6TasNvJk9CByzWrQPGMGTy7Kic3d4RSj5yomXH7jwyA5oWK9/lefNt1DZXrxatBtvEe9CwsRMvfk9VQS9eHegxDPvXE9xEiEUF8XZGNUk1GAgQM1hCudn0JBqJgBMe+jVEcQT+s1Z29e4i7FP44T72SfJ4NKAvSSn3nOnr87LpBuZY72aKOpquTMga9IX0u7wkJCWvoo+e1iFDApr+mqJxT1rm4DD/30jdd/HVuslLuebc1wP58iiqTABpnqcyd1QQBOLdLkMhLVXgIVGVnDgRWBAl4cBN/Yo3RMWyvSxv2ETBlzUYoxysI+86fDkIqPiKvQhQga+c3GGODAb0S8EZpx+ZyIz8DiGQ7ey/ZbUWbOKuTYrIOu7dqMZsZY/aaPrT6Xpc5ab69ZOdhtKUB0zkn+bNFzDfacG+iUeSbl/q11NkxAMzPRyeVVTQsRjJYKXrNxvR/QYZE2O6lScYTtXrlQQ57vHjG8DUApNyELdn+E/dQEYRWHO/xxHe3vf23UNbPv8ieDIHhmeCvIQeMCi2V5VyMiMy9skpNh61NTZZmCPzzZFjEiCz/8F8VvagiH033tZJptLxB+Tkygk+mf1gy+YRmQecsV8ppuaMfCO6975FBhCwk5pBQyYIRXQZyMxe72j32jxPTNMary8TC33+Id5pHPZrwuX6cz7BHF2xzDHfUCzmvgvXv0AfU+e3XKzHry1jUQ5J9OpYQO/kUtXvNdTAn5rLfxxv/dgeCu4B638DNc9OGkyPaVDTwzhl77VKhPnAOs2kHXPAjlkG7630VjPfSfCZ21wTyQIGyfOPmc7eCGKp2aoGcuB+n1jqrsibjm/s9PAEyM9z1rex4eWOfi8J8AODUw1ML+rIfdW6vst2yT5YL1NDLAD+GcrvrhJIE03vOg6bB+g/4WKMrv9S0TJNYBSMvaWd7p5smEEbwyJleq+y+c6aDmvWNuf6mtmSTiMrDr52LDZnkyt5Kd3Vk5h3j+EGr70dtvdU2/mzSSza6Mi7bf4apeA=
+    properties :
+     x : 12
+     y : 122
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Motif rémunération associé
+     data_binding : Participation.IDMotifRemunerationAssocie
+     accelerator_key : 65535
+     tab_order : 8
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : INT_ConvTreso
+    identifier : 0x25c61e07448b7e19
+    internal_properties : IQAAACAAAACxOOHd2RcMYTE0bbfua7pEHdoSLKarsXqYmAGX/hrb4d+pvEq0pjdMLvaOgN2owzfa4ywbutZuICPWiQSTEhW9aD7MtD53PoZzZt91ezn2u1JoDYBpgtyFqy8UJJ3/D1jyWZd11nNhNPq8oy9IEFEcoxuB6o+/Z2QgZblHGZJbWlRjsu1yxdxgmRuQOCYIvRoTwoWvTFpCUlSH7OsWdiIAl9cXiFCA+DJB9J9V0CweoZ5+gOupgopemW4vpCpBmP/cNZir9GAKT3AmU2dD8cdSpIGMo+nUNkfXRNbRQiGflUgRBhEtuLcfHtCsG0LyH9r94Kud4PY4OfN/8Iip5tXosf6jArBcAGyEqfM51ivGmVLJVylayR0IYk88mCIJvFFELdHRkG3ipgZ//DtZgTtvwA1Thd9yb8uH2ZV8XkCXcIzZ0UY7iRk6hAvInphoOjVn7IwsYXJ+Ni6XMBz5Xge8oCOaoNn7kgQwM8X8++M3vNpOidJHKI3KyeYWyVFVEpsJDFbpDE1SGVgvbtjB7fzRFK4B0zvXzVXpmzEQTrDdHyZ8n7Tu0WtkCJXEqTPmCD59K0KIEQMuIBgF9oNKvzY62r3wZXHRqIE+sXPRxoBlXw6FtaO2v0q7HL1URDrvxcZMf9qTKYl0CrTZa2ZdiV/NuO3PZw5rkiKPnMerDLfSC3/WDtdvD7EwKMYXANtDWDyJDkSUdd+4XnswT6mPhQuvXD+5TUIbopqfyC60qKrPOv4dTZBCwE8ZfCUp9EjydlJKM9iArDo6YRSvyEmCOq0jB7aJratcjUtvW1pJeNyE1aVFu+VwFl3Un4x3oKZykuNqLUpl+uRgYmW/sxcsy+U2jTb6VGJsFiL8+TDBy96B+K8e2WYbiIkQa58FcGW9C4nJbWkn1AVUaUOqaiaB+lJrW1CVtvxfixiVMih9eHg9ZeM0rd1cWkc9q2PHR1w2j4xhiOa7Ar3dIfq4GAEawZ7R/YRoO8PMc6JzOsvt3yixDc2saQo2X9ZdzwacZNZXUYEoG1UxMc4sOmCviEJ9jcY61zQXM1oz2KSdnQwrC8YzCCurGu79iwHNfNYlbxfBSrcl7rCMR/kFGbQNcVksbgAAhyY73h0Ap6SGHJKtIIM=
+    properties :
+     x : 178
+     y : 185
+     width : 156
+     height : 24
+     initial_value :
+      fr-FR : "0"
+     data_binding : Participation.ConvTreso
+     accelerator_key : 65535
+     tab_order : 10
+    options :
+     -
+       internal_properties : IQAAACAAAAAvZoBI+hXx7PyT5xPHsU/MoM680Gqg7vLXIag/pQZTLm3KuhbGYHpJDFm+L8zr+JHqO6a8Yd0RxWDpcpolq2dl9YJrKZwr+aGukeY87QfmPH8m+d4S54kjEkp+RoQQLneSRt/L8xR+Qi2Ez94AuUBdTwZak59FiwPDvdi+6ijRLm9ASeDzfhLthw==
+       properties : {}
+    type : 5
+    controls : []
+    code_elements :
+     type_code : 5
+     p_codes : []
+  -
+    name : SAI_DateSignatureConv
+    identifier : 0x25c61e0744907e29
+    internal_properties : IQAAACAAAACkucaSEnVIfq0/8cdOP55F7y1PK671geDmeXYQCCCvKDDPgoWFS3uid3DeB2078Dqr7rAa712GTY46cIbYVWHyCxy7haH3GAefmgFiYsnQqOV1OlR5r3NRL5m5f3kCLroBJghYZ738mpgHCsvGMMdRZ8gLQQxd0cVRxi4y9BxQbW+biQfryimkH1ZRbumn+xx/I9VjzFjpwawyel4icf/u7f+ntERAaGr653Js1TVb5cp/Etc5QXnt31BszdadV5g2GamCiUJ8zhgBxaw1rC7Ze6GEqkcse8Y+xcZDuikG4Ov0ad69yj5ThReWUEVuXy+gSQo8s1tpY6gJCxe/SDOOJP/Ej8v4TCyAzwO9yW14Jm2kQoYDM8H8c4zvfSTydxlThUG8asG/YMNuPoVWTOn/gsv0T89VoRwbMfiTwzNNNsXjiZlTgQt1292WYzT5TPNcqKkHVLYPnFhj5BDXJnk4WXa4BvhMFwK9P0loOLU/HuD8o8wAvBqViLiuMxxLF+9wzBlzKI3jT0AJ/ud/XlKjc78V3M5Z3MJSRSfH/Qou8eLCC03vCd4piRHn5cr4/cXaEhQnoeGNC+WeehUiIL679VNO1uZxuoAHgq2fTgJWJHLKx4+5LWyxyHlZC2POzSex7mx19mN163m0Yrw0MacAxPtrNVn2QN2IF1ya1ILPdduCMnGEPu+WTSky25ZyJhltrd4JNk5JYGGtLPIaebb3SaLT2P5dVeGX+tHD78ziQc/JJGUBvH7gDN6F3Njk3MToBSWN4CHbWmseyG5XyHUYSjB+WjnDUZ4zrASe3oogW8BRCtRWSgU1typ7IznMaGdmt5U87wSxI8CowaJm9q4V8YJpwqXXWvWMMZQ7ABEezFAHRxU+fTSdr3egaYvL83qonGcr+qt1sWVq6e1N1CX7nodT/0Inv8ngUepLRByR5+IWm0uaUsLoFwcQ6RpYAbKHG/n0SFk7zGV3zR7vosvcYuwfwrxrmCaRd8tQQRHaTbRsty7qC+8FHtzhyKRrDuD61eQu07fsU7ClSQaTzcd5Q/UbR0luDwOUEJHtZv62Y6VeaGYSZOcIne9bTo6+GViK4OyqTUgm9aZK4d+tCeRo5EaLdB9taKwFre/ZcAxlNO2aGMKWnkP/ckhXYXzNZYRNBK6QzBfYxvXnfVdIgQV22Rf8xXVCK1VVJpFU9KdDC3ImRoUtNDRcmGoQcQEf8apwKQzbSF40prXE8Z7hd8TILlFT6rZ6fQRDz2QKQqwO+C3LaQbXJqq2hJMIb5jTMTlHDD0acqiwPn9tkVhLS/TkUTt5oLgpRTNLGcL4FHtBI8XM5bvchXYRA35CjvfmoAMqD2ge6E0umfRfbF0k8F7M4BHFxejUrm4LZgxfR1EMiNh+XCufkob2R1yLbmROYNVdNczWnFZt5jK5DmnE0EwQeZDeGV0hRwLtcc9rhV4b3GxAggW3DvNprybsVa8aghXQyJ8DThLbNV75u9bSr0QgdXwyXUAlC3hZ5g0SOuUsmFhRZtPTytZThn2V
+    properties :
+     x : 12
+     y : 157
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Date signature convention
+     data_binding : Participation.DateSignatureConv
+     accelerator_key : 65535
+     tab_order : 9
+    calendar :
+     internal_properties : IQAAACAAAACP6q/VwrDr/rEik4UaEYv2iaubGHLdaF6KE3Ci0uRIGKm9AhoooAJabWFTJCty2gpIJ8Gez4AJwZNSU5wwR4n18aVas51ZFP50eh3d0ToiwnFF0jdTCgSG9XyiHnCwEIS1bieyEmfMw2bg1Jxksj95/vbwCloGpOoFE5ruNFg/nHVxCNZpXbjCZD284sXqvqtleUTzivPWKZtYGzQupdoV1K00c8hnWWVv4bKrkq4ajSSYPCaOqI4XVyXlMRyTqL+oF12fe/2Q+xMERBzANVphcpsyNZ/wgF6PbslT7LOnqEcepr9DJF4+fCzaFhJxiez2JZSYSjZl+5pKslpwM1vG2YR7X8nomu6vp5Jgp3VgyhwWA6JaceeoP2t2Qvm7KXejcLI9HNRntjLny/SdGT4rF7Ke8sAK33kQTP+Ni1+oDFMvz/FqMEzpKbGAzi2rInfvCylIvs/HiP+y3vWNMaO3e+KkST0Jk70quuGWR4dXrdyXmO/8HYnBKGYM0cFe1VaXEUPMHT2ELzHfLKQ32TdFMXdyTLzPk1F+9UVUTcd25CKxSTaWzu5NX5yw658TyFU69R+Y+8eaRG5cI5s9kw7X6vo2yXK2Oi9FixP41LvEbAnstss+NFWIX/tgtZn1lLYScv7c9YM9j1JgvrgxW2a2DUaaOAxIoEYljGq98mbkzm1FFq1FC3Lgwl/PDqNRWEx5BYRs4KRrziBcg9mmJo+JublA+TyoW7nQrwoJ4NKmv0+q2kbw9bDM51Ako5lqY3qOvjP0Cv/gfHwr5Gzz/N0LrvdvqMue+9A+SAvlEmJmJZ+ckn+iBJFXp2F4kEaybs7Stzi4sqq2SUN0d4P8MtJ2RlDaajc+6MVMsM2JFejf/2+cAx6pB/uCqd5oELDl5kMtmfwpunjHR0D7jb4ibXHv9gVQ4b7zqnTDf/r5144zfIBp+TtG0HPwEQUq3AsAG9BBxzxg5c7omCINSUSdWswjKSWu9b0LZySB0nUhe7hWmTQ/nGHk0T/1s6uH2w26zCBYjzW3ZPCSS3EluPRqeFrdGwxlT5SiVSJzs5SC9kYmRC+cLxmUsqe/GKbHI1p4afB5wkTvIQkpC6I8Uc44T3bAV4iaDKEvGPY1OcaZeGM9FrddHQ0Pa4Nl8pvc372NaUtrHNFC9O+5BhmYfx8Zk8M3x58b9zs069/5GdIgz74phUb9PCVC7ggOmbHr9udrZXCfB7BVScWKuCrqV11FU7uUoCVVYMK7UJKBJ/jRXVm8yYQCEDbMQToHtlQh/gxeQTnqxLOcM+DycStKgByeUxHKnu2isP9Lfawh7fUOYwfzZoXTQt5c/SOz+AXMZXSKs5uqSP84ZCv4+O/erwAYv0XqiwwPvqesnnTM8mxMeMTjBQJQQ9i08obhA+lZ0YMTM4NWndZF7JzCvCFQEHDLKdczh7GGXXBi66sD7nM8VhtJ2mgZzc3zpzEQRADSPMF3qM9nEPZTV/IndGCUL5q61oy1VKtHAQuKPuy1y9O7e+O1gvFQGaQI2Mza/haNBUPOyXlQjk050TKnXaH/t8ubay2T+v3oDtBGAJSqH3vWrErrWYf2dP8p/843F/WuXN+yqcQ8eI2PkYbS6xFddXuKXjJ88oDSdkQ61nc=
+     properties : {}
+     type : 47
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_DateApplication
+    identifier : 0x25c61e0744947e48
+    internal_properties : IQAAACAAAADABWK+NpLKPv3NbZuEV6Krc7OtA+YdW7x29x6Q2gTjvhBJoFHVPRMuxL0BmDZ+m1VsDQM94iDpXqMHu99hrAiJ2I8qNFwCU+CsxzTXF6AvnxrsYc+wduo+wIosS786Ujjl7EKkw7n6UjzZune17f9tPWZxEZip+8VROPKqWgTQQycRp7PHRrMsK1ypuuPzJ347PUOj7GCn9bQ8guKMSZMgKYmdDKyAvqZSMb6YzwHvVxbx6B/tBpa/DRy+YzJntZTIRencT4iwYBK558ohIiztCQEEkF1S36hgnfyViqNkhC2gMZRXJOZZO4t4JikgaZduiX4CjTUZUXoJsdEPbl129otgkX3KbH7mw/l3udOWEv+QkrTNXSkCeaBp85DkRRWVIaH+iPcDKo1mFAtKBk9LmKuULZV77XaBZaLxf7Fbik/ficshL1+jodnYGYD7trsGvIktHlCn6nJTNp5rLKvgl5awyP4Ks5hXF0N6oDsV6qY8Y87aRgIPBmSEPaztFSMmZJF9Ck+jCfqRZHWL9AzzqfeFCkDzPJhgYfkRhagIGfz202Mp4w7Dt0Vd16rOt8XY+pBJkzv9KTeuJHd6bvT/M2MClKAbytr9douZThCojLRW9+0HA9iDoqEnmW/4h59jUkT7eOX1aYs0hBqIh/F4uuufS3PIKJciPxaA6FCBrVF6+ut2OO80H3lIqTpYEJFTfa7PjKw1EvtVkrhuh6Sbj+JPkpAPpWPR2hMlnyrM2Uk9uI+PCuJe8trj8iyfY437rrRA82DsY4DjU7lqrxSJfYHtxbRqypP0MY8x2YkjqE9qcWfBsV6KOOtS6tAvl4ApFBCLXndOPMmhkJHlaTWOYF9EmdwCb4rxEgOqp0xtfeeU0pS9+KkS2CzTxC46SiObIfqacZYqYgI72CSEZ1Bg2SCC6lVOyEph5u1OVxuQ0P0vgnYVgfMlWNzTLCU/2JtOwDTrBwTwCbbU0BEauSrd1bFaYdMudYvaAELfUBzJTm8p8mWhRhSm7x3w3wPmXfG5ihd9gkqJ5GFWgK3KiEKGQsJW5mDhnJg5DWwwUeVRuNgPn3FNI4ixqvB6DV3J1IVVzSfpDJtzygNbyBZ0JMshc2+6XyqUcTm2Hk7Y95cQQTQD192J9Xw4iy2i3PdErM0c1fU7Lz4R99IoHFZ/fEg7FFCjuJiRfJrutyD708quAF3r6aw0X0n5FeOXkOAq7IdLLm9C3+HhUxZhpIkUJp9FsVYGSZ0tKj0ANLfdjWPZVZg8iGGKZet/RdAjaoP6SOIWVfzFxa2rvS6M/mkkZCVrSpo2Zf3e4MYmLEN9AWAaKiIbskBBimEEznFrOyTLRUZb3r3zzSL5ZMNKBZoJHfMXgSiKihUxEdW60VsshPsTsVsDw7Le2Z8HbHnaOb/h3+ZU1HOfxc3Gwfkw1UKd9+eNlEshpgJkpGEsMG60zuWStWfbxSKUyci8kll/GvSlee4rw+KumamU6tN+okl94st5zClxdH90LBnOP9hh2VS/fXOWPYpGFvJv4hkx
+    properties :
+     x : 12
+     y : 210
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Date application
+     data_binding : Participation.DateApplication
+     accelerator_key : 65535
+     tab_order : 11
+    calendar :
+     internal_properties : IQAAACAAAAAjlcks0FR1PqFXl64aYcY14FdfaCZmuNXMPca1qRBy8WYa9xGoycXAsmZ5SZj8i2hk3nqs8WqvLqGge0ooEtVz5kp6EcX8uW9dKnZheJK6PoGEj7go6gg+ujjGfpwB7ef3Mi0u50b8Q/3eTtX8bMPMALsYTSAVTy3dUGmfRre7xxa8i/ZIdOvjGzDL4d9DMceIxUx9M9LsU1VKMjnmVY5awhoiUaFpP6CPsVqjwIGgjl1NA0NTRQeETGz9zdBalh04EXzFxFv2m5CJv/385oCy92aA0g7RXRH+7UKXIpiz08lA+K3Z8aGkj8SlmsXozLzpkmj39JoSUkFDl2TEm3iZUsb6j1AJfesyUMyZac9zlqjtOcY7rc4ClTYcb3G7YAxel5z60pHmjZ+j05b8+YjtYBg7VX8b3PXBotzvdpzJJQ8Kr1GfzKh40GEUC+xXWPtelANsZcHvwONO7o8sbu9n3NKMLGRDtg2+kjsT/dqZQgqCj21DLXArZYcGEYMqmtdcXyfDCHa2xgypjdtHVQb22867iSD6R72gTFJJTNPFAZ0hUSfyMtJCYbKgY2z5vwNIaeu5eyWP41dEp03c3Sj09XV2pEO9cfGjzE5cRKQi4sEyxxH5ZqusjLrTH7ywruTpuX8DTDCRPinbyNiQryHagVCfPW5TebKv2Ho4qRAFOCc1NCw++jdnbvlgdzvBG1cWTGW4SQgdxVIryH6DpKO+yvfSl0OVzyL4/3UJdgzQkWw5TIaXs51goCAZMUo4PpgfxG4jF1m2DiT51T+aMTwgm3DwIl+u5hQWvjf5teSqZyiC8XVCGtwqAdpYhMwFVXkKpkp5CnyrRvt5+X0IkUfvRINguW3Wg1QQgb+red/CxBtThWGDe059adH8eP4WVS6pRFLwQGSMtvqSS2yqAAR8LghehpxzfX+VTlZZ5aVkF/SIubjaZgh/e/L+ZGUxCjm3vDgRzZSFg9SyTwKlF2e+GUqYYLkBYt+3dwlxVd0VwqguIrjS2TDg405fj9crnSkoGJ2kAHob3Hn6etby6THOh6+nIJ5i+r23iEKQVnOx1fOZ3Z7CVh7Q8gMPN7CXAi9DBSZSHXeMNOKLm9Cw2ps3/VuUv4Mn5xFP0vZtYozsA/s0uQR1zybsMLZARytG6sITB3cJHPmiVxNVB9MbEGJwbxJ7/GnU6BBR4vCm94MshvwqfCIeCE0vgZhr+l0MLEFrsvZcKcNHUZTHK12Xik5tDph3q1bNmZGV3I6P5TgneojrpMUCRV2+JhefFPyzMMCAH9sHjzJdlKeHLKyoBCihoDpWoWfR0BcrOieIV/ZEx/c4Ds++VaAUojxYxZqf5IBKYSW/LBXvIy+hUVoIcmjlEQm/WYNuEcHCVW7WZLkqxix/l7cKblXkeax/T+eArHYixjws2tS7iXezKkq7UPDk6RQmisS8otbBGVu45Orkc/KurwAnJZo9+LPmBKs01dzPz/p0GTYMdV7Td744DbFURF7XpjmmPeMLQj2d77oYf3cvOdlWpLvTbsNf14spItiWu7EQT6JAjmnaN39tgHBkVAJAYZLq7fmqzH/Ofs3QvJnzPlodTlma80SYVl/H5MVSweFw+yaLaJCcqav5U89xGglD81tttg==
+     properties : {}
+     type : 47
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_InfoTauxRemuneration
+    identifier : 0x25c61e0744977e48
+    internal_properties : IQAAACAAAADwuHXWle46hR9R3FqoR54wxvRYzpyNQo0pZxzDX40jZMSnoZEdbA2xD1YQQUOMGPytYIDXuSJq6N+xi9L4IELLv1vxnuIsopdbHG0lGBqq00j5RweROII6Kq4or+JGM7iUOQemoFmjq4qjISJTi4zdZhDekYDNzVZLsSzekdqS30J1PgWj3npyDcQxDbkmGTyp5XvNcq2an0uhbM3Fp3HK0e9QTmEarHChLb+TatySVhZJ+e2O8ff8qAkgZ02+zXmHGvb45blCli4VJcEjKjZNeYGB+bt0YZXnZva+876wXpCetJOel+/BvEXMk+y7hlBJBr6yf6THPW/1bMhhMa4mChOXbNMIa2AgjUA/prH6mlFHg7ihAWoJRxCMo2TmTIsjtEPCuiV2O9cdezP0bj9T6S+6bs1jfyeh3XPgIyNQwjYpN67o2K4M8ARHCA/7q/THTqCk0pHVvo77ilno97Rnm0+D/Bqs9svl1gG0sYuwLRXbb/9lrKz9ll+0MnnJiMM6lpMP4Sej0xhBXifjrhxdDryfI9csN42L1ev9G8q4/lc0XbKc1GbQ3AIG1ZFiid/9IK7v6gxohc3bdF2RRR98SIPHx3v3K3bGPEbwYgCHJ9gzqIVL13usZiwkAV6zL7nDlN2B4tOkd6kEk4bpOcynoHlGV04GCPbkAGT0wFPCn+ttC3eiyhXiKI798vbazbxTlNGl9L+egv9LalYI3sLnpg0wLpqIdm9Xj6wk+3y8vMiEosEn79uyJmN4wKfG35UA2EXqgJmVlUrDzadzyF6xvb4U9hduabFP57JhPFgzZpWy/eb+c3a6VVJNpfFC+vVNC3F4i5V7rum7SUYCjjc+t7xHdZTPH3asdOEVfnLBHcQUrxdGSQ4aLef1cvFYyKJ8qTkOYGx9TM5PdgsgRr5Nymq7qCp78bZj276yvVN31NFz0teCn43OkudQ4lxDsYwo6f/+B0ObCUg+Unsu/oIL23X+F1b2hnLoCdZpLpRxAOV3MygoyW8/pqKeQMp+xcUAgOFena4thmRlTwWJ0Kby1tH22DHFIiJbqenfA+JLIV515YHgB92VtD8YX689yLfHT9Y3LAHDrApbYKEef2eNZEFeIM17QMBnREJLf/0EHqsOUi9XPlOkcnmvNmbqAMuFN4fRYXtQKMZoTEeifX0Vr2QYJGqMPNYlxLDWCJTiNxOfgvJukCGWAh9gTHq99U8CSVFupjY6y+kFc+MCyb0VPgnNYETlfyJIyPkc+nxdVj38paV+P02uDiGn+IFh9zX8H6a7voLGkIiwLtaBcKrxYbc9DmR9bpZM
+    properties :
+     x : 12
+     y : 239
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Info taux rémuneration
+     data_binding : Participation.InfoTauxRemuneration
+     accelerator_key : 65535
+     tab_order : 12
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_IDPeriodicite_Versement
+    identifier : 0x25c61e07449a7e67
+    internal_properties : IQAAACAAAABBUsCAV9OEWrFSjxWSF0Tc1JSXRoKqYvdgFfR4EraL9R+RJShEH7kVscbq8h7qb8W2AJx1oiS+nIaMs3gAmBi/dFnFx3Yn0Nn+s2T86HzgPqvKKlvK+seJIyCT4pYI/cDk9kQlrgRuKnGVvlShpCP7VNMuGucHFoWIXcrGYqZkWgkNFNG2kEF9sfJ9S8JLmXjPF/8PnMNFbVB500hXDJH5JIuS+uClbcV6hZxhaH9ZtgUz8citMsQBO5X+yLkkEkesAt1HyVUv/CYozA1Svb/sXlf4ESrD+ZzNU/hj0IoK0SC8Vn5Iu6XUhVBGMqyTdBe1lH9cFbB2ybucCuyoXPLgA/QBRChypmnb7MZyQepop9UToUW3ZFoLhzSfpgFMQSgK+4uJPPvt7Xf0K5yL2EFLPUagbi89ndKW/5OJ8ixumwKUzcdqYNoh5CmIVidYb0jIBVags+IqhH8aJwYssYz8qoavYzP3gMl3bbx1iCKi56A0+rQ0aPB+FH+i7/4YZnUZ5POc0BE3tsaIEO4722T+nt6LRTI1I8WhEMe7P37mc6nHZubs1Nyx9i3c+4ZU0pqL1I/fb13E3YVj7swLVDodnzalX2CjJOmSny6D8qCHG1t+K97y/y86/D9OaLbK+whyUydWktX+eLYecTVry6HdQtZYNRCtzo1s1Gxv2Z9R0AevERF4nf8FQq45iRswCNn9AEnZXHh2nzsPwknJuO0MnOdW7HQPrkiDYUIf3LCHDwRmiFttzillanNU/Wqo9mqe3FVMpiALSpiL+TJQFuNgfxz2AsflvyzbizKc0RDwu4Owj04CiN4rG6Y9htgw6Xpnt+Hi2dzTNY3pA/0j2CiN19p5pRCGf+fCNDWqCTSGaArGnRcaYAYJIxV3AS7AXRUe7bmYRqG1e27VIIYxMAGM0jqvqJ62Z4/lB76n4EMchZEjLvEQfHvdbl98Lc3faqu4pSfSp5TngHzaQjaznlnkmXXaUVRPxI8W05xCqV4+D2XhQYo23HFs7HIa4WE0xoSYmNV8/99RQXxj6X60enfDWGUeFsNMjlGH3fE2zLxC9MRFITPW7gkIJNPYnD5L84CBhYD/wNhpd0Y11vZh75b6utuMbv98Bn+zOCIYsicF31uc1KF9v8lnhG/5ryWw8TLRO5/b17zEzzwwYPabz1Ic5fqaMhxNHNcVHHRbBzj5pFtvxk6O3X07Wr0SQxPh9sBgNWE+IskaNif9H95d2L32iz+nktKo86Vng7zgiG2QJ/oFRHPn+VA9qWp9H6alvYyylTWPBR1A6nIwUPYuKgPcEmyZHEKQI2LDSmgM4oMNnR8SNKdjHFk=
+    properties :
+     x : 12
+     y : 268
+     width : 274
+     height : 23
+     caption :
+      fr-FR : Périodicité versement
+     data_binding : Participation.IDPeriodicite_Versement
+     accelerator_key : 65535
+     tab_order : 13
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : BTN_Valider
+    identifier : 0x25c620994ead87fc
+    internal_properties : IQAAACAAAADZPnUeSWDiHhbUay2kGmCpCQwOuwVPwaGUaImHWJ7acTo4eMYGE44fVW+A77OWL0f8q1TciT+IOYA2nFpvCIeul6v+Qwwi5kMM1781lxVG0g4ktD5e6+ZFWMUzgodiLDzOueIKYdZ/Kxrh2wRpddhL9l5XTE2HMB+5mxK61+ijEuZcnfxj3UWgmBIe9UWfjFi4nAfoq6mY3az0MCWdxbWkmXl2s8X3OHT5BlFcIyEh9GTuSOU4OxymTVgHT3SP0FDE0+p37lASccl+OJC6pCSEP7aF7JmBfPCpnqZTtFTEQRAcaHiPEpYHkgpolNYUVoLKs9bW/jpWIV47s5WqGSfZKceMK/ethcjY+gXtDSgi2AIp873o4NLFpiU6E8jTZicjSRYQBej6i/vNQD//kGjFh5tj3EDzVuzbtthzkxPS/sJwkGbIweGGindkOns1LOepnfdgO6bziWcJxC/MHAw5x/gAo5mRgHYbrS059g9h4x3fJUeTXz8k/nNmF0gs2/4gYzHZT/zWp9NxCL9wUo/7TpIs34DRgHcYV8U0+6KLcRMWPqvi/uAuC5CpTtCNOv2nmMTbaEL+4YZ4JswDWQLe0DLi/J59lajaxBCYn/Jm34qWt21EeMIx41QFm5Wq7SXTtq/HFPQn5IKewn/RIO8htoxkKRzO6UKmC6LrlitQqteBxFdpWzbFRotrLpk2a/XwVnE8HXdG0g2rUyY/r0OrBfjtqn9I5VHQaFMr4D/Vo8SxVWPpALMYkT+jlB9g70U5vWGaKVbitMmiQtzBfgMbQBu68W6AP3d8WrDUbH/Vkp1wNphpgM0KiLxbMkXAL2w4Dq47UE2rSyM0pq7mTIGwFQJ1533XUO99LTaQXl+3Wfko8/Ickr29l99kke6aQiJiSKSPszAQhRoIiAYl1toW8xM3sbIO63ApTqheke68NZjLYNSf7tSO39BY
+    properties :
+     x : 378
+     y : 1
+     width : 80
+     height : 24
+     anchor : 4
+     accelerator_key : 65535
+     tab_order : 1
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAADHcnM5DzcwzTInTFPVnGVrZZ2owaxs87zCtYSD6wIqhT2qFIkybmsOPXtZY2P18PwDwngP5VNMjpJ5fA0mqkjq8xfuCWX0Mqm99x7wSuIi/66U8o6FgV6c+gmbAA==
+        code : |1+
+         if InvalidInputDetect() then return
+         // Lecture des informations saisies
+         EcranVersFichier()
+         
+         // Ajoute / Modifie l'enregistrement
+         Participation.Enregistre()
+         
+         // Ferme la fenêtre
+         Ferme("",Vrai)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_Annuler
+    identifier : 0x25c620994eaf881b
+    internal_properties : IQAAACAAAAD4/1IjMlJpnUs2g5Ua4Zd0BgssoPaXnhBHgADXfeUXUSmv3I6pPQU64Bxunm5rUJgAMh1tNmNbIe973VD8T7JHZKTGGxuj76AWDrCTHptX3ECjJZhdkndwRcBb2ANsWhNsiZpGSFEAzc+yDnpugdV09LE7NyieuO9LWm6B6NoECsk9NROfM8lfNqnW3ge/Ok9E7bZTEdfVuIK+y0bFoAmyrBa3EVhbtjOdo0Bj3cjnWW6JZLtdr5APnn20vnsRi+trGu8Ti0eKJqY9WPo5EOOcUoHoN5YrirUuhSYHlDnF4YVZancppSgevTgbNLUlC9bwUF7uhBBmsSXYIXCCC8MiqAYy+4W1S4dx+ipLiLayuRwTuK1UZ6Tq091K4cpzY45e4R5TxpJz18C16sxxOX5DnbDe8JIAC45VwAmYaql42L/o8ythJV9PMyvhkwWlNuE7n+qW6bI++rlw5s72w/VTC6HMFklJM44nPcj36xKWU+4haZ9gzLrkfJ9vM3f4CfBd5irzh+Yxvd6rFRRoMCg2BnU7eUiPS8ByqKg38OaxqDvbGGkEUmHpBmIdeHoz+NSqshKnX5JZe9aoZ1bJTFrETYhKEDPn6SaB2fekqV0MuRPUCv9noyRqFxbBr0cGiwKANsqqhAumjIly73YOrGh8SocBFBSHX5FkVLv2xDNCdjiBsh04eYsaotIw6d/kTCATvl4iLM2fT79g7Uvvn+sicHD+u6ZFwyeesHQyqSLmomP6uePZVtmADiD+5MeaOaJ/2qECVdZ2hCMtH3xSgxDzRcMDGEmeVPLdn/WjkXZwHvUpAW1sba94hJGlXdDC5q9yu6wD9HuZfAEbrzIQTzVcfqEqt7CEUhxHXI33GikDkbR46gyjPFRtPw429nO1hfGpn77VEeCPZ/KKo2R52HZp8vVziTBZs+sRP8nQH0pFNXImbt0MoxzDXi9u+5AynFWpl1s=
+    properties :
+     x : 378
+     y : 33
+     width : 80
+     height : 24
+     anchor : 4
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 4
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Ferme la fenêtre
+         Ferme()
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : COMBO_GtabIndextaux
+    identifier : 0x25c621b84f4ee858
+    internal_properties : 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
+    properties :
+     x : 12
+     y : 64
+     width : 274
+     height : 24
+     caption :
+      fr-FR : Index taux rémunération
+     data_binding : Participation.IDIndexTaux_Remuneration
+     accelerator_key : 65535
+     tab_order : 6
+    dropdown :
+     internal_properties : IQAAACAAAAD29ij/OwmLt7bkuHU/ZcxjU/tRi79xsh1zw8WlRE8mhqVxnlPYD94j0kr4z8etm6gs83OAaDkIcl0A3lPTGNJiMc68Wv0fkLRdG/nMgrBCexyQVjQHSwsDXVy3ZWxqfl0+lWZQOONhCDLKOSOuSNZ70ezSp6g3SXzTpHT/r1j0C/uCvtOdDXcZluOZ7HQAWW/DvZo6CagndVuJ18urNU9iv9Q3uHG0SOQahzq0yZEAStugBRmClN3q4f6fSFca0nzSZM/uW0lHiKsG/a7YhSvJX/D10h2uxLhSrjTvXcXeP248bS3Lw7RVSKoMoLVXgB1MAwTlbmLSlBP0EwWOOVZEQBMlJqAB9e/P2Efaq5Rpu1avK85UGIEgDGS7ZfNht557v3jQglmKaFpoYsFMPe3XdQYynvCVlOL2iESSar4JhUg5gYTrYh1gjgrNbJE7gGqlFXzjqybzRW8EQycmBqaBvbs31omlQuVh7Kj7NZfOeoqvcr70R4zskF5Tk2Y7FE1yfn6GtIGkjBjJto1rvz8kAREgZKOWsNW/5/6tYYEK/Vd5MP/iAQcjRzP3FX7e+UuDQTLJGwwmzvyP8+EdfxtX+zaRcU6CSxmhzQNAr1p1XyZ0+Ag7pKmSqY4N6l+q/fKLJTJluer0i69WScGygTf7QazVLfyerLbryfTAbu2wbEHqPm8GIsoSvT2GFfoxl3B41vkjgHJdya5c//sfhjOziPn/+l2K9cdEZMOC0JtF6A30ueqbzhSSdWjdMCiMeXDEKJLvqnhI7CKX4xGwN+WxpulhbCaTh2oRROcwWnMru1pqecdWdBx4/6ixm1m4uV5gn0dygyGLrDv6VX6bFHLICdTBrBqNL4SYivFU1R48jkPvVMHqbxC0Xg==
+     properties : {}
+     style :
+      scrollbar : {}
+     type : 7
+    type : 14
+    code_elements :
+     type_code : 23
+     p_codes :
+      -
+        code : |1-
+         
+        type : 35
+      -
+        type : 17
+        enabled : false
+  -
+    name : COMBO_IDAssocie
+    identifier : 0x25c627885be09d94
+    internal_properties : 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
+    properties :
+     x : 12
+     y : 6
+     width : 342
+     height : 24
+     caption :
+      fr-FR : Associé
+     data_binding : Participation.IDAssocie
+     accelerator_key : 65535
+     tab_order : 2
+    dropdown :
+     internal_properties : IQAAACAAAAB8Caqn5RiBQMKPmHTUP6apVtjnJ/Lqs1w8ULOQWKOwu8SouKr2vcBL6GeKhH1MowCmPzqPfJymYy8Esn2DYKqBYkXiaPKx+8eBbUmyV2BbRNr7bVdWYtVfutLE8DX5PiZ+YMFHBFbSfJTcgcHdNnrMdKwvFWmcVmkDIz/Fs3VYDxGb5metVTDQUffnQHnwDaAyVMBi1u8Cd40vGSQb2fo2fDBS/0P0aNs3/xrzA4uKuF5TqqhbpVu0YFJvEld2DhQP2CZjlEQxv1JQj87tRu0hf14ONvG37BqenZGefbdF4Kbwm5V61U0pVdvcYorJGejun+eLCdQVOoINXfjbgvd7G064ZMrRuySFTLLX+h1W0Q5EQlsJgbWSQfc7/O0Q6yywa/2OunrY3DlMRrpNRrlqcZmGqkjjEVz1HrZOm7MfOKrOTlX42oqzB6dZtHP6HQ8jTOjff1R9jboZs7/G8yX0X0bdGhUTJC16kazRu46v8SrysLxKYeq0XyXNA5Z+mTpyJRSacJMqXFmOUmE/bnhbx14Qynm8UtFa2MiDN4j/4Fs6NDf6mzVznnIZJU7NHtQjAMqFH9TGgHMUt+0h6uQmBclHM1h+53/8Us+C6XH2xLDFdgxXBKnYvJdhWIWD2Dd/6uadwaAWU9iFQ8O0MsLwSVn7e9I+1HygOAQm1EZbL5v34uloxJgqzKzC++Do2JkeUdlhBqwzgXM3D88rybRKHOCRYjUoR1ed9x9k8nbmn0mJX/o7vG6qStWTUkcWQ6bXNugb9nLOHNR5s2mgX+ZdRy7Ne7S+YsNYvQQkVLe0DRKpPWI5idyfFc0kbfFXxLnmHZhurl1qyHtIU0imabr/0xPf
+     properties : {}
+     style :
+      scrollbar : {}
+     type : 7
+    type : 14
+    code_elements :
+     type_code : 23
+     p_codes :
+      -
+        code : |1-
+         
+        type : 35
+      -
+        type : 17
+        enabled : false
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE MaFenêtre(local gnIDStructureJuridique 8-byte int=0)
+      
+      MyWindow.ReturnedValue=True
+   -
+     code : |1-
+      
+      FileToScreen()
+      if gnIDStructureJuridique>0 then
+      	SAI_IDStructureJuridique=gnIDStructureJuridique
+      end
+     type : 34
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+  procedures :
+   -
+     name : SetTitleWindow
+     internal_properties : IQAAACAAAABoKVT8Vw0DFFHLgETAEms5Oh1WKfFiEGKpSYMdLCrwIgHXYxMvreNb5jLNh5mEiDaVSgx8saKvN3yHcD4Pt3/vmA61x5KCk0BbJEjoPedBbxP7926FwdFR2805ItqPUrNvDb/GhDNy
+     procedure_id : 1568974235407642300
+     type_code : 14
+     code : |1-
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //SetTitleWindow ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      Procédure SetTitleWindow()
+      MyWindow..Title=MyWindow..Title + " [" + MyWindow..Name + "]"
+     type : 458752
+  templates :
+   -
+     name : FEN_Fiche_Participation
+     identifier : 0x1960fed608dc30cb
+     code_elements :
+      internal_properties : IQAAACAAAABf0o0wU7xIhmKsPzCe5itZA+hfCS1/+AXXulC5QVT4IXBUoN61L32X4w3yH+gso45RYl9LL28k9R6uz1xMQWMpO2S1fAl3eZjHLVmclNGT1VzYRJ9X3c3cmRPC3YeHo3Hyr5Jl
+      type_code : 1
+      p_codes :
+       -
+         internal_properties : IQAAACAAAAB1qud10+HVwEzWUTsGMgdPPlhCc3tGK00xlLLWBT2ZN84lsSaznM7mZU1c++uzl1343M7hN9LmPFMiKERYKbL0jcR2r8JseeGmoXTZddas7zvYUF4PgKAhvbJw9/QHaEXL0L/ZjmwJ6eznWrD38B5RP3OtulcUxwOxDb+5OhZf1YhIxb6ErpIkyY8CwZQClfZgliTteEWI1BChCoOEf3OaU3Tu6nDm6s7qSwu32LRGMgTu7QqtF00S3L8rGvIy1KLGLOp0VSRUpEl79t5GI8CLnekkY3nWx6Jlmk3F/iSWjJfsPJnlhomamBz9maP50mjp
+         code : |1-
+          SetTitleWindow()
+          sdReq	is data source	<description=Droit>
+          sCtrl	is string
+          //
+          //nTheEtat is int
+          //nTheVisible is int
+          
+          sSQL	is string	= "SELECT * FROM Droit WHERE Fenetre='" + MyWindow..Name + "' AND IDService=" + gstCurService..Value
+          
+          sdReq.ExecuteSQLQuery(Null,sSQL)
+          sdReq.ReadFirst()
+          
+          if sdReq.NbRec()>0 then
+          	FOR EACH sdReq 
+          		sCtrl=sdReq.Fenetre + "." + sdReq.Controle
+          		if sdReq.Indice>0 then
+          			sCtrl+="[" + sdReq.Indice + "]"
+          		end
+          		WHEN EXCEPTION IN
+          			switch sdReq.IDTypeDroit
+          				case DROIT_LECTURE_SEULE
+          					{sCtrl,indControl}..State=DisplayOnly
+          				case DROIT_MASQUER
+          					{sCtrl,indControl}..Visible=False
+          				other case
+          			end
+          			
+          		DO
+          			Trace(sCtrl + " " + ErrorInfo())	
+          		END
+          	end
+          end
+          
+          
+          Event(SurMiseALEchelle,MyWindow..Name, 0x02E0)
+          
+          	INTERNAL PROCEDURE SurMiseALEchelle(nParam1 int, nParam2 int, nParam3 int)
+          		soit rNouveauFacteur = LargeFontFactor()
+          	end
+       -
+         code : |1+
+          
+          
+          
+          <§aad:0§>
+          
+         type : 34
+       -
+         code : |1+
+          
+          
+         type : 234
+       -
+         code : |1+
+          
+          
+         type : 165
+       -
+         code : |1+
+          
+          
+         type : 177
+       -
+         type : 180
+         enabled : false
+       -
+         type : 230
+         enabled : false
+       -
+         code : |1+
+          
+          
+         type : 2
+      procedures :
+       -
+         name : SetTitleWindow
+         procedure_id : 1568974033543804115
+         type_code : 14
+         code : |1-
+          // Résumé : <indiquez ici ce que fait la procédure>
+          // Syntaxe :
+          //SetTitleWindow ()
+          //
+          // Paramètres :
+          //	Aucun
+          // Valeur de retour :
+          // 	Aucune
+          //
+          // Exemple :
+          // Indiquez ici un exemple d'utilisation.
+          //
+          Procédure SetTitleWindow()
+          MyWindow..Title=MyWindow..Title + " [" + MyWindow..Name + "]"
+         type : 458752
+      procedure_templates : []
+      property_templates : []
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAABQ2HIezDCD1hqZtSKYk3oVba6d2E6qIOSPABENdxEFCFbQLrVdSagitjqI/dimXAoiStVidEEC3OqU3O9lQ6o9AGpP3AlWLjpSzpUxM33HPT/3WxrqQzBl7sKEqc3+GGjyxZ1q
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x15c61d921b2ab475
+  internal_properties : IQAAACAAAAAhfesbm8rWXoQfzt1m2KlvHSHsj/z/qAOfcst3WfE3yZZ6UjtVBziHDf0Dkl5m7laFQ+vBkc/AruBK
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

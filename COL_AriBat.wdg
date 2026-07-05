@@ -1,0 +1,406 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_AriBat
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x1f0f6037000e449c
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes :
+   -
+     code : |1-
+      
+      
+      ESTEnumChampAirBar	is enumeration 
+      	IDAirBat		= 1
+      	Designation		= 6
+      	Indice			= 9
+      	Entreprise		= 13
+      	Localisation	= 14
+      	ContenuRemarque	= 16
+      	Texte			= 17
+      	DatePose		= 19
+      	DateLevee		= 21
+      end
+      
+      STLot is structure
+      	nIDLot			is int on 8 bytes
+      	dDatePoseMin	is date
+      end
+      
+      Constante
+      	TYPE_RESERVE_LIVRAISON		= 3
+      	TYPE_RESERVE_COMPLEMENTAIRE	= 4
+      end
+     type : 720896
+   -
+     code : |1-
+      
+     type : 720898
+  procedures :
+   -
+     name : AirBat_Import
+     procedure_id : 2238113380706513663
+     type_code : 15
+     code : |1+
+      procedure AirBat_Import(local sNomFichier is string, nIDOperation is int on 8 bytes) : array of STAirBat
+      IDFicXLS			is a xlsDocument 
+      tabLignes			is array of STAirBat
+      nLigne				is int
+      nIDLot				is int on 8 bytes
+      nIDReserve			is int on 8 bytes
+      tabInfo				is array of String
+      bEstVerrouillee		is boolean
+      taLot				is array of STLot
+      TheLot				is STLot
+      tabLot				is associative array of date
+      sColonneTexte		is string
+      sContenuRemarque	is string
+      sTexte				is string
+      sLocalisation		is string
+      
+      IDFicXLS = xlsOpen(sNomFichier, xlsWrite)
+      if ErrorOccurred = true then
+      	Error("Attention ! Le fichier est déjà ouvert sur un poste de travail !")
+      	result tabLignes
+      END
+      
+      nResNbLigne is int = xlsNbRow(IDFicXLS)
+      if nResNbLigne<=1 then
+      	Warning("Le fichier Excel a 0 ou 1 ligne.")
+      	result tabLignes
+      END
+      
+      ToastDisplay("Chargement des [%nResNbLigne%] lignes de [%sNomFichier%]",toastShort, vaMiddle,haCenter,DarkGreen)
+      for nLigne=2 to nResNbLigne
+      	tabInfo.DeleteAll()
+      	bEstVerrouillee=false
+      	stMyLigne		is STAirBat
+      	stMyLigne.dDateLevee=DATE_NULL
+      	if NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.IDAirBat..Value])="Total" then break
+      	stMyLigne.EMode								= Ignorer
+      	
+      	sLocalisation								= NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Localisation..Value])
+      	sContenuRemarque							= NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.ContenuRemarque..Value])
+      	sColonneTexte								= NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Texte..Value])
+      	if sContenuRemarque = sLocalisation + " : " + sColonneTexte then
+      		sTexte = sColonneTexte
+      	else if sColonneTexte="" then
+      		sTexte = sContenuRemarque
+      	else
+      		sTexte = sContenuRemarque   + [" "]  + sColonneTexte
+      	END
+      	stMyLigne.sTexte							= sTexte //NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.texte..Value]) //+ " " + NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Texte..Value]))
+      	
+      	stMyLigne.nNumLigneExcel					= nLigne
+      	stMyLigne.sDésignation						= NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Designation..Value])
+      	stMyLigne.nNuméro							= IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Indice..Value]
+      	<block "old">
+      		//	if stMyLigne.sDesignation<>"" then
+      		//	if stMyLigne.sBatiment="" then
+      		//		tabInfo.Add("Pas d'opération (colonne Bâtiment vide)")
+      		//	else
+      		//		nIDOperation=FindOperation(stMyLigne.sBatiment)
+      		//		if nIDOperation=0 then
+      		//			stMyLigne.EMode	= Ignorer
+      		//			tabInfo.Add("Opération [%stMyLigne.sBatiment%] inconnue dans PromoComm (colonne Bâtiment vide)")
+      		//		else
+      		//		end
+      	//	END
+      	<fin>
+      	//	stMyLigne.sPrefixeReserve			= gtaBPrefixeReserve[nIDOperation]
+      	stMyLigne.sEntreprise				= nospace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.Entreprise..Value])
+      	stMyLigne.sLocalisation				= sLocalisation
+      	
+      	stMyLigne.nIDAirBat					= IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.IDAirBat..Value].Value
+      	stMyLigne.dDatePose					= IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.DatePose..Value].Value
+      	stMyLigne.dDateLevée				= IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.DateLevee..Value].Value
+      	stMyLigne.nIDAirBat					= NoSpace(IDFicXLS..Cell[nLigne,ESTEnumChampAirBar.IDAirBat..Value])
+      	nIDLot								= findlot(nIDOperation,stMyLigne.sDesignation)
+      	
+      	stMyLigne.nIDLot					= nIDLot
+      	if stMyLigne.sDesignation="" then
+      		tabInfo.Add("Lot (colonne Désignation) vide")
+      	else
+      		if stMyLigne.nIDAirBat=0 then
+      			tabInfo.Add("Colonne IDAirBat vide")
+      		else
+      			//nIDReserve = FindReserve(nIDLot,stMyLigne.nNuméro)
+      			//if bIDAirBatExiste(stMyLigne.nIDAirBat) or (not(bIDAirBatExiste(stMyLigne.nIDAirBat)) and nIDReserve>0) then
+      			if bIDAirBatExiste(stMyLigne.nIDAirBat) then //or (not(bIDAirBatExiste(stMyLigne.nIDAirBat)) and nIDReserve>0) then
+      				nIDReserve = FindReserve(stMyLigne.nIDAirBat)
+      				//			if nIDReserve > 0 then
+      				//				stMyLigne.bEstVerrouillee= DLookup("EstVerrouille","Reserve", "IDReserve=" + nIDReserve)
+      				stMyLigne.bEstVerrouillee= DLookup("EstVerrouille","Reserve", "IDAirBat=" + stMyLigne.nIDAirBat)
+      				if stMyLigne.bEstVerrouillee then
+      					stMyLigne.EMode = Verrouillée
+      				else
+      					stMyLigne.EMode = Modifier
+      				END
+      				
+      				stMyLigne.nIDReserve					= nIDReserve
+      				stMyLigne.nIDReserveEntrepriseActuel	= ReserveEntreprise_SelonReserve(nIDReserve)
+      				stMyLigne.nIDReservePieceActuel			= ReservePiece_SelonReserve(nIDReserve)
+      				stMyLigne.nIDReserveEntreprise			= ReserveEntreprise_SelonReserve(nIDReserve)
+      				stMyLigne.nIDReservePiece				= ReservePiece_SelonReserve(nIDReserve)
+      			else
+      				stMyLigne.nIDReserveEntreprise	= AriBat_ReserveEntreprise(stMyLigne.sEntreprise)
+      				stMyLigne.nIDReservePiece		= AriBat_ReservePiece(stMyLigne.sLocalisation)
+      				stMyLigne.EMode					= Ajouter
+      			END
+      		END
+      	END
+      	stMyLigne.sInfo=tabInfo.ToString(cr)
+      	if tabInfo.Count()>0 then
+      		stMyLigne.EMode=Ignorer
+      	END
+      	stMyLigne.sAction=stMyLigne.EMode..name
+      	//	switch stMyLigne.EMode
+      	//		CASE Ajout
+      	//			stMyLigne.sAction="Ajout"
+      	//		CASE Modifier
+      	//			stMyLigne.sAction="Modification"
+      	//		CASE Ignorer
+      	//			stMyLigne.sAction="Ignorer"
+      	//	END
+      	tabLignes.Add(stMyLigne)
+      end
+      //Recherche Lots
+      for EACH stMaLigne IN tabLignes
+      	if taLot.Seek(asLinear,"nIDlot", stMaLigne.nIDLot)=-1 then
+      		TheLot.nIDlot		= stMaLigne.nIDLot
+      		TheLot.dDatePoseMin	= DATE_NULL_COURT
+      		taLot.Add(TheLot)
+      		tabLot[stMaLigne.nIDLot]=DATE_NULL_COURT
+      	END
+      END
+      
+      //Recherche date pose min
+      for EACH stMyLot in taLot 
+      	for each stMaLigne in tabLignes
+      		if stMaLigne.nIDLot=stMyLot.nIDlot THEN
+      			if stMyLot.dDatePoseMin=DATE_NULL_COURT or stMaLigne.dDatePose<stMyLot.dDatePoseMin THEN
+      				stMyLot.dDatePoseMin		= stMaLigne.dDatePose
+      				tabLot[stMaLigne.nIDLot]	= stMyLot.dDatePoseMin
+      			END
+      		END
+      	END
+      END
+      
+      //Affectation à la ligne
+      FOR EACH stMaLigne in tabLignes
+      	stMaLigne.dDatePVConstatLivraison=tabLot[stMaLigne.nIDLot]
+      	if tabLot[stMaLigne.nIDLot]=stMaLigne.dDatePose then
+      		stMaLigne.nIDTypeReserve=TYPE_RESERVE_LIVRAISON
+      	else if tabLot[stMaLigne.nIDLot]<stMaLigne.dDatePose then
+      		stMaLigne.nIDTypeReserve=TYPE_RESERVE_COMPLEMENTAIRE
+      	end
+      END
+      
+      IDFicXLS.Close()
+      ToastDeleteAll()
+      result tabLignes 
+     type : 458752
+   -
+     name : FindReserve
+     procedure_id : 2238419513091886091
+     type_code : 15
+     code : |1+
+      procedure FindReserve(local nIDAirBat is int on 8 bytes) : int
+      
+      result DLookup("IDReserve","Reserve","IDAirBat=" + nIDAirBat)
+     type : 458752
+   -
+     name : FindReserve
+     procedure_id : 2238419513091886091
+     type_code : 15
+     code : |1-
+      procedure FindReserve(local nIDLot is int on 8 bytes, local nNumero is int) : int
+      sdData is data source
+      
+      sreqSQL is string = 
+      [
+      SELECT IIf(InStr(1,[ReserveCode],"/")>0,Mid([ReserveCode],InStr(1,[ReserveCode],"/")+1),[ReserveCode]) AS CodeNumero, tReserve.IDReserve
+      FROM tReserve
+      WHERE (((IIf(InStr(1,[ReserveCode],"/")>0,Mid([ReserveCode],InStr(1,[ReserveCode],"/")+1),[ReserveCode]))='<Numero>') AND ((tReserve.IDLot)=<IDLot>));
+      ]
+      
+      sreqSQL=sreqSQL.Replace("<IDLot>", nIDLot )
+      sreqSQL=sreqSQL.Replace("<Numero>", NumToString(nNumero, "02d"))
+      
+      if not sdData.ExecuteSQLQuery(PromoComm_data_SQLServer,hQueryWithoutCorrection,sreqSQL) then
+      	Warning("Erreur " + HErrorInfo(hErrFullDetails))
+      end
+      sdData.ReadFirst()
+      if sdData.CodeNumero<>"" then
+      	if IsNumeric(sdData.CodeNumero) then
+      		if Val(sdData.CodeNumero)=nNumero then
+      			result sdData.IDReserve
+      		END
+      	END
+      END
+      
+      result 0
+     type : 458753
+   -
+     name : ReserveEntreprise_SelonReserve
+     procedure_id : 2238379630038375270
+     type_code : 15
+     code : |1-
+      procedure ReserveEntreprise_SelonReserve(local nIDReserve is int on 8 bytes) : int on 8 bytes
+      
+      reqSQL is SQL Query =
+      [
+      	select Reserve.IDEntreprise from reserve where Reserve.IDReserve={paramIDReserve}<§cs:6§>
+      ]
+      
+      reqSQL.paramIDReserve=nIDReserve
+      reqSQL.ExecuteQuery()
+      reqSQL.ReadFirst()
+      result reqSQL.IDEntreprise
+     type : 458752
+   -
+     name : ReservePiece_SelonReserve
+     procedure_id : 2238427914048300641
+     type_code : 15
+     code : |1-
+      procedure ReservePiece_SelonReserve(local nIDReserve is int on 8 bytes) : int on 8 bytes
+      
+      reqSQL is SQL Query =
+      [
+      	select Reserve.IDPiece from reserve where Reserve.IDReserve={paramIDReserve}<§cs:6§>
+      ]
+      
+      reqSQL.paramIDReserve=nIDReserve
+      reqSQL.ExecuteQuery()
+      reqSQL.ReadFirst()
+      result reqSQL.IDPiece
+     type : 458752
+   -
+     name : AriBat_ReserveEntreprise
+     procedure_id : 2238419306933407930
+     type_code : 15
+     code : |1-
+      procedure AriBat_ReserveEntreprise(local sRS is string) : int on 8 bytes
+      
+      if sRS="" then result 0
+      
+      reqSQL is SQL query = 
+      [
+      SELECT<§cs:6§>
+      	ReserveEntreprise.IDReserveEntreprise AS IDReserveEntreprise<§cs:6§>
+      FROM<§cs:6§>
+      	ReserveEntreprise<§cs:6§>
+      WHERE<§cs:6§>
+      	ReserveEntreprise.RS LIKE %{ParamRS}%<§cs:6§>
+      ]
+      
+      reqSQL.ParamRS=sRS
+      reqSQL.ExecuteQuery()
+      reqSQL.ReadFirst()
+      
+      result reqSQL.IDReserveEntreprise
+     type : 458752
+   -
+     name : AriBat_ReservePiece
+     procedure_id : 2238417292593408131
+     type_code : 15
+     code : |1-
+      procedure AriBat_ReservePiece(local sLibelle is string) : int on 8 bytes
+      
+      if sLibelle="" then result 0
+      
+      reqSQL is SQL query = 
+      [
+      SELECT<§cs:6§>
+      	ReservePiece.IDReservePiece AS IDReservePiece<§cs:6§>
+      FROM<§cs:6§>
+      	ReservePiece<§cs:6§>
+      WHERE<§cs:6§>
+      	ReservePiece.Libelle LIKE %{ParamLibelle}%<§cs:6§>
+      ]
+      
+      reqSQL.ParamLibelle=sLibelle
+      reqSQL.ExecuteQuery()
+      reqSQL.ReadFirst()
+      
+      result reqSQL.IDReservePiece
+     type : 458752
+   -
+     name : FindLot
+     procedure_id : 2238381506939126719
+     type_code : 15
+     code : |1+
+      procedure FindLot(local nIDOperation is int on 8 bytes, local sDesignation is string)
+      sdData is data source
+      //sReqSQL is string = "SELECT tTranche.IDOperation FROM tTranche"
+      
+      if sDesignation="" then result 0
+      
+      sReqSQL is string = [
+      SELECT tLot.IDLot
+      FROM tTranche INNER JOIN tLot ON tTranche.IDTranche = tLot.IDTranche
+      WHERE (((tTranche.IDOperation)=<IDOperation>) AND ((IIf(IsNull([Designation]),IIf(InStr([NumLot],'/')>0,Left([NumLot],InStr([NumLot],'/')-1),[NumLot]),[Designation]))='<Designation>'));
+      ]
+      
+      sReqSQL=sReqSQL.Replace("<IDOperation>", nIDOperation )
+      sReqSQL=sReqSQL.Replace("<Designation>", sDesignation )
+      
+      if not sdData.ExecuteSQLQuery(PromoComm_data_SQLServer,hQueryWithoutCorrection,sReqSQL) then
+      	Warning("Erreur " + HErrorInfo(hErrComplet))
+      END
+      sdData.ReadFirst()
+      
+      result sdData.IDLot
+     type : 458752
+   -
+     name : FindOperation
+     procedure_id : 2238416059937638548
+     type_code : 15
+     code : |1+
+      procedure FindOperation(Local sNomOperation is string) : int on 8 bytes
+      
+      if sNomOperation="" then result 0
+      
+      REQ_Operation.ParamLibelle=sNomOperation.Upper()
+      REQ_Operation.ExecuteQuery()
+      REQ_Operation.ReadFirst()
+      
+      result REQ_Operation.IDOperation
+     type : 458752
+   -
+     name : LoadPrefixeReserve
+     procedure_id : 2238486330025143293
+     type_code : 15
+     code : |1+
+      procedure LoadPrefixeReserve(local nIDOperation is int on 8 bytes)
+      
+      result DLookup("AbreviationPourCodeReserve", "Operation", "IDOperation=" + nIDOperation)
+     type : 458752
+   -
+     name : bIDAirBatExiste
+     procedure_id : 2304509142725331592
+     type_code : 15
+     code : |1-
+      procedure bIDAirBatExiste(local nIDAirbat is int on 8 bytes) : boolean
+      
+      result DLookup("IDAirbat","Reserve","IDAirbat=" + nIDAirbat)>0
+      	
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x1f0f6030000c28a7
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

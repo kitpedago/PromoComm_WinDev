@@ -1,0 +1,283 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Login
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Login
+ identifier : 0x2a0c696a07af3ed5
+ internal_properties : IQAAACAAAAC/hzsILrxm7h42UsLXx0LP67zSVyvb+pjohr9LzxUvyr261A81r4ugfShScYRzbYje3U+hWqdZCe5p2HGVTelttlGWwgWYgUWXBVEaUSGREBNiUQpYliS78SwY0DAC5alK7e5n2jvyePaPtCXtJ2yOGVev6qBewY6EOhFVgOZx25qgEnqqWjNNAE7fy4vSBAHnU8uBgloNEaU5fiHFBubToj4ZWf9V8quyvUT0gK8g+v1jZH6HyH7Qr8twbglP1eea2Do1YeVvwDZ7wIc/yZTwhhbVOqaBCUoaVnsrhoTySoATdjbKG21IqmYE4I43WVWSBaHkpSxMWKDoAOgdvE9FitUnZEhj7M0yF93ryuswKENZVQ3Ibq5sWZzt3AcF9p+I/zrWkqfjaPiu8XzLhIJDoUhCsNtgBHIH3O6BP4xViML03XE6qyzxlS9avcWLVkOXFwuMj8f4XgvJiJzP5Eq01TX7FcpSmHZ91LGJfuaPRqzZO6gabFaSQrgKYW5dDIdhj6aYskK9lI6a3MkTEqYvDxg+1OcoPTnUXkNKrtSHdf+Ga7hhOAq8Mx1sF3wb4H/Eo/EO5gnx9az9zdQz6Af1T19zV2VsoG7u6QXxLMXSs97nZXzVZAQSdA3SDdiC/ps8EubQuuhEv0+F6axna60uh1ub1rm7iFdqCqJl0LZidGUf96QNs6qYuPCH4l08w5/5LjF4/5umYXlC0OSWA8C3Vai0
+ properties :
+  width : 503
+  height : 187
+  widthClient : 501
+  heightClient : 155
+ controls :
+  -
+    name : IMG_SansNom1
+    identifier : 0x2a0c699c07b201a8
+    internal_properties : IQAAACAAAAD2O8v04xmStclTfBKzL2wJ0Mmou/rl5E+kkbsVyJA0lMANCMcZiZ8OvZkiV4ZtM3OwuUPXCxNHX7SPYYrq4ovXNZi/o6h+7HdHgSQma/HiD2aJQahmJo42gkIttYmNW3iWrt21gUedT7GBiVBU+KBrzuKL2b5o0cq/9cKO3yCwk9jRi84MFr1sZ2bJyHgT7IpnGjvZ5NtnfWFjJHoc6RZxAgNzVW6IzicTuTyDpQwCTi90Y3yrLamEgCFCV86VygtVdmm92jBdmRy3O0ZSxJxw3dJ/YstRytNrgmGjr+SFJ/g/swXguhJ6XlH48EcYOz7v/W8bQKZFCZa88GiWckgO1VIRrL+zH49YEfj8E/Wkn/bLBZ8NzN1WqAm71M52B0QSErnXVmUMPWYw606mHw2eYhipak2RfFxA81MVSCpecTlpvgO987hlxzFWYYH8MxxXnSHZdSdJBh3Kp/RWcPvr7ArzG6ERjxrfpFMbpVrBvvRK2QRGZZOtRLZHKFd6oi0Ik0Tv1lqR9uIdiQyU/44QvnfKqLbWKrA5JkYF78uf/sWQEK4uyASCwUj5ws/AoAW5SCmIwddmiZDEvQa0h3UYnm9qR9ad1nkjTYs2jN+Uj5dDt7SVjU+jdBoycSosNho8la17vgdtXui+f9JSGRbsEsBC6Spyax9GoAkxye5u0adRMKcZ7cqKcbxdQ+OdwREPoVfUrpsrMkEmw6ra6UYwwhDVBFSLHa6Ux8L/rpStyNIsipG/S+Ghv42rUKCpSuKs+z/ZOlyCk5ZB90SFHrujk8WuB6KfDtBpE+EQ0xcGFZl6/LC/lS/Z4iEd0YL97pXgSaLYZNAVAyB9bTFf85tvItQXOEledTKVMKFAzp1cny+hWXfP
+    properties :
+     x : 6
+     y : 6
+     width : 100
+     height : 100
+     tab_stop : 0
+     take_focus : 0
+    type : 8
+    code_elements :
+     type_code : 8
+     p_codes : []
+  -
+    name : COMBO_GtabGtabServices
+    identifier : 0x2a0c6b9a07eccb6e
+    internal_properties : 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
+    properties :
+     x : 144
+     y : 11
+     width : 335
+     height : 24
+     caption :
+      fr-FR : Sélectionnez un service
+     accelerator_key : 65535
+     tab_order : 0
+    dropdown :
+     internal_properties : IQAAACAAAABkd6Pg++Ebolf6YciLFrPEWy8upxKNB9OmMzg7vZYj4jq9c8meB2rUYCZeQES+R9xtlmY0kuTMf6Ok9Zp8Qh4YHG7r65nInWzeDgtkB61t8H+61rxzOpmcUI3MrlWrBg24un5G0CmmcTtDV0yXrAmu2GdWXz80CgQU6qupik9TmbVHZFWEE1M48hUbuS+bEURKBjpLhlfApRs85E+OjpoOUzm4uGa0vNjdQpYV/kAmtXUSW5yIQkJoZ4HxcIrxae78HCzaGN5SGgyYvq/2whEpnlkGJ80eZ0D2lbQ53RB5AuiexHowU9Go82zOo1opjUkTbahAcsEJt5x1pLSoFIZzr64A9u958Gk1n/9Up0FUM4brc5raJTMB7f3V8LNt+DXQBmWJtK1xRgiqIr2Y/6wo6o96E2YjqnYo+Lzp6lq3u6hnThXXWvpJYdgnz5IYZ15sbt1lx3JEbQSxoMBv69592g7COqfXUYca//v0TlikNr1qtSw4o9Fgxd+khnHe+O3zl0dAvIuxWrVMeY7MzFkqcPYd5GGm9UOWKgHgLLywx8yEy/eoS1YtLvh80rujk6GKioMFgRh/ZvMc4Cqe6EE3GIG8F1I45K+6PqTTahV7oduTx8bPwNC2FCNiiY7xh3p0MgcTqUpFQ1KPwgo7gp9FyMX+gTas93QK2sVhXy7sZBoLH4Fi5leUuNZ/UseODUbxSaTrYigmAxObDr4S1QOLg6wS+i/idF8TZwYBD8q5wl4zrfybZsoE3ZrMNSqdC5ZLcRcJDpH0FcY6poi9dZnXnOfMOD0dnQxY4tVF6/TJqL0q7NdHBNPoolWJAUOSo6rD4vIzY7V5a1hz8QXhYq9efjQjY5dU/sU0a21e5l+Ak2vBxehE2S0wgEcOFxVnkQ==
+     properties : {}
+     style :
+      scrollbar : {}
+     type : 7
+    type : 14
+    code_elements :
+     type_code : 23
+     p_codes :
+      -
+        code : |1+
+         c is int=gtabGtabServices.Seek(asLinear,"sNomService",COMBO_GtabGtabServices..DisplayedValue)
+         
+         if COMBO_GtabGtabServices..DisplayedValue="" then 
+         	SAI_Saisissez_un_mot_de_passe..Grayed=true
+         	return
+         END
+         SAI_Saisissez_un_mot_de_passe..Grayed=not gtabGtabServices[c].bWithPassword
+        type : 33
+      -
+        type : 17
+        enabled : false
+  -
+    name : SAI_Saisissez_un_mot_de_passe
+    identifier : 0x2a0c6c4b08bd7fb1
+    internal_properties : IQAAACAAAADVWvXABtcWSZ9GkPmlBD1HFw4kN5CDyaXPGbh1oYTjwAV8FHI1YFjCS1YUpS4t3baCeUPLgxQGRVhDhsh92XjcoBErXpM1pmn0SXxgOCBW58sgs6A7YSg1k8j+jIsUlj3Aj7w9fDIaBk2Csqa2TQ7QINz2dNsn3fmcI9o2nf36EdGsrYpnWA2pJJRsRB9Ilpt+b5qR5U0agWSnmrx1DZ5aMWi42gsAOdqKWcvO6CP+X+30CMDQMmsGfeAQ/z0yolL/e7C9AQTSp/yv4Ik+4AG8/aYyo7uUKLXYixLZL7IlWevV7qqI6NOTNPhCisYkuw908dnSMKjlrcjqP8DgGyf1jqdvuGMWZGx6SGP7kAJDsLq40Diczq9xpX4vmVbn0kL7owTSUaJO0hloULW7QIR8XFmxmbF6Xwt+NCVoe1vizpOOfK7dmpizwook+LmTW++izyLxjAZvPkyFGEGw8K8rMEGxW/BtzzsPRRACp2sWso+QecERrR4K0G7IEPb2bQUgn8TvRD9mu6+tEK2EV9n1seTpy/zj1KPVaDADRmedqcjHPmH9zxisQD1at098kzwXyNCduiIHqiSpYr4bWk/E3u+OLUXoSPJaIYHOLKQkw4kfLn0IK1Ji5I1ed5BqWjzROSztFOIF8MHjF7awnURKDPNVh2BVTQRTcfE1KX/43aDFDfIyla7zRTzd0WeCT5DCZf0n6QuCUYRu0+FkE4/xMZh4NFZng6HmV44TfOx0VS5uTLlyxwzcCJSdBQoqnFOtA0EcjVQxetwrLEJVMrYBAkxnIpAZ66hQV0PGOJAmMImvzdceLDSaACzug+PqQPSAu5kZXS4hUgai2b/lJ1NcU38lO6tWqOC2u4UhUFV0b+LuIHO7Ob8LwzneCkrp7jxytLvHidT/FFlNHADJX+l56NnfdeDgAEZ55i949dfpHYuB8UJ0GkfabU8VmwLqfghQ06Y/Ep8z/1JHwBLA1XpAJ4qcB/kX+DdgxwdMg+c+g/n6aQ77agvXctjlPjmtHl7OFrRciwupAfGYwOcqbHCN0FMdjm+GMvuIgIKu+qSxdxT5tnDBETddbGCYx+iuda9lwDKMTt0/gIYh6KFMa56eBpbrBP7PROx2x6l8iRpLzT4lQN8BkJJeJaMOMYarvsUtxW4urXXd0ugqxL9/BJ9OordxDFW+S2ma62i/GcuO5ozwyyZUBtMISCwSlhDBGyOw24KUOYXEAejOihqwfHHGj9G1zvv6zfQv5w1kSP2rbjrpeQYJih5rBRHn86Igip0Uil0Puo4vzzcRMPlZU6KWxkhMSPCV0ELhLNffqNCBFft8Q2O4VIGYFz8=
+    properties :
+     x : 144
+     y : 41
+     width : 335
+     height : 23
+     caption :
+      fr-FR : Saisissez un mot de passe
+     accelerator_key : 65535
+     tab_order : 1
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : BTN_Valider
+    identifier : 0x2a0c6c73094d1a7a
+    internal_properties : IQAAACAAAAC4Gtbg723o0g3QsCSwRNdDtaJ8mYpQ5Wgyi/pV/ePZ+HiBChNMLt/1r0b8CAUVQZUgTDKHcbjcaxFtckjBbHJvJwuWMubmW77xb564yOZnNHUHzIwTOFOU7zEGnYJNSjLdDTlJ8CcD/FqR9Wgj49grERkx3STWfjgUCBAR8ZAZLkzKSwfhuMkx9yOQgLrKz61qogtN7EMbK6ho9NtFNGUvLEW+9HjG0SRz2/2srSbaeu5SYaPG4dtVEpd7sOc+vHR4U5kNznXHQ3NU6aP7KmcHz+Ejce2q2ppY0BHrng96VCiBXuiCpzarKDnOHMaONdvCYePlsVsoDq9pgN3EUhgG5T4QUhggOXwn/TULDO5zrWPut7GaNxRvTQ5x+KhVvqSM8Y1WRq8du61Nd/AJIefloNz+k72pBqoHo2swRyAtlI6KynZV8c0Jij2ZG0nQSs/W8YtE27EKYRLtWqaPAoZqscT64ZHjzz9ErLMeqxBej02mU+1IhknSdB32qo4xkicxxgUp/o+NjQcahcT8Iu93G3WVI7mHzPAwifeqXvwYiEeB16tNujPRy35u8mN3CzlPIJ3v8FBPj32+UpMLoBvcogo9M/XS9imuNrKkpawD0snzfLBsMavMVITiwjZglY1vHCRs3o6QA44ZiSOvcrpCfvcpn5FXpTPdqRjsrr43Xf9x0wXAk4rPDENTKCzFV6SyHYlXoTupv4weO4mN1szkoOILfwB6XgiApIhAhpKRbSOR1UpyVjx8UBCIkfc5Y9WGmsSZZjudqsaWCUwfE4U11AWLXWX2mpFl+JqQXRDhDKYtjQWFsq7Och5+IHp5lJjgHzB9HLAt/vNKcQyURqMAyXm8sQ73HyVZbaJ1yK2iM+hgCO8wT/RzSLhByfjQ0MtB7R4Kv1UAjYVynpJ0rPS8z/Sv1LMIHhdE4HTnwVcvf5+n
+    properties :
+     x : 359
+     y : 125
+     width : 120
+     height : 24
+     accelerator_key : 65535
+     tab_order : 3
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         gbModeTest=INT_ModeTest
+         
+         
+         if COMBO_GtabGtabServices..DisplayedValue="" then
+         	Warning("Sélectionnez un service")
+         	ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         	return
+         end
+         
+         if not SAI_Saisissez_un_mot_de_passe..Grayed and SAI_Saisissez_un_mot_de_passe="" then
+         	Warning("Saisissez un mot de passe")
+         	ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         	return
+         else
+         	//Mot de passe admin : inset
+         	switch COMBO_GtabGtabServices
+         		case ENomService.COMPTA 
+         			if SAI_Saisissez_un_mot_de_passe<>"HF109" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         		case ENomService.DCIAL
+         			if SAI_Saisissez_un_mot_de_passe<>"HFHF" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         		case ENomService.ADMIN
+         			if SAI_Saisissez_un_mot_de_passe<>"inset" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         		case ENomService.PROMO
+         			if SAI_Saisissez_un_mot_de_passe<>"KERpromo" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         		case ENomService.DIRECTION_PROMO
+         			if SAI_Saisissez_un_mot_de_passe<>"dpi" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         		case ENomService.JURIDIQUE
+         			if SAI_Saisissez_un_mot_de_passe<>"KPIjur" then
+         				Warning("Mot de passe incorrect")
+         				ReturnToCapture(SAI_Saisissez_un_mot_de_passe)
+         				return
+         			end
+         	end 
+         	gstCurService	= COMBO_GtabGtabServices
+         	geCurService	= COMBO_GtabGtabServices..DisplayedValue
+         	if INT_ModeTest then
+         		if not gclMyDataBase.ConnectDatabase(true) then 
+         			EndProgram()
+         		end	
+         		gbIsDataTest=true
+         	end
+         	Use(FEN_Menu)
+         END
+         
+         
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : INT_ModeTest
+    identifier : 0x25d359921e76ca6f
+    internal_properties : IQAAACAAAADAJE8xec3Xo75wX9cPxkSZRaE/RkU2o0KO00DjA42klOqN1g353ax2CFH6jlt3rrY2EcjqqYev+QRE2c7aNY6V5KZjWYojhVdvxTg57wU2+e+HTuPF1oz88KbwkddE8BybIjwlgGV7FbGHvPZHIk801jClbOGIiHyGBeP4qN3zUvy/P6/34AhkfVYqNSu84bgBoO/JQeDuSzOBnF0Oq/M2IXjkeWDcbb3fjHYu7pluOfNWvDcoQiyHvPNHS5hmq77NMzghCcrEgUWYxlHaaAat+mWR93eHpIgZCOGs83bPYokkIXCoUhBqfF2HgYxEeS0ZxrLEE3FZFe2vnIHWe5Q/RMcPnGvK9LHFzTWbaRDfZteSh5em36ykXWNGFukqpTxEom0dM6+7kB6UmTTd7uUaw6yEbM0nqxKF9LmD5qVkp4AW4jMt2cwbYn1nlo55kGO4Lo3KTwywBXYNjxfvVCYloAvuuUnTlwu1zN+e5oga9Q09gJkuiyEwyTKn2JbSKdik6H77zyUx7tizSMPzlNcULiHAhh40lufoN3n5fQ0ZNZggTUkjNMfubfKSptfVWChcwzXRUXSDCaQzsg4Kqt8JdMZfzjAIaafuwYU9nUSg62DnYWu0caCauWWYTITzA6EzBiUmdoAVmKLCwtx92JOLDDTzk0sazP8M1N0FhxNVqhbuljl3fdTiNQVqrujhkOZnAwYs6dVs5VUXJdXhxvo847RywYzw5iLIBsxc7uPt921loRDdSxH5wirWfh6iqbBlcMt4ZBARINbWvuxIn/hFZoCBLxsNU3U4Vcmvcxz3uF21eaMavCGWtZQimLSbBKat1x57f13QvhYGfxpr1XDhsgN5d9nu0se7sAFI2H2tu+3cXm80TYDrHpRrxiiITQArvQHmickf98pooCPR56Zja4RSLOAZ60l5tdNcRoZW50RSoi0f3egNTXspW2nLcVFCFbsdMT7K2bqNeZvnYHruUtlDwuPQsFjXnbPKWVnIGno1ltj8jamyW+HatepAJkVTDFbsqbBkbCnv2QRdjZPglpb8KEey5AWo7D5E27WwTyoKa6yP8/T2Agllupob4/rAoxnyP4uERbBItnnjFFblzLlYS2V2BiUEy77mVYoEQ4TERrOOv2CtS8sRQ6MZpv7m74G+Gq0MKwXaLC6t/TqHVTVYUrNWHPrjQktxgv6Qr1PAXWBzSQ8KdE1Sbnem3dp2O0RYIM6rFgRL3xdxbv7ubab4yqXhZBbiCg==
+    properties :
+     x : 319
+     y : 70
+     width : 80
+     height : 24
+     caption :
+      fr-FR : "&Interrupteur"
+     initial_value :
+      fr-FR : "0"
+     accelerator_key : 65535
+     tab_order : 2
+    options :
+     -
+       internal_properties : IQAAACAAAACOHpiPHDYhBjSjQsvpBSm5TrINSXiKCQmzKRA4M7H0PltbFA2hgjQuVzkHTVGA/NBFAd87zMw+2s97clDUwxwks5w13EIDxQCASgxNO4J1NnLeYlTn8GG8HrIObjl7t6kElN64zHor+VNSO4vIDWow7/KaHQYaa+1ju3XBtkvgLzOazUXx6UO1vG/EFEQF6DNWhD3cCkIoUek8nwIy4cKOHCz90f72zNRfLk29vulJa91PWClPIZPDYcUAYx0+LZaJ
+       properties : {}
+    type : 5
+    controls : []
+    code_elements :
+     type_code : 5
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Simple 2-state check box
+        type : 14
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE MaFenêtre()
+      
+      IMG_SansNom1=GetRessource("logo")
+   -
+     code : |1+
+      
+      if gsCurUserWindows="gduco" or gsCurUserWindows="Proprietaire-PC" or gsCurUserWindows="gonza" then
+      	COMBO_GtabGtabServices=ENomService.ADMIN
+      	SAI_Saisissez_un_mot_de_passe="inset"
+      end
+     type : 34
+   -
+     code : |1+
+      
+      
+     type : 234
+   -
+     code : |1+
+      
+      
+     type : 165
+   -
+     code : |1+
+      
+      
+     type : 177
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1+
+      
+      
+     type : 2
+ code_parameters :
+  internal_properties : IQAAACAAAACY2bKK+yXUjO+ENO4u9TltInGe/LCB/TIY5Mr4SnAmNM8hIGRc5LdMydHLHf+bPJW96QtgmQIFWDmB4odXyeWXm1mqdRwzeuQJVtHzjD0hL45pvLO40TQ4k8xio3W6haAbFtXR4o1WVvl77WBl5t+1e4+T
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x1a0c6964002b2707
+  internal_properties : IQAAACAAAACa/qFO97stIAfsAtnxYg/QXWKm5R60o4rWYeXdWMmEc/u00Es2/gqtQhBcby1Cc1nicY0=
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

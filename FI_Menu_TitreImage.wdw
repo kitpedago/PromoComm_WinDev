@@ -1,0 +1,134 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FI_Menu_TitreImage
+ major_version : 31
+ minor_version : 0
+ type : 8
+ description : ""
+ subtype : 0
+window :
+ name : FI_Menu_TitreImage
+ identifier : 0x27bf221b3b96073e
+ internal_properties : IQAAACAAAAAE+6oU41yokkCFT8JUS73m4Ug5vYV8DViF8+uSIVs0t6SH6gpiXpVwiTKFnbwC6AnuegmbHq6KFJL4dp8ogt9A/CSBDxunrrzE+33CZFSC9N2tMjR9QCRZh2WUKouUVD32v55dOcAu92ZlE2gDZrJS0UPoieSr3vCBDXcH3U0OEI37mCtTwdyIm4bZy/W/ka3yZes/ip9XNp7nYfLJARt0Rzzd2tKv0v6a19MakfErQ6088s6UvQR6ivRO713IySc08thwhOsF6kehCk2djSulIECejXC/NzXno4U73v22j97HDP/CAhZjiASiPForlWP6KVPRG3TCtxvbmmaUTW7Aff4wNxaNCSv/lUUkU50mePRSW+nSk05oe5MrcW9IW+/7O9tMusw/EMr6uGZPm1n6zTpBIfdnnO+rh11k1/YM6/8WGassfkLjG6QZXCKMomUVKlvj2XFL4iZNTDg9O30iNmGBiVbK3H+p4HKSomotHCoZla9WPh8gDvsv2PlQ8N/u0gt9Z/x+Kya4R6vFPOV5mrmatBR45rMDzKBQAp0mMzzTZblOsoK7PnGHAyQymoEOQvNn0yR2lx2hPjN1Ofi8HU2v9BFlX17rSXdJsDQAK5oISyP/93374f07fxHYZSaFmRZdtxnEP8nE2olWZ7+A/pHtn58i60ywBNighzEjYSv8u/r9nZprEeHkCH0/jQ71MoGEZ4/fKQ3t6VfFjVQh9WI/4Wdj9QQ=
+ properties :
+  width : 180
+  height : 180
+ controls :
+  -
+    name : FI_Menu_TitreImage
+    identifier : 0x27bf221b3b97073e
+    internal_properties : IQAAACAAAADwKOrQ+OJzMjWmuprVzkKKQNRuR8NxMpzye+YNXP9s6qmuYakDPp2vRZsKK7JRaOlX7r5LsDUdrpw0JcHyJhIeL9cVP5d9PipZl+Pcde3YGRIOdnnGo0pp3th6raE1q8F+oXYGsjNhUR4ujJBXQ8D/UYcmtYavg4FdX5xEtZc6DjUEmdQCFA7jQ4N5NRCkPY1vb/YwcCTl13MAwAY3KxijLk93yQy9+HpoNVaHAVqc6xFgnPcPMnohn+Q5sZ8txQKxCEb6ts48ldrA3YVD+N6rgalSIEMLojRnBbLZ90t0g/r3N4NvNZq07Ito/7DOjWmSdIKnZDVR7HhmbMa3hd0r7ptGT/K6nbzJ8iruavFdywcddqqi4TZlQzJUCfHJt5s1/IsufQOCS/3wNPLnIoArjItr6tCPwgdk3EXXhIAsKIZQH/ZJz/awCWgmrBCQApimq7lTDxWktFAAR1mDs/60SHs5Iy90
+    properties :
+     width : 180
+     height : 180
+     tab_order : 0
+    controls :
+     -
+       name : IMG_Image
+       identifier : 0x27bf221b3b98074e
+       internal_properties : IQAAACAAAAAslvfmYq1cpgV6ikHlYCeXwM36yDZNq84CEAynVUW9gjToRtLx64yoOjNximPtRW1IOYnDm+2SQU1aBEg83zAfi4fJuY+3Zfdte43ZgRLyxKr373nelxZTEbk/d9C74Oy0GZr/B9vsQ3jYRVPVqauOHZW0fQM1/j4NsqvSfIBnmmEH5CmCWJVclleaY0/ujJZ+Yv1eY22spd9sYJv/pgbFZRHxu65AlghJg/iUC3oGA8fGd0iVHJfCe3McZuOdrmtZsImqECDLM0npOx/yqC1kRzkFRNzaM9mbcnWu40QoeoIn8iA2jW41JbXJZDvFt47PVZ4LxqDY+c924dTz4/IaNPXu4rcPk6mfneIVlWHyMhtw1J4Lb51cjCiJu21DqUjwYNyk9KFm/1wKyI/BMBWH6TM6CpiOmGX/Ej7sq3bU5BoBwutW9e4THiR/1Yz+6ca/bRuHIzvxRXusoKQgM/jeHcTIT7a9CP6+zEggV96Fmb9L+xkifp4JsuGrciVj8YR0UBIDkffIzsR0qNd564P2zxF4nIvoG1XZ0TnzF9A+aXPo4PWkRiF2L4t1yVRX/ouhOZbRn6/kFUpVOTAzJKMQato1cxJcycnH9aQ5pBm9T7TeCndaohdaUQFkWXaNkNN6Nbn5CHSm5rRk+pZEnNp9ls0qblqRu2UBUehUVBoe/dag3no8ZGDDHxQUWZMl4B255pRsnGNBq9Dog+MbCP1B6DeNQCyq2L00avu2Kk9ZM5BqMa2j5owhW8nqqgBXdwx8ehV+zcss/Dc15vheNz9qVA6ji2bEcWCmgfqT8oT06hHVRVGNrfVfgMSWfnRd+tqUkVDpdi5FD9BMifP8jDQErazIqz8rjt+fMlDrC4961ksxGOlrP3PmMpaK6jJs9wXTUwugOB49n5qa3MVjygOtWCOavujmtPCucvFP3NHXx1UdQE9abrU=
+       properties :
+        x : 22
+        y : 21
+        width : 135
+        height : 99
+        initial_value :
+         fr-FR : .\calendrier_nb.png
+        tab_stop : 0
+        take_focus : 0
+       type : 8
+       code_elements :
+        type_code : 8
+        p_codes :
+         -
+           code : |1-
+            
+           type : 18
+     -
+       name : LIB_Titre
+       identifier : 0x27bf221b3b99075d
+       internal_properties : IQAAACAAAAB/h55O/zwiEQLNUmwFiVRgcPYO15qWGr0llxlXhviL3KCFkEbPv7wWLxdOLL1K27gnfk0gofErAuJvW5VfeQCwfX7nPdsQqqII0y7TbRr+ZmnRbSMZ1+QW1Jg7d4NYNMW/KeM6utHAMiDwCFe2YCMXuHH0umTanDoGRsM6S5VlrP03W79uzcAUfYwInEJErZd3G4CDQ7DyCTTpLSxJB/uzuXHnGtrms9MO+yceR7sWLTFvSmhsD+Q9Hkx2IOoY/mzeyTfg9nm/NJbWWVBZyoo4QRzksDs0A1F5B7BDZaN2GVe6DvjUVYTm1szFqPAtnjSu01yKmr+QQptKZyCFy9heJVK7SPZaZr6YHNFksTonxKd0nDB/QmpW26muALr60yT078vpnUhw/P2D7uNsEY8khLTUtV5fC81HWeYD/eM2BfH/9MauElzWRNqRAnrXCBCuoAFjHPoL2Evef96ZMjFaAHDV1FA=
+       properties :
+        y : 102
+        width : 178
+        height : 73
+        caption :
+         fr-FR : Libellé
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : IMG_Clic
+       identifier : 0x27bf248f3bf79cdb
+       internal_properties : IQAAACAAAAAYJtY+8Ycr0YNqVyM0NhHNfRQNLQWU0QVCjJxT11q3ImVqqiIRtP9Pp4r5y6i/dPKnEf64iYDP4FCK/IZ4gcs5sDD1fMN3jiA/NbBrvQPV1Hr3pFMucPcdgxdPmhhHLM1/9fmwldPlTV6D3PnCw7eCv+4bOjj5m6B6ijv8UPB/zUYEZyd0fWr1z91F2ArBVBReOrF3fMmtU4jhvD8IdcQ4hBI2A3qqRU5AXhu3WAgtUv/wYPJkdt6Q86m8lqDJ2q7LUAPRNsZLeGgGnlmyVldRyHKxfRZcsfCebKELvZ9H53aMZAwG/oEbF5zBdtWDkleDt1Ofx6o7xjotimEfd9b6ekWmOdBsWmRfyuYWIk0s2/NTCqHm8wurHFoTNnSpa0BirWdEhdCSoTsZ3kt17QJCJq98NtQ1SWD7F1tGrVL+NsJ3QQ5e6TqR2mtJKq+I0qlNBMCK4LPC4T77jEN+J1KMqRMR94vCGnlouuJ5p/uOxtXBdeE0gw+k9zk70BQbVIvjEXrpPliDwMxs4RKUyZZfmwFCrHJ9pbNJaEXfjbiDhbuRpEMleyXB8wa3jkYt6n8xwTA7UVWsmZMFY1GfYOKzfAqN5BaHwlsMKDrQCRIzA+AbXyfuShj+Js19RjHg+9d1+hnCedNQ31U15v1kSWtiZBp2si1i3yaZuznrrN9vpwHLLvqvEvt9FvEYydDEDzzoSI7QKNqEon9X29qa7zs3mQlmBh88/KAaXcxVp09ORxWHJQYTkym/uQZMN1VlvCPlM6Dgp1br33DsiVozjrS48D4BKfrF4sWCTivwKMw+K+LfHoLQxehmWY8ijLmIDtdfsAODKgj1xCnqilQI+arqTX1g5/o8pn6BtSLq8w4wnolVc8nrK1LpDovG9x48J6EplzZztw==
+       properties :
+        y : 21
+        width : 178
+        height : 159
+        cursor_id : 32649
+        tab_stop : 0
+        take_focus : 0
+       type : 8
+       code_elements :
+        type_code : 8
+        p_codes :
+         -
+           code : |1+
+            Open(gsLink)
+            
+           type : 18
+     -
+       name : FRM_Titre
+       identifier : 0x27c04d3e131689da
+       internal_properties : IQAAACAAAABlYvTmVfGX9uTix/P4y4I3qmLrSasJH3SCWbFSh6oAMf1zc94lx5p7c93gpft596/W96nF8OJsPfsCII2Ep1ynD3NoVdL6hJ0MXm63MYTuO2cQtxbHl4O5MRryiL9tjTDiCQEFTBKFwLZ9JKAH1bsU59xQCd5w2p7cN24CtZmmVNrkTq/fgx9x4ediDVHAgBOfm4SP8rfNUJnbSqINcItNZxxslLgU8A2O2YgQChdrBey5TYArLbbMgtNCwLth0JqIlserWbN+/0bmOf9U2rM1PQ4xIftzXfmgmKtkHET3xGfadT3oipcSYSv4ADy1LHVZi/EALaEwpxf8cGJgKLCtFyET6UhFIxE12iBxs/iD9vXw/eoidiH5cKEnLMADkjw+qalEhJskjaX0Hh5XyHUlw6wmgXaY2p83wZC7pWuvs1js
+       properties :
+        width : 180
+        height : 5
+        tab_stop : 0
+        take_focus : 0
+       type : 20
+       code_elements :
+        type_code : 32
+        p_codes : []
+    type : 32
+    code_elements :
+     type_code : 70
+     p_codes :
+      -
+        code : |1+
+         PROCEDURE MyWindow(gbufImg is buffer, gsTitle is string, gsNbTitle is string, gsNbValeur is string, gsLink is string, gnCoul is int=0, gnFenParam="")
+         LIB_Titre=gsTitle
+         IMG_Image=gbufImg
+         IF gnCoul>0 THEN
+         	FRM_Titre..BrushColor=gnCoul
+         	FRM_Titre..Color=gnCoul
+         END
+ menu :
+  name : _Menu
+  identifier : 0x27bf1e293a6d9e6b
+  internal_properties : IQAAACAAAABYtCkCLhMWoJMWCFzFqZiVzPG7vZpAtgsnALVkvm7TT+jUkR3A0gj1O10sXiJEll9Qvwd2ergWvF7E97sE+S9D/p9k1JieHkkTUbwJEhK4m1ROheWqfQQbqdiL/hlPpS7mKeT5HtqnZFrvYWFwwAAYJC9UtzTAHS27ky4DwlvGaVcI7X9Bu4fpymOPkK+9mUNuHopFuKtYjtdT0kzY4DNqiti5e9cX8lN5RdAcx00O22xCYsqBJzPjXTa6mx/JZSrxu1GJFkToTrYiPaUpdwn0SQOtdiOi3hq8zOlN9Q2z17QfLcR5EHaFnAmVmiZTrQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar : {}
+ actionbar : {}
+ code_elements :
+  type_code : 71
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FI_SansNom1
+resources :
+ string_res :
+  identifier : 0x17bf1e29094c9e6b
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

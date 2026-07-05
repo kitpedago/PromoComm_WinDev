@@ -1,0 +1,75 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : CStadesAvancement
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1d50045c00a37e41
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      CStadesAvancement is a Class
+      	m_taStadeAvancement is associative array of MAvancement
+      	m_nIDTranche is int on 8 bytes
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 2112193018431045185
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 2112193018431110721
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+     type : 655360
+   -
+     name : LoadFromFile
+     procedure_id : 2112200470199466272
+     type_code : 12
+     code : |1+
+      procedure LoadFromFile()
+      
+      MyStadeAvancement is MStadeAvancement
+      
+      FOR EACH StadeAvancement with "IDTranche=" + m_nIDTranche SUR Ordre
+      	FileToMemory(MyStadeAvancement,StadeAvancement)
+      	m_taStadeAvancement[MyStadeAvancement.m_nIDStadeAvancement]=MyStadeAvancement
+      END
+     type : 458752
+   -
+     name : CalculIntervalle
+     internal_properties : IQAAACAAAADtcdoh3CySSncllWWqfz//SDMJPjsnJdaB3HW93RK1dKf2BK6VbEnJZ0vVUoAB8xO7UpIYQ132983+biaRe7rOQ9/Tmg4wElv4LVoHZ1qLLYSqtqDivhTzK2Zd0VESX6VvoEbtBN9uTSH5yiHTKjnR6Jqk4U7CvlARGtQeSyOz01hQ9hZGLoW/aguGT+Lwy2whZ+fU/E1+yuQXJAajYz74s41Xm4chBA0GHwSVppO50KaqYupoYFHWQD45Ng2FpN90Mxwnzxaam40YSzb45zUKzZtKnK5ThEU=
+     procedure_id : 2112205052936470948
+     type_code : 12
+     code : |1+
+      Procédure CalculIntervalle(local nIDTranche is int on 8 bytes)
+      
+      //POUR TOUT e DE m
+      //	
+      //FIN
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1d50041f009d9306
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

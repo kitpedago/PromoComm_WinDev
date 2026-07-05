@@ -1,0 +1,149 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_AvecTMA
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_AvecTMA
+ identifier : 0x217466e336ad93e5
+ internal_properties : IQAAACAAAAD11ju5czinoQHJUeg+y8HbATBP/L9VfOMIPOcAPmSAuMQCwu9CAUYA6QgBqnVfdz9uj77HqmFhcZHpLg5p7ehV5RajzUaXmaLTfpLpydOq+J25EGdeFPyYD3MguZh6AZnWsmYUi64jpNbTvujplrL3/w241TjZww1Mt4XWGbpTZ1mfsuShM83hVyGbAXoAjTs70fV2Lt0LEoxUXIRgVTKgp3yW6qAN9TvvZ3DFozmg+/MPkNB7jPbXSv26eXIjmqeCLjUdApWI9a2x7FMI564kIhppSvBkn1no/weoReRDUhfH2VFEMrVnGWhpF5WN0v8nc2uu5CHn901rT/b7NNaiO0auHLcgHXx07qDQ3+nMsUGKRL7u/4uS9Tfn9Kf0aORpn8XeB6mTe++aNyCjLGreGqASer0OdP7E1YInytgLMM0c9dQeKsXest+EzImpBIVxuivdRpmZH2JHSNRGMbD5fiqd5dWr7hd6pqA9uaoY6O5Q78NWX+EZ0w142ynJe920mGhq/Iv/D605JzxoyxlqSLBmS1/SokrK0+wRW2WapWreUa2dl9b3kvGbcfYPk/DvZ1vXa/Wz+Bl7VRy+SetW9WVAqSoygvlh37pv/7j5lTEEAyGfxjcWGvVHXBbBh6rezKqRlBUvwzXJf5JPYqzrCzNlAVp5WwV6jHJDSywkhjsHzstCS3CddMOI9x2Czw7jJFe7I0M98bKqaUDb3XemRLa30pbhaS2ppvQggd+ubRlpNhU/Fi3mb1AUiJIKSGhIihK8bICDHh0RwZtAQe7c4YlKMgQFe85+Z+qO86viSO0trEay
+ properties :
+  width : 224
+  height : 132
+  widthClient : 222
+  heightClient : 100
+ controls :
+  -
+    name : BTN_Annuler
+    identifier : 0x2174670737ba1f3d
+    internal_properties : IQAAACAAAAAYy3sQ/V5XOD1od6owSigR5Nc6D8xTYDhstyzaEzpozoThQAFV98lleoW/PShoVBdmDec/jnQ97yfPhATm8nL/MEwh99d71POVXVbT1r+PhnajgN7ZwGdCsxW/RvyS+nro6X4O7VVgJ6YmhWyE5jGgQ/Y9UkW3+b40CKJixGTrpefcU6gBnV3ELepX26mvCaI1NvpvQP68Hm3jy2gyhLVHrx6X78wHy577KX8NFBpXFHkst3N3noxiFaFpKogG+72A96IVVwxZuzm3Q5ZJbMWWKPsjKa2OLN9pKMD2D4rTp5AZMjw6ZpIY6XZRVBd4H1ASqPmUg8/sddnNWKFYXzf9ike3Mn/dSMM/hMT1zJvSVo68EGgKq9q/kW4y5mdanuAp0JXpfsFv9OUZRWt82BexvpKJg3g4dOnaLz2CKqkN+sx/nHbJGo6K5eX9quScH32lCflK+Gl+JEHzLD2c0BgVTgMfC6vDAcfBQSRlyteZzQUyZdl15CtsBgA88CYOVYUFOjnBzFJvFBQ4hBe74rv/af+/ZshsFxtswsS1sR7lLvSfisNPcVxa4m0plBgRE5MtDERgnje7+Tf+4nd/i/dmvXf/gQFPQQ24U6td8/xRqENA/oIORVbvMVeznmCrhPFAfvIFia/SmLtH698unsy73zE7e6HyVojc448736Oop1Xuupn74f4tYRu4aSoE29BXfxmc39YnkEQEGB3dEYGoCHyNatckZgMBw+UfjIsL16k1ZEfDQSsP9nx6s2jzK9QRoRG4mmNrfoACXLBOY7deFu9LjWj6ME4zTjJ1z0tRnjwvJPIEczvFQwRS2dAUL0CXOphZpNbzXBwJ0u+wv3EWZWLABMjw+EkmIbU1AZPXHj/Uj8w/BdJhFQ/ndF9gvTu3Dd6v7qYCLGVPJxRPN/s0s2rQoyWqZnVu8EXe5hFe3VanhZ26z40ImbmkOvmD+gA/avLSV5/cjS1r5ZSh4+ytiBJE9kSvVY25GL/JTihoEE1JWeWEhF+sU2oRpS1Ku7qX7BpO8rELDg==
+    properties :
+     x : 115
+     y : 62
+     width : 87
+     height : 24
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 2
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Bouton en annulation
+         
+        type : 14
+      -
+        internal_properties : IQAAACAAAAAvPwxyIlyiHoyhQjTWU3KqmhtCHWMpvt1JFFhqSVoEVWvLoy7j3NqAh6SAoPBchAcL45moyQqkZrvT/+588Xw9uKzzeO9lSOh3WuU77Duzp4DhiGVdeC31UAkG+7Ccp6olwAw=
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_OK
+    identifier : 0x2174670f37c33eac
+    internal_properties : IQAAACAAAACLr3ncXmk0lpSN4QJzBXPKPWAaAb2BBatV97KRfpa7GG1rSPjiJLHLBEqtw2SDkhBNfzyKpexWThLNz6OW9/h2uCxth4+Wvfb/tXnU77CBelCW7lJ9DdKOn1Zd+pGNsvIaKVFys02N54JqDj11zvIfvJEs1f0CV8yk2c1C70xaETfW5MDK/VTbjvugHXtxzOxUwyYp/mm9dAjBgiwSsqB0izvhw09rSW7A3A/2vhWJVqHIWHSWAp0ZE9bVr85xtwBbtzX7cVz5pi8NE9ACBCVqqGuL9F16Kk8AQzsBiZUvdr/AtI1e9RnV/4hgjIkEtGvcs8OqMSaLWRRn1Sq2AT7ryBY2NRFgiP9su9Aa8ZsjYQfdmSLjKIGzQop4zs0eR2kFogh06wMphOk9kHgQOKBDlkJZsTepfEx4APjWEupLlzU8mFKIXHRmMXRJltNXlf4ZtSkXrUFtnLAiMZwUmSNOhJtQNFKQEmGgt5uvGcb2HCemTj/HnYlcYBdFjhP/boAHXX/Gh/pdlJVd367+bQWtddVHpA/YTWBhigVHjH0F2PSWEvc2h13GUFdTGf1ZJ9Jr74wNjGx2ezoytgbmZ3Qh7QY5rdiXxhjahw9aF4r4uSDNL9YRfj/0euVZ/JKBSwKcXom8NEmlgVI4yoI0KYAfrk3YcVT9iQhL9au9N5agkKLrr8cyJg6kyomLmDVrv+iAKekjf/DGSIDiLNwfPw/tWpmOSyYGYSJ8T+hZrV5fzV19NE343EKiaGeK8cgw/j8WbpbQBsYaB52Ns0X0/dYtZSDzzI/SRK3hl8mQdWNO+g2gGSm7Ejw2UIT+HFmYZLVtK4/Z5Fy5D00Jvwzh6ufeGH/9kcBJRTTBwRdkSqpEqkCIlA/1zpFb2WBpEYFJKVxS02xmzSsUqkEDTwQbetRHigW50Q/0vbh2ga8+j3gnmYJt0UkHjyMHlCMkIXSuCSlve9A5U3hdXsVYLq1fZllYIYaOrSgAiGDqZkUQJ5KLDeCnbi4u8F1YPonwf3S7gHsfhoY=
+    properties :
+     x : 22
+     y : 62
+     width : 87
+     height : 24
+     accelerator_key : 65535
+     tab_order : 1
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Bouton en validation
+         
+        type : 14
+      -
+        code : |1+
+         
+         DModify("Commercialisation", "AvecTMA=" + INT_AvecTMA, "IDCommercialisation=" +  gnIDCommercialisation)
+         
+         MyWindow.Close(true)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : INT_AvecTMA
+    identifier : 0x2174671e37e17869
+    internal_properties : IQAAACAAAABRLK+K5TJ0L+huU7tdPBdSn4VG8T7jXkiMqfQPtMqkqeSOvTknkORTeLrLOFJbjaCtJqmgagu/mg2DkMU+hfIl0/lISF8vDdc55EtSpVg5shNtdl1hVOTGWJdRqpk4rkrtcPjfmln8TeMH0pY3JO6hHUdyFHtu95ofgoHMhmbjNZX93frNY1C0WkhyTyRNDPNgVuBtqE6I4a3zmPdlKtRRNwcwaNb/11r417ql5jP2OpWSi3St/8LzkNW4Yzeg4Cpp9VH5LH/AhYXWjt14K8BCQe7PtB5nVGmwoe3YAFvwEWEOJkjOd1A+H3mvP/wxdA0mGMMDdepZHXdMgLH9h9N9/qRiUni0VKhj2iunIhrEaGFU1FLvYja5uATNaptCK4Ad9j/e4ItofAvJH5xEbyEggqDG2Ng34/k2czhU0UmmZ8Vf37ebTeLcmZew90hJUUF1ViL8U/zYYezuUu4Xqq5hXgzgo18HuVqa7Ya4zQ/NZoEmrUu5B4o0TNfzIYPsIQMQmiaQb1q5Mzj9Cql6PULBoT1kNCnzwKZFp1vleM2nvlPA0TRZOf7n/RR+J3FiwQUloRDu2XI+mCml3Kff3G2WiJOr1ACihtrHQKrV1hpjDXRaK7LgoydZXs3R84w1SSAcKO32xuznJDs4Ogjj/BCvkKaekBDinrl16QivzRPwDLGvl8Qm6w6pfcdGD2F8mqlD0g//5W7wddQVMKpNJHO1GExxquDa+WQIK6BCSlnoxLrD4w0Ai4KdU6MX2BSfgWTS3BFGKN839p8quYgHjnyh8JF++yrbb0CVo84hVoX4bAek+O/5yz7trKViQE+1+3H3G/qwBFoluJv8eVQSdKaz+02sYcfObVAAPAkMCc/660zUHxhDX79sgKdWv0X7Hzhp10cNhHGmcUgjqn9PO6ye0gVBJ1HiX9G+c7Vrxowf4c+5G2LufhuuPjRK2+6BMcDh3knipEkgLauItMPoF0czv79GM3BPMbDFuAA9I+yGvloM/7vwJeJgQJWCIcnztrva+Ta06hTRmEZLUhHGZnzDb6DoI55Kiih+fFOQWFrxw3wg03LHD26pK7fbuIWDhndXoha3FwnEeJ6/KMUoTgPV5MnGLtn+KCqKTZBobzTkl2/V7T8bOpGE+qIecP9ThMBkLhly1+15tgWMSHaNAEffA1YGC4h1PqWpKQUQd3zf6deTkvsmWHYei+x1cIaH1Et31FMULHtbPPl8TpageFQNoimXwQu6Utc=
+    properties :
+     x : 35
+     y : 18
+     width : 86
+     height : 26
+     caption :
+      fr-FR : "&Interrupteur"
+     initial_value :
+      fr-FR : "0"
+     accelerator_key : 65535
+     tab_order : 0
+    options :
+     -
+       internal_properties : IQAAACAAAAC6jhipaxAv7rTKeOQdJP9fiMeSzL9h3qxnRlY2AgYGJng61tNgKc/+maO4Qt1+a5cXgbGRR5w5tWDIHFK0SLFv7A0c2UgWdP/U0y7LW/4WCAnOvA697K8pamc8ZjLaxXtgvUQWXn2+AbK3dUfoF/RnN2PGpXoDrKOAGr+XsNeI8l9PLyd/BtShsWyUlsKTZr/JVshl38Qk6BnACrkzQm8o+jcrSQ5TIzD8SMA70C2q3Yr8OBGLsreqbQ12b8uaN5iCka0=
+       properties : {}
+    type : 5
+    controls : []
+    code_elements :
+     type_code : 5
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Interrupteur simple 2 états
+        type : 14
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE MaFenêtre(local gnIDCommercialisation is int on 8 bytes)
+      
+      INT_AvecTMA=DLookup("AvecTMA", "Commercialisation", "IDCommercialisation=" +  gnIDCommercialisation)
+      
+      MyWindow.ReturnedValue=false
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAADUbOjaFI/uPavIq9M4QKVvp5VfqhBfcwGMgSm/SLme8RSF2krzI07VUk25eBzMa6ddSs8jfhbXj2ZtIUK/wm88WsidAtKedG50SoICNFjgkNNCHSgf1Y66ZveIEw==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x117466db160471f5
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

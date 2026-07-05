@@ -1,0 +1,80 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : MDLC_Combo_Assistante
+ major_version : 31
+ minor_version : 0
+ type : 20
+ description : ""
+ subtype : 0
+window :
+ name : MDLC_Combo_Assistante
+ identifier : 0x2fd8f1f153f4fe69
+ internal_properties : IQAAACAAAABpsE6icEMaMCL/w3uzJ0tueymK8SY/AxmFObN0OqW/QKreToIt8rsgmSNA3QKhSc7wXvZ5uFywVo3o5VIR8jKBOWlXdkak4oxn4LFR1VIn97iCj8lvVIOPLjb95OB9ZpBlKUyi+m+usel5FafDnLnqbQPT61W80v8/Mp9a04g7mmIt2rsI2lygia9O5u6BCd5demHDG6JNAmgPkNWeeN4m5dHU8R25nXxYRwCdxgHs/uJRgZLqIBclGZqSx6FW2068BlD6TQnt9DTEiIa8faUSmmgytTiAA20Fjwq62GgIAYcmF7mLPz9e4NeY0K8R8wDx24dMvmAe29ugcuJcQH3TydO4Vmr2BWAu4jqVz8E/aeUirB3pgZcoPe7VFkfl1wvzlVccoXgdyP/EAHSE3OXjxhmhvUzo7jg+9Ei0Pqt1cwzX9myAZHHhfHo3a2AdSMa2aPAw8zvgALYS8CGOivcJ94lrrAsCITahtD2s1soThXWLM18s4Bv1qw7ubDFCzEstCexo1BLsvq0+0rVJ7aJ35jjKJ+QkMf1M9K1367UsvoYDLaUQFIKNbcnhI4LA/6ZGTG7vmMqZSyAfBGOpQ5IxsMZQhsBeq/rwUvUPw0RU9O8J3oOJD97JSQmHNUodOvZ/HmxKPbxN121xjb082FM56eXfNyFF0oBfa48h1706bsR3PP2TodIGw3s=
+ properties :
+  width : 313
+  height : 25
+ controls :
+  -
+    name : MDLC_Combo_Assistante
+    identifier : 0x2fd8f1f153f5fe69
+    internal_properties : IQAAACAAAAAL+GsXx0tx2SxtlOZEVfHbQagBro3HLrlIOTusmG51067HoZKRZbdqFT7NaoL++Hhy+HD7m3FUL4BVhPruStOGlRbFVVQ5KcuyLfWUr6xdgu0dsHCdSFHiCe1GBXfYMr38zhEuhOM695Gfu+vJ9toODVc0VGJ65BSmwD/1kbqIG3Nwos+44L2Td/X/xRmWUoOn9kXfmk8gjDkH5+d8gKlFoV7Ir80SOCCuxoed6/SvJWnBEPs1qUP1YAv/46AZKXSkoII9cD3J0ZYmJ8k0IfwK8yRva7FI3PG3OFaLyaAQzhq10pw+l4q5eIIrTqcATiCHCIVzn1SKkrZw9/PuWbTyUTe4QPnhbaSbPebrFMv3lVePtAzQ/lEkNHt6ZTD1qujuphkoXKmQ0mleKICM0w3nEJEtLHS6ho1ETGf/UfRU7UjuilzPnOSvZl3C/J6cuTVqai0FBg2UxhyFByX9t2z/
+    properties :
+     width : 313
+     height : 25
+     tab_order : 0
+    controls :
+     -
+       name : COMBO_IDPersonne_Assistante
+       identifier : 0x2fd8f20d54146adf
+       internal_properties : IQAAACAAAACCA/6/1Uf2W3anAEt0pnfhVA7T6KwuIGnM9oTo2N4PT9JcQqea0iKZn4YmhWID0sJ3/yZHGvM0k+1HrY9gO6+0kpzQsaFJuiutG1SNISFjTsda870NNxxUA6WozQESoCJnvxvHdNsCxQ1u5zPyCMxx6ogiON5UNyID13aSPfqGCuk4Mg22ztCGoxwU93MLlBAO0+qykbcQXJZw8D0ifxx/lgqRrhPLbLbpJ2LhWU2lzCRmJoQQxYR63velbGaunPlVUlsn9YDd2bt6GuHNBvXKvHn8W8KUxC0xHEyDugC1Kd55D06xea1/r4uWwFIH6rKuX1WwRI4aymFRybjgG0xgbPlbzbrXr+/u9KWOfiRjzm21nNOLLrt12tl2ASTlLg4JyaoNvI2Pkww2qIZTeQ3nj4nssNwz/ANKdT+rvQ2AjGKYDbRjzbkq1tyYl4Tx3SwnWsn5qttFWLQtIwvrs00XjNU33CGq5mIXf3wEqmogr09HLhL+sTVikiRAQrTXflUtrXsw+HRMTy6g+IXsdv24Ieo1dcr8GcvKbW9SiFgM64xF6FcshkAxixtbznMfzKxQW4d16uMnAgzdXtJvgHZJWTm4EhXkxJapGoNbOAMHeCDpLriynHgJSQj3yJDe8aHPK+nxpsZ02Y9JBqHZoTrd106EKckVnrpC60KE7xZ+teRV6CDLK2l9mBLQ7+qCGFnmMif6/SXoL6ozRcpxgOczinSb4+1+dAx3v4nt3enAYfAAkDei+n7s0jmpbtlX+EZxwkU67aICQ69lZbVkrqX1vxtciBYHhYlX2FNdaGLcvlym/7R21XU82Oddq+OMmcSLcK+ULyZ5OI/an3zFJ26ThJCoqT6lLdt1uEfQuERDV/cBVJJlSy+2RqZN7JU15q9mzvoVHwzeZQYTHhclF6Cys6lU5/Zz79F5qWx2DmKgZ/+yOHmOlRzKshgU4YUVh1AWmskmpioxpvvfK3Yr6EQn2Dvq0Re3bZIogk6Y3+71bCT73wWUvqCnObIaldOgznZyTuJ6qmwFa6Hb/WxUcUZZ8QXOm4hwKFI5APc67Tc4Uba39ObdNJnYTSjB01yQR1mevpywRriX84Fqst2bqgwKPh4PGInoPkuYU7nZCTpOGp57D44sqF4TQcsmPaIOw1rs0M4ocTT+u27DbiuuWzdMU0n3DeDzXwgdEDrSKcYempnO8dKtdNC4lQwt5VzCSHy0nGEaAqhfugj8lzXrwAWq01EQJ7UywA3zRjz8CTRFL9TS0EmJS+lG1gLN9Qp0H4KPuq6WxJu7IrXBCH84quJWPLwU5KMsLuXFrRO09DKYdVgP/TtY7LxQAQvdjR+6rAL2RYBoyFJK3tOYzudGN9w3zbMW9/ZofUVmb+0Hbyo+lAjvbtB9LDcQL1lMSyavj/UUzTCd9CvhgqYnqO4mLualTwJXSNEKTHa25ySRgf2T8GwEiL51OEIOofwoXoq8uIkZ/JP42b7iBMj9W+6ZGUJwVntXUyyfD888Jd1V/enDo1sL44BpJoBP78O/n/v3XlgwuoVBF6AalqRtwvrenOOCyHcpowkG+wvFdeeE3khUPYFu2wFWjKpLFaaoYCIEAkSksEmJtPPKQLEmwY2e3ra5PszMJVaCj4t/mbFweS/7IvbjHmEFRbEsv6ePn8U3krGGngEemFLpW7YfT/hi8gI7Kfe9DJ8dq4C9Y6jjctqJ49qLEEWdRsDCsI8Nm/WcJ0hi0Q5nlvc6HTzS9k2sfDB7digRQOmU7wnPw7ewSP+kQdZn9v1aSiKeCtroWN4moNJ6MFgoqF7bfzUh+MWqIvcxvQltfmzkg2zqIiIzhHxcogKcfMH7Z0Jcyqe0LPhf45/b7TQ7E+EM4bhqP/UB7T1eldq9//F/moKfAaTwZriHfBEcIFnG+6K6Bwve5gJxgbF6X0GO+ABASyHNvijeQJnQKco+NAYs7jLoUQZn+KGuSMQYpl22QWaQGRsY11cfGawbAevKxXkJS2NWsq8t6+rYS1jqkzrb33gJB7pmsSQZT+he7YdVl1aFQOg=
+       properties :
+        width : 310
+        height : 25
+        caption :
+         fr-FR : Assistant(e)
+        data_binding : Operation.IDPersonne_Assistante
+        accelerator_key : 65535
+        tab_order : 0
+       dropdown :
+        internal_properties : IQAAACAAAAAos04oQqVEj3qbiZVErZcAq1grUk1USGJwh5qn8myJ2pJTrPXdM8zmuBYry3qMyPAwp3saCpYp/N11UkDkM1WBHgxc5PYZ/WrSy9Q/xf/8EWy0wI+rbtdTpC8ho3nMvu2KQ9fJNn1lkOlLuwygpGG+fRZ/ZToXnM/y6BW9pQ3uhQCtKXZUWrjP8HONU/HcRWXcDLejv4CDQas0/t2iK9T2zu1tEskkVXBSSjvz/5yULBSdzz7qi5djGJLgOzpOrXFf47Az270NZ7OfBWKO+Ls8CdkNZfId1V0S02ti55aaBHm+oByRdnw8P0T/+SgSoYgBoMmx6gSnSL7CqsgxPcQ2jNI4sQTS/5+yr02HZ7+UDZnBQqS4cINp15xjgovC7ZCBLP39DC63bb0vr6ygEB8Vg/TR5f/t91ED4ox9Ir8LryVfMfqPSqV6xUaE5O9vgQngGIR8et/M6q1kGAFbKvULonNxiKAkVeM4Y7BisDzk/4T6FKMssq+7B8tsRBpnfaVHU/xgBODM5oqf6u8fO7cN/VTa9LwsFcRwc+gBAkdR79QZ8A1lZoX2clOXmIic2FsEeem88xtFM8X9ytmSYah1l0/bj2HJUoBrIKypRf06pl6rOTsCMGIj73ZyhwkQWZrUz4NTPqadmAHdFhA1Xi+tgAxtQZUfAPjrMiLcdEv/rYrl5vYSBw/aucm56D7VCuR4ogZ7tWIDHyScrAKzNc9cbM1dEU+1HLMYQJlggnGpVmGe9rC1rRqp8R5ZZuwUIOA1zRMK0gm12h1zGGBOM1vQfZVraWoyo5Rnxzf37HlSUvfEjbCULShjded6qxOgNqL6S77CgM9oPkqmHh7kc/yoHlRUEFy8HrggeK8pE9KUR6E95oWVvDPjdaiUzw==
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+    type : 42
+    code_elements :
+     type_code : 92
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x2fd8f1e253f1c3d1
+  internal_properties : IQAAACAAAABYtCkCLhMWoJMWCFzFqZiVzPG7vZpAtgsnALVkvm7TT+jUkR3A0gj1O10sXiJEll9Qvwd2ergWvF7E97sE+S9D/p9k1JieHkkTUbwJEhK4m1ROheWqfQQbqdiL/hlPpS7mKeT5HtqnZFrvYWFwwAAYJC9UtzTAHS27ky4DwlvGaVcI7X9Bu4fpymOPkK+9mUNuHopFuKtYjtdT0kzY4DNqiti5e9cX8lN5RdAcx00O22xCYsqBJzPjXTa6mx/JZSrxu1GJFkToTrYiPaUpdwn0SQOtdiOi3hq8zOlN9Q2z17QfLcR5EHaFnAmVmiZTrQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar : {}
+ actionbar : {}
+ code_elements :
+  type_code : 91
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : MDLC_SansNom1
+resources :
+ string_res :
+  identifier : 0x1fd8f1e207cbc3d1
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

@@ -1,0 +1,185 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FI_WinDevVueRDV
+ major_version : 31
+ minor_version : 0
+ type : 8
+ description : ""
+ subtype : 0
+window :
+ name : FI_WinDevVueRDV
+ identifier : 0x2c50da11028d6e36
+ internal_properties : IQAAACAAAAAZNdJqWj13ewVqeJKEfyqOfgAH64IQcq6qJGTPiscgAfXk0hRpt73PM0Nu8KMVGEwuuZgaP6dv2FAszWuF0KlDN1HFk76xf34qzrc+biFW7a4vhbguKjoS5E+/XkzdNVBnqChlECYRUZi2/Ra1u6q741sqcIz9JIExqZGcy8JF6TW5iTxdrip4g+En6WhtvFAP2GmH6bKd+npAyOlIilxKYiOKIX+Yje6vVy8XJxcWrO5VLv66dlVZs4aPCAymk6QwQg9yd9VXjcACCdQzy55hGZ6kBLlbCE9r/FZPE8/Y3EBOiAo9nA6f/OC0OPiprQfFiDVzAwLjvN624vLP0iXOm8h1WFVQO2Pu8e1aOvT+tcuJHG5MAlCLDnY8/Do+mCSR9OmIgfQk102BoB72y09GWc7jf5PNQwKlFk1sreHaHWXC0G/MdCZWJoCXNkoxCPCCx5c/+MUEV1e5fvBY62v1OljCYX+Gol/LBveYLvo5c4AqzKMiq4i+wVNCTbzy1SRNfurqEds5Uh8ElNoCpTVIfPmhvPPWIMEkpVeuYynOj+QimjRlQOQqiaMeCHRDufEy9pXZM6sH3OlSGl6sKc7ja65zCp0t89yoicLybNH1eQ0I8RiB9ggo9FhfoFRPdzQkF59aUnul+mkvxiCMp1SiKkfHRt+607w7tUY9ksQJmvm4f85B5Lh1xfca9dYdZyreT9KNVrMcdNYEfrmWXezlgYL8KAiOU1IT504mzZHbUYPOdQ4SujKUTmo7izW6QG9MMgjMJKzp/9vShSY/qLipfsybLXaEGJ8f/laUBuEXgm5mX+vddrqarPbypbnMEquDSSvkqBOcx4dS/wHQcK9rijs36RKlgobdmBEEBCEX5FbouYSwgpbhWulm/U9C7mJx/pPXCvdJTi8oaGDnacYNvsQUKbc76Fh9BgFPMpdGDWbvLJerv1LHK3aAZ0J71Uk2yHjjSF8KGww1g4jLaZd0CwZJ43/SmiUpIDjiOhzsa75VJaVMJI/ryp+WuSL5vV+cqAPWjk+eCELnMnOB0ydiBqtBmvudEfVWXkblkgZZRwyfenp/ep7WwJmChcVJOhfzDKF1P6oFcfGHGlbXpiEghvMNZ72SDDjju+LDZKRfRZpaQZzub6lgpP9kYIA=
+ properties :
+  width : 174
+  height : 225
+ controls :
+  -
+    name : FI_WinDevVueRDV
+    identifier : 0x2c50da11028e6e45
+    internal_properties : IQAAACAAAAB7xDZZ90It80qkzMfEhkJJP3UYXx7bZ+LDI4aq1EcdER1f4uBZhrOX97KitpXu2plVykK4OJNuYydhuVjJa/YMfEgYlN/wgUKTD3C7V/dSCb7rS40hzdsIJjTjfEhGDNtAAIoY9zTTwBgkRsyDRgoIwducE216FIKVmt8uHFHxCwc3r+ZyKAlZ/EGRoMqdyVL/BUp+rA+6HODd5WId2KDHtf6ij2gobypgr4e9pay+3wUsx6FOgwFa9HwRTvbnLYHQCwQo/PVp/JNONSZvVORvFuAEO1wHIcnkNz+a/NDN7uC4osF2ZV4000I7Z3auX1kaPZSrFj7kiIgYPXjmLL2TdiPw6+I6dofYYJIzKIBSOhaYEXykx5KWnCYIfGV7nQk58wRzdZ4q4HUw5/+rwmT9moyTIjUcrRVBg2QFRmmr5eS1f4+Gh8kadxq9drvloWlwu7h8ACR/LfH7+oGjZjRAcjWP/wsQFwf/I+FGWCSkvNK+8Sy/p6SRBJFI6f5hx+HQmKP4pe42QDLSz9I8GNLGTvOnIGHjRHLNFumdqqvJgh4ruet05lDG9VX08AJyXHAy8XFmw5lp2e+UavMD+GJ3pL2X2RywAESskNn0uXzB7Dev0vkqcZWsUjEvzjWCpBPWzwqhey7IiGEBXmyw2hE37PH+510y4zbZ8pDcJpo0QBteTaOA42uIk9aRltpjWfZFqIoiTzh+GLILdRqvwYKZwpC9A4Qf
+    properties :
+     width : 174
+     height : 225
+     tab_order : 0
+    controls :
+     -
+       name : LIB_TitreRDV
+       identifier : 0x2c50da1102916e45
+       internal_properties : IQAAACAAAAAz1VvUwF2PYXEnMhF90+1mhwtA6OpwfLfDYuMkWoO10i2Kg6R1foXUIiztQMADR7o2idswYAOkS7+/1VfJxs1Fgese4Q/2RUCCOkS8FfsPqNgurPl2fzVGSbhVTDpiW/qv7oQE68YOWZtn6xp3DYOulG8xg1J/5d0qTbYy837AQqWKItMmky8QN5xSxL+5dSF9Ipo55X3cxSTiXyQ9QlBc+Hth6chjPxLBpjTkKYYjECWdRG/Rwl9Vk08OMyyxsPYMygm12M+aiCJ1PryZoZfcup8j/J9DD1OGEVz9H6DhWD8+BpKyHki7KuY3ABpI67N0hcqVP8L+V7cPyBcCQKVRaAJcAykGR24mlUxC63WcfsSLZK7qpJsvGVIiEuVk+3SAVAtXmB/tCLqJJ5sGKsCHMR4lgFQw2Bq0UEeAAZ9S4ajb9Nbz/roT8xu8vbSQ4vLuMyrVXLuk7Ifi8Korrna5jHZSlG6UWkFk5TPCmyWd2ojauxrhfOXl5FgkJjGKji1xtchmCLI7VtI1jNoI+VBuZASXdv1XoA==
+       properties :
+        width : 174
+        height : 202
+        caption :
+         fr-FR : <Libellé>
+         en-GB : <Description>
+        anchor : 8
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : FRM_Retard
+       identifier : 0x2ca9b46e05e95d4b
+       internal_properties : IQAAACAAAACFjM6+0aNB5R128TuvHqGbT3QNnxxRhReR869lGH44fOuiBfwti5Nj2eEgJVfix0yyY7c8dwKhSOTJ87H0kkEaTeRvC7W90U6zV8e+cBUKGCQ4qZc18My3rzI6QGPEoRgjV+6PjACqV9UgREDchUVKEXLRtf4RrTKY5IhVhGNIrDL7YC3ZPl5sHHAjZKXZmlF2+0LTme7pfV75+2feqcKZTGolX4G5vnWz7fCsUkrzv05Bvx8VTRp8jANYDUTZEGFXopDVYcusLYtLRoK0+oiNV8J9T7RfxTgDpEMETwIVWZSxNFU3FTP4miFYF+gXw+iI60RaC55MeMU8dYVp6/ZkXfvIe2ZYTRaTJMy8Y1LsOUp+1hy7XYp0i2aX86sl1pvTgB7T+xu1SZgokJKW+x82zpnItLu7C+6u7fHd2p+KiQ==
+       properties :
+        width : 174
+        height : 7
+        anchor : 8
+        tab_stop : 0
+        take_focus : 0
+       type : 20
+       code_elements :
+        type_code : 32
+        p_codes : []
+    type : 32
+    code_elements :
+     type_code : 70
+     p_codes :
+      -
+        code : |1+
+         // Procédure appelée avant chaque dessin d'un rendez-vous de champ Agenda, Planning, TimeLine, Gantt
+         // Ce code est ré-exécuté pour CHAQUE affichage d'un rendez-vous 
+         // NB :  Il est possible de créer un agencement de moins de 32px de haut pour l'utiliser en mode "Mois calendaire" dans un champ agenda
+         procédure FI_WinDevVueRDV( EvenementOuRDV  )
+         //EvenementOuRDV : Rendez-vous ou Evenement à dessiner
+         gtabParam is array of string
+         StringToArray(EvenementOuRDV..note, gtabParam, ";")
+         nCouleurPolice is int=gtabParam[3]
+         bEnRetard is boolean=gtabParam[4]
+         LIB_TitreRDV = EvenementOuRDV.Titre
+         //EvenementOuRDV..ToolTip=gtabParam[2]
+         if EvenementOuRDV.CouleurFond=0 then
+         	LIB_TitreRDV..BackgroundColor = LightGray
+         	LIB_TitreRDV..Color	= black
+         	LIB_TitreRDV..Border..Color	= LightGray
+         else
+         	LIB_TitreRDV..BackgroundColor	= EvenementOuRDV.CouleurFond
+         	LIB_TitreRDV..Color	= CouleurLisible(EvenementOuRDV.CouleurFond)//nCouleurPolice
+         	LIB_TitreRDV..Border..Color	= Transparent
+         END
+         if bEnRetard then
+         	FRM_Retard..Visible=true
+         	LIB_TitreRDV..Y=LIB_TitreRDV..YInitial+7
+         else
+         	FRM_Retard..Visible=False
+         	LIB_TitreRDV..Y=LIB_TitreRDV..YInitial
+         END
+         //// cas ou le RDV est petit et qu'on a un pictogramme
+         //si MoiMême..Hauteur <= 2*LIB_FondTitreRDV..Hauteur _et_  EvenementOuRDV.Image<>"" ALORS
+         //	// on met le libellé a coté du titre
+         //	IMG_Image1..Y = LIB_TitreRDV..Y
+         //	LIB_TitreRDV..X = IMG_Image1..x + IMG_Image1..Largeur
+         //FIN
+      -
+        type : 15
+      -
+        type : 16
+ menu :
+  name : _Menu
+  identifier : 0x2acc86310b04310d
+  internal_properties : IQAAACAAAAD9KUNnaXjJ6lmoriJ8I9qbrkmty5++0Xr2Yi3vDjSrEfwn1Gv3I/6Tt7zw4zmx1SpOOTz+qdNB5oVu9ah9rIyhluqXgU9GZxg26YSk83KhwAA6ynskJwW+SrKZ8yeUtSs4+0NCjhpbmrq0v7F87SLJ10op3JH6K4c1sWuZwfht/EgDOn+TW27s3orBeHAbJ9CEsVL+FIlYavawpSI4yDz04ze2P3iS7AAe0USBQ5qyhyN5Eo7ChpYcHkqf4J3Etasq76Ar/4FGTmtZ0NDU4z2s5gn6juuovb/Mweu/czF89s5tggK4EWicLDTvffPAywI9q1p3wiN+4GgG/tHymRdVgqcTm5iheROEvUj0296JDvhFltDvisxylYNFudL3QvFUlySU4AQI5o+yzfLn6HpzBIisbQjJxpkptPV6asclZtezGy7veuiWpi/jYm/+a4EcYxwR6kWHV9QBMzIGcqJmE54l5+Ql9L5RuAGngctNmmBmGkjk0OEV6B73PDBIr/o7dz0n3gPhHzU=
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+  - en-GB
+ popup_menus : []
+ message_bar : {}
+ actionbar : {}
+ code_elements :
+  type_code : 71
+  p_codes : []
+  procedures :
+   -
+     name : CouleurLisible
+     procedure_id : 2065412939019738829
+     type_code : 14
+     code : |1+
+      Procédure CouleurLisible(local CouleurOrigine is a Color) : Color
+      
+      nLuminosité is int
+      rLuminance is real
+      CouleurRetour is a Color
+      
+      
+      // Calcul de la luminance de la couleur passée en paramètre
+      rLuminance = 1 - (0.299 * CouleurOrigine..Red + 0.587 * CouleurOrigine..Green + 0.114 * CouleurOrigine..Blue)/255
+      
+      // En fonction de la luminance, la couleur d'écriture doit avoir une faible ou une forte luminosité
+      if rLuminance < 0.5 then
+      	// Faible luminosité
+      	nLuminosité = 10
+      else
+      	// Forte luminosité
+      	nLuminosité = 90
+      end
+      
+      // La couleur renvoyée conserve la tonalité et la saturation
+      CouleurRetour = HSL(ColorHue(CouleurOrigine), ColorSaturation(CouleurOrigine), nLuminosité)
+      
+      
+      // Renvoie la couleur inverse trouvée
+      result CouleurRetour
+      
+     type : 458752
+   -
+     name : CouleurLisible
+     procedure_id : 2065412939019738829
+     type_code : 14
+     code : |1+
+      PROCEDURE CouleurLisible(LOCAL nCouleurOrigine est un entier) : entier
+      
+      CouleurOrigine est une couleur
+      CouleurRetour est une couleur
+      
+      
+      // Mémorise la couleur d'origine
+      CouleurOrigine = nCouleurOrigine
+      
+      // Appelle la syntaxe avec les variables de types couleur
+      CouleurRetour = CouleurLisible(CouleurOrigine)
+      
+      
+      // Renvoie la couleur inverse trouvée
+      renvoyer CouleurRetour..Couleur
+      
+      
+      
+     type : 458753
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FI_FenêtreInterne1
+resources :
+ string_res :
+  identifier : 0x1c50da11000f6e45
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

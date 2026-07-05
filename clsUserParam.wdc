@@ -1,0 +1,131 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : clsUserParam
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x19e87d060101be25
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      clsUserParam is a Class
+      	m_dDateMAJPromo is date
+      	m_sAdminClient_PathToExport is string
+      	m_sMail_reserve_mensuel_objet  is string
+      	m_sMail_reserve_journaliere is string
+      	m_sMail_reserve_journaliere_objet is string
+      	m_sMail_client_chargeop_objet is string
+      	m_sMail_client_chargeop is string
+      	m_sMail_reserve_mensuel is string
+      	m_sPath_to_vous_ecoute is string
+      	m_nComm_vendeur is real
+      	m_sSend_mail_from is string
+      	m_nSend_with_outlook is byte
+      	m_sDebug_send_to is string
+      	m_nSend_MAPI_account is string
+      	m_nSend_save_draft is string
+      	m_sPath_to_ArchiveStadeAvancement is string
+      	m_sMail_Send_Method is string
+      	m_sSmtp_server is string
+      	m_sSmtp_username is string
+      	m_sSmtp_password is string
+      	m_sSmtp_port is string
+      	m_sSmtp_secure is string
+      	m_sSmtp_sender is string
+      	
+      end
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 1866879510285303333
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+      taTyp is associative array of String
+      
+      taTyp["T"]="s"
+      taTyp["D"]="d"
+      taTyp["N"]="n"
+      
+      CheckParam()
+      
+      for EACH Param 
+      	if Param.Typ="" then Param.Typ="T"
+      	QUAND EXCEPTION DANS
+      		{"m_" + taTyp[Param.Typ] + param.Param,indVariable}={"Param.Valeur" + param.Typ}
+      	FAIRE
+      	
+      	FIN
+      END
+      
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 1866879510285368869
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+     type : 655360
+   -
+     name : CheckParam
+     procedure_id : 1568664112839043881
+     type_code : 12
+     code : |1-
+      procedure CheckParam()
+      
+      taTyp is ASSOCIATIVE ARRAY of string
+      
+      taTyp["s"]	= "T"
+      taTyp["d"]	= "D"
+      taTyp["n"]	= "N"
+      
+      
+      Def	is Definition	// Déclaration d'une variable de type Définition
+      
+      Def = GetDefinition(this)  
+      
+      Prop is variable description  
+      FOR EACH Prop of Def.Variable  
+      	sNomParam is string = Middle(Prop.Name,4)
+      	sType is string = taTyp[Middle(Prop.Name,3,1)]
+      	reqSQL is SQL query = 
+      	[
+      	select<§cs:6§>
+      		*<§cs:6§>
+      	from<§cs:6§>
+      		param<§cs:6§>
+      	where<§cs:6§>
+      		param={paramParam}<§cs:6§>
+      	]
+      	reqSQL.paramParam=sNomParam
+      	reqSQL.ExecuteQuery()
+      	reqSQL.ReadFirst()
+      	if reqSQL.IDParam=0 THEN
+      		param.Reset()
+      		param.Param=sNomParam
+      		param.Typ=sType
+      		param.save()
+      	END
+      end
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x19e87ab800fbbd36
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

@@ -1,0 +1,4005 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : PRomoComm
+ major_version : 31
+ minor_version : 0
+ type : 4097
+ description : ""
+ subtype : 0
+project :
+ identifier : 0x0
+ internal_properties : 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
+ configurations :
+  -
+    name : Exécutable Windows 32 bits
+    identifier : 0x4828cec004b7347c
+    internal_properties : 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
+    configuration_id : 12565608004436484430
+    type : 1
+    generation_directory : .\Exe\Exécutable Windows 32 bits
+    generation_name : PromoComm.exe
+    version :
+     major_version : 1
+     generation_version : 195
+     internal_generation_version : 247
+    icon_filename : .\Exe\images\logo.ico
+    language : 1
+  -
+    name : Exécutable Windows 64 bits
+    identifier : 0x4d6bcf6300f20960
+    internal_properties : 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
+    configuration_id : 18010830982076065708
+    type : 1
+    generation_directory : .\Exe\Exécutable Windows 64 bits
+    generation_name : PromoComm.exe
+    version :
+     major_version : 1
+     generation_version : 91
+     internal_generation_version : 117
+    icon_filename : .\Exe\images\logo.ico
+    language : 1
+    64bits : true
+  -
+    name : Plan Action
+    identifier : 0x4d9f2b370100b200
+    internal_properties : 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
+    configuration_id : 11237030784233973418
+    type : 16
+    generation_directory : .\Exe\Plan Action
+    generation_name : PRomoComm.wdfab
+    version : {}
+    language : 1
+ elements :
+  identifier : 0x4828cec004b6347c
+  elements :
+   -
+     name : FEN_TABLE_Operation
+     identifier : 0x488f7cea013acd28
+     internal_properties : IQAAACAAAAAfZ4eLid66SiajXQR/nzdwFzOoVj8CU27Xb1/becQT5HwQVdkU3Fcv0ljXtlXQ/TZVgcnL92Fc1Np0
+     physical_name : .\FEN_Promotion.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Menu
+     identifier : 0x482a1c9d05dc0a00
+     internal_properties : IQAAACAAAADfJ0fLSZ56iubsLv7+iWd9UUqMC8d+N8YaEEJUsWINXmN6C9sq+jSmiJZ6C2TKn38VwYmLNyEcFBo0
+     physical_name : .\FEN_Menu.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Lancer
+     identifier : 0x482a1c3d05da9012
+     internal_properties : IQAAACAAAADYpv71Gvk4U593vXpxw25AcgoEPd8ZmuITTxjV4ZUgVcemwcRS1lsqJq/OZsxJ0woljfNeLQgQAB3bVw==
+     physical_name : .\FI_Lancer.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Operation
+     identifier : 0x48ff111403a84f08
+     internal_properties : IQAAACAAAAArVydh7sVkv7kSWgb/jdKBPdPiDejbv5STWUf5/q19iItSmVmgjJbv5JutRKYNfUXi4ZMls8Giow==
+     physical_name : .\FEN_Fiche_Operation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancement_Operation
+     identifier : 0x488f7dde01a086c5
+     internal_properties : IQAAACAAAACW0lKc8y7jDXb/hfLp5DkHMC7U2vvSfkJFSH7pXh0z87MG+yfS2d0c6HMv9VjJr0n/sI46iDQfHg==
+     physical_name : .\REQ_StadeAvancement_Operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : clsParamSystem
+     identifier : 0x488e34d100c13350
+     internal_properties : IQAAACAAAABnM4uOE/IBaqZGLsUsFMMTJk9pnnvhO6vg42CP27ceQ0wmo/gu4ZOSksf9sTPyqF2WfvxFNAEXCWpo5A==
+     physical_name : .\clsParamSystem.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation
+     identifier : 0x488f9f8201e3ef94
+     internal_properties : IQAAACAAAADDgz9UwTpDvHAA8wKEO3F7BEOLy65RVcNS9vzfx/Ef07177T+KdfoDIiaHhZ8WkVU0qsG9w98Y
+     physical_name : .\REQ_Operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche
+     identifier : 0x488fa038020fb54c
+     internal_properties : IQAAACAAAACN6Q0dA5h88GDlJ6bRQdHTt9VU1MdoJQx/jk6/qW24lrHvvmCdhQwgK7Nx1KtqW5APO3ORPdvSSkzm
+     physical_name : .\REQ_Tranche.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SCCV_MoinsD1An
+     identifier : 0x4890ff31033100d3
+     internal_properties : IQAAACAAAAD/u+sFUg1C9Y44fHkwTXiOx0xWH65FbWBPMz96g9Sga2KtFhxv+WKvvxK+Jnn4/slgEW/Z74129w==
+     physical_name : .\REQ_SCCV_MoinsD1An.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Acquereur_Lot
+     identifier : 0x4890ee5c032b409c
+     internal_properties : IQAAACAAAADqluYAd6pniPcxZ7zzBid58uX11n+W2rCosh1nVwQsnTP+48+yzg/a6s354z4D9cJ7NAq+9IBj4g==
+     physical_name : .\REQ_Acquereur_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_CommVendeur
+     identifier : 0x4890d61a02e37c99
+     internal_properties : IQAAACAAAAD9hfUHXANM/4Ai9sOiH57gKzAW2fjjL1slK1R5QEtTzrpNAjDbI+ZlYXQQlO9yBNNqG2HX7Y909Q==
+     physical_name : .\REQ_CommVendeur.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_InterfaceCommercialisation_Lot
+     identifier : 0x4890c7e102e1f11e
+     internal_properties : IQAAACAAAAB1DWlgceCnMHjUnFuSolw2Zf07ZkF2T/+U+RuHbcRj+rKqxyTyZny3V7StFK1oMusE7FL/ju/5a4h28g==
+     physical_name : .\REQ_InterfaceCommercialisation_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Operation_Lot
+     identifier : 0x482a15c100e73e33
+     internal_properties : IQAAACAAAAA4xl5VepnYM5sr3XoBY+4QJ8pYHYf+5HwtcesMab2Arcem3RzC2abTyzx2XvQBW2Kt2VP+jejwYL07Nw==
+     physical_name : .\FEN_Operation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_TB_SCCV
+     identifier : 0x4891031e014a5727
+     internal_properties : IQAAACAAAAC7d8/C1wZFrnI6gilAeKpoWB/sxEvhyfOYaUTQkWFE7c+jwid1TAz1+vd3PpeeBDny0kiJ8E1bzS6suA==
+     physical_name : .\FI_TB_SCCV.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Commercialisation_LotResa
+     identifier : 0x48d928d50161b08e
+     internal_properties : IQAAACAAAAAeWsrkC7YbLJsVG+AXcO/lQncRKgMSvGddNvnLjQIQlGGin4OOcnVYMMvl/xJfEd4XSBaiEKyXlg==
+     physical_name : .\REQ_Commercialisation_LotResa.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_ProcéduresGlobales
+     identifier : 0x48d96cf40131979a
+     internal_properties : IQAAACAAAAA3T/9jMXYCgu7rFcw3J+84T4tGsPwOg6JXy+OdV+lwV4sbpkg5OOV3ahAfbg0IxX4dyYGDT8nEvPJc
+     physical_name : .\COL_ProcéduresGlobales.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_InterfaceCommercialisation_Lot_2
+     identifier : 0x48d96b7d011ddee1
+     internal_properties : IQAAACAAAABa0sZW1Bn/d/tWkslC8m4yJEKdqpdlmKPMMmKfWRUqvMbmyV0GV7u1+IAuYzr7yAOAtPQQvKSZk4Wv
+     physical_name : .\REQ_InterfaceCommercialisation_Lot_2.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Intervalle
+     identifier : 0x4d6bdf8b038f25de
+     internal_properties : IQAAACAAAABM2lI5rq2c9yvLMf71NqqH1/RWQ/KrKjJjboCnce1YVETSjeCOHPrX20D8O1HVT4ahAX/CybTEtME/yw==
+     physical_name : .\FEN_Intervalle.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Menu_LienTheme
+     identifier : 0x48fe61bb0294d82f
+     internal_properties : IQAAACAAAAD9tQEouVhviEDs1OOKSvdo6bH7zmhz8/WqCqbj51hVwCQvWrvpcJnymnP8GVXQSoO8JBqn1qexo/Dueg==
+     physical_name : .\FI_Menu_LienTheme.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Menu_Param
+     identifier : 0x48fe61bb02a5d88d
+     internal_properties : IQAAACAAAAAV7QkAkUCH0Bj0PPvyQv9g8RmztNDcGUGuGwbcUAhn1q62xwDuJlMK4gsEEU3IUoukDHLfro+Zi+gWEg==
+     physical_name : .\FI_Menu_Param.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Menu_TitreImage
+     identifier : 0x48fe61bb02b6d8db
+     internal_properties : IQAAACAAAADjvwcqv15thrqS2hFY4G3+H8shxN5bdd8s191T6ASxD/FzCie98ie8ULmyo98m/DHKKhCx2KWzpfbkYA==
+     physical_name : .\FI_Menu_TitreImage.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Param
+     identifier : 0x48ff00fb01266e4b
+     internal_properties : IQAAACAAAADhPaGx58ygnJTpG8o1NZ3+eUEixWdwtShn/CWVUVA9sg+lOCbvG+lZGOZlIP8Gx3wbz5/l6Xd27iAK
+     physical_name : .\FEN_Param.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Tranche
+     identifier : 0x48ff0fee020ed102
+     internal_properties : IQAAACAAAABiii4+bEE3PzMOuiFqysIV2pIPwYORxD8GDeNaqSuG4cT6jVmaa9QqxWv6SyLj4Bu4bDxYZPzxa62H
+     physical_name : .\FEN_Fiche_Tranche.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Stade_COM
+     identifier : 0x48ff220101b36cff
+     internal_properties : IQAAACAAAAC++qrka1Y7g8vFIz9hlNmi7FNrol/2ulFebtL394zmq0TDItAn6d6DQgk98+X+ol9XSBaiMEw3Ng==
+     physical_name : .\REQ_Tranche_Stade_COM.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Situation_DernierMois_LancementCom
+     identifier : 0x4a228be102207bf5
+     internal_properties : IQAAACAAAACe5hoKCF0zMz8a5n0GBl1GfOzBMfdztrFzi9/vqq5rwIEGXcmW+biCefNvD+43FM/MeDBUeODdV1nz
+     physical_name : .\REQ_Tranche_Situation_DernierMois_LancementCom.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_NbTranche
+     identifier : 0x48ff677e02b3517f
+     internal_properties : IQAAACAAAABCqs5ezCHXX9OuWgEKaqLxwhMPD7inmqFMRCt3qW2mMDJIa3vkYM3r0edaK8JDADtYjNw4hJyRi42n
+     physical_name : .\REQ_Operation_NbTranche.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_NbLot
+     identifier : 0x48ff679f02b5d611
+     internal_properties : IQAAACAAAAB3A5ueA8IxWpZWHtUcJCwmqRvRgKoC89XC2R485+DzAjnHyuv5T3gTI+S/sCPiuG2GbuxVJBEnGXp49A==
+     physical_name : .\REQ_Stat_Lot_NbLot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_NbLotAutres
+     identifier : 0x48ff6b4e02b736da
+     internal_properties : IQAAACAAAAC/S9OmK9oZcj5uVn10zEQOOrvJ6mgcB7+IXUmbWdl6S+iULWqwxoGUWBmXmMtK0AU+ppQ9TCk/MUKwvA==
+     physical_name : .\REQ_Stat_Lot_NbLotAutres.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Commercialisation
+     identifier : 0x4949068901841d72
+     internal_properties : IQAAACAAAADCXPiLHPMCba3hx4zjXXyxSbDul/S7CtC9riP5V7+ElZeDHLOhGRWQmIHbMHq7YZSvFwVMMwIWBhfFQQ==
+     physical_name : .\FEN_Fiche_Commercialisation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : clsCouleurTable
+     identifier : 0x4949227901fb3d4c
+     internal_properties : IQAAACAAAAAkcOB8IgfdUcFEAMewoEA33F2ZycR9KKeMMVNbWVZFBThoF4/cRkuhrx3A7YyJunFumtIynrqzreNN
+     physical_name : .\clsCouleurTable.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_InterfaceAdminClient_Lot
+     identifier : 0x49492f95025f729d
+     internal_properties : IQAAACAAAAADmzsvfbJe5krH4XgTA2tJzQ/C2ypyd5IjhvAxoaqXxHEZ8L7TQJYiAbFTEuksGdLxJWWvEw0AeL5o
+     physical_name : .\REQ_InterfaceAdminClient_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Reservation
+     identifier : 0x49493ea900bb5784
+     internal_properties : IQAAACAAAACOFgoaOG0Dg+/qFs02Nn5D3ltHoRoPsiXOw9BTecOUb6IysaXKRC9tu51OH/4HxH8cyICESNDNR0nj
+     physical_name : .\REQ_Reservation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Reservation_Tout
+     identifier : 0x4964d04701087064
+     internal_properties : IQAAACAAAADotg4Fikmoww/HrUqhkwfELV7TYUeo4lqjdOxGDyoRiMYOgYSS3WRPYOXBXbx5I9oV/WPunZigkO3rZw==
+     physical_name : .\REQ_Reservation_Tout.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_SAV_Promotion
+     identifier : 0x4964d5d901db3237
+     internal_properties : IQAAACAAAAD4BLQgdrtRzaWYZPuEhPTGcrlRIhp9cHP/1v5UST3wuwu65Ula7vKeUHzMmXC1lk1K/k62GgYHATcR
+     physical_name : .\FEN_SAV_Promotion.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Table_ReserveEntreprise
+     identifier : 0x4964d9c9019e5bfc
+     internal_properties : IQAAACAAAAD6Mqa29DnfV9u2cumiUlpcVG+J8fYnjrE/JLyZaUxb4NDRzlgrT7JQBiJiA5qbqGNglNQwnIR58yUP
+     physical_name : .\FEN_Table_ReserveEntreprise.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_ReserveEntreprise
+     identifier : 0x4964da03033b4061
+     internal_properties : IQAAACAAAABdud1N0wjsYPBWHoPsxp9N4Z3w3+pQEaTadYxWUdfS6TtIEZ30AX3LykwAUW3Ri2l/q+Mhrauimpy2
+     physical_name : .\FEN_Fiche_ReserveEntreprise.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Table_Acquereur
+     identifier : 0x4964dcf004fbab79
+     internal_properties : IQAAACAAAAAfZ4eLid66SiajXQR/nxfw51iYHlJkZXQagSVpYgzXi/2G20s2K8TI4rj3tlXQ/TZVgcnL92Fc1Np0
+     physical_name : .\FEN_Table_Acquereur.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Acquereur
+     identifier : 0x4964dd06069e036d
+     internal_properties : IQAAACAAAABRrdFB1xzwbMS5C9qlpU0nYwJEXH5eU35if9p8gjmW6NaBOC5D+Kmpd4+18I+Wt2xrn+8VuaemnpC6
+     physical_name : .\FEN_Fiche_Acquereur.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Reserve
+     identifier : 0x4964ecd60079c55c
+     internal_properties : IQAAACAAAABnvy8zYUYSEgBxUUgD8zs/TdMi9h3+Q0qupz0JQdpBnszbjlCxUcBYTyMjwlkc6eLDWRFzX/n0bKKM
+     physical_name : .\REQ_Reserve.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ChargeOp_actif_selon_operation
+     identifier : 0x4965eb9b00f1284d
+     internal_properties : IQAAACAAAABRrdFB1xzwbMS5C9qlpU0rcypKESpSE6aw1xV7aYsaqROcCZ3wO0tlU5O18I+Wt2xrn+8VuaemnpC6
+     physical_name : .\REQ_ChargeOp_actif_selon_operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Personne
+     identifier : 0x4965f1c101cd2b26
+     internal_properties : IQAAACAAAAB8BHSG3Yz9DnW/5TK515n1jr/FMCsyZdBh9m4aJpV5AUfDorBFAc4hL6o3rcCBd0D5qvBYbg71dA==
+     physical_name : .\REQ_Personne.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Commercialisation_selon_Lot
+     identifier : 0x4965fec9010f15d1
+     internal_properties : IQAAACAAAADivBgrvFNijU2B5yxDfWGAo6j1eeR7bNxpgpOHh2xdBKDc7258nJp3sGm1g5qbATTPNyWs06K2pvflYQ==
+     physical_name : .\REQ_Commercialisation_selon_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Compta_old
+     identifier : 0x4966189f00ea01f0
+     internal_properties : IQAAACAAAAAudup62A3jY89Kdu2WlikmmhQHdxVGFlvVn6xHWVYzw26HZJBqi9zUR5/zv16npF98qOAkqLCtp+lD
+     physical_name : .\FEN_Compta_old.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_GestionRupture
+     identifier : 0x49668f2502079747
+     internal_properties : IQAAACAAAAAOmCQ32D9OqXE9gyhPeW2edoxFl6y6Yrr3MwBq1djn6dEsW54MZcO4rWZDd5afBTjz00mI90ZSwtMBDQ==
+     physical_name : .\COL_GestionRupture.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Reserve_tout
+     identifier : 0x49cb6744014440d7
+     internal_properties : IQAAACAAAAB0gDAscrdNQdG0UPeAsPlL45Ybw5YCyKnoyOuDsqNFHiAGlSc9/3KIe/bLnXy5ikFeisLCDgoDfbOd
+     physical_name : .\REQ_Reserve_tout.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Actualisation
+     identifier : 0x49cb72ad0187caa2
+     internal_properties : IQAAACAAAACh/WHxp4xg3FQp24p19b24Mb6+MwiGOzbrE1wjQZlOaYURiF6D8ux4sqRFYD/Gh7zbD1+lKTc2LmDK
+     physical_name : .\COL_Actualisation.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrestataireComm2
+     identifier : 0x4a1c7fad01fde9fb
+     internal_properties : IQAAACAAAADmguIMYx5zhIMtA9jfvku9cu+aZsmk/N35fpE5us0ZycRrVlwhLMtq2s3dx9pnCdZvIH7K+IRv7g==
+     physical_name : .\REQ_PrestataireComm2.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_SansNom1
+     identifier : 0x49cdf56e01619415
+     internal_properties : IQAAACAAAAA/R+drKX4aKgYDvSRf/7eMf8MuHeI+N8ZFZbLpqWtAssDOr38W+RnjnvQXVjXw3Ra1YSlrV8G8tPpU
+     physical_name : .\ETAT_SansNom1.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PSLA
+     identifier : 0x49f247b80111efec
+     internal_properties : IQAAACAAAADXL1/DUZZi4k7L9WwXB3Vl4RsWLBFq3+pi0Q3AiZ5J+sLhyFbL5zTcx8ttDu0oJd79KWGjLykkHBI8
+     physical_name : .\REQ_PSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_TABLE_StructureJuridique
+     identifier : 0x49ce3ec8065919ff
+     internal_properties : IQAAACAAAADYJFTAVptx7UU4hFskJNSmmnT/rwz7PmFuL+vak3WMc34CoU0yQmMtCFwseRAVNu3qHm6WOiYnIRcx
+     physical_name : .\FEN_TABLE_StructureJuridique.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StructureJuridique
+     identifier : 0x49ce43ab06c531d0
+     internal_properties : IQAAACAAAACvy1uV4p3yBX7IbKlAS3w+VfBXp2gLeQtcnV1n6HXLYctEDyNoSd45MRSuNkkI7jnwof9Jfz0mJw==
+     physical_name : .\REQ_StructureJuridique.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Comptable
+     identifier : 0x49ce452f06c71d03
+     internal_properties : IQAAACAAAACm/mLyoIVr+3fSLrXOfjYH/lsn17Kv8qlGZEUNm1Fk2mQMXw9QvmNxD3GW17Z/TIcEMHicIDg1L2HL
+     physical_name : .\REQ_Comptable.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_StructureJuridique
+     identifier : 0x49ce48b0027ccd48
+     internal_properties : IQAAACAAAAAnf+9zIQbSUt67BdynV18ix3tobsO2Ly59C6clgXiXsND+/+/2MhnF9H6v/p2YtW5tmdEzn7m0rOJM
+     physical_name : .\FEN_Fiche_StructureJuridique.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_TABLE_AdminClients
+     identifier : 0x49e26dc5132d4037
+     internal_properties : IQAAACAAAACW7hICEFU7y6ci3oX+bokGjIDDzuz/4nEFpn6vSr/Ay7U4kwMMPDpi3YeTJ8ZPfLfUAEhMcOjlX1H7
+     physical_name : .\FEN_TABLE_AdminClients.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : clsUserParam
+     identifier : 0x49e87abc01c6cb5f
+     internal_properties : IQAAACAAAACJFQkZP3QYJAwBoyJdzaWQkdaUfJPKz3LyAWySsWJdrn4tbHp3lYIYwuwdSCfu3xSzZydtUc/ORkji
+     physical_name : .\clsUserParam.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_XL_AdminClient
+     identifier : 0x49e89212015ef60f
+     internal_properties : IQAAACAAAADI8ICiyfDZWmHLYb71F3UZUnp8Wv1g28eSEOgWHpEnLCcfYmAt9u7hj+L74TwF6zTNhtRkUmJBwA==
+     physical_name : .\REQ_XL_AdminClient.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Lot
+     identifier : 0x49e8c1fa042e17f1
+     internal_properties : IQAAACAAAAB9mT0tc6hMQNC1V/aBsfmC1dm+KoZUQdjM9Rrzag4lHszrmkRJPFnhtDoJpHu6i0Bfi8PBDQsCeryW
+     physical_name : .\FEN_Fiche_Lot.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CExcel
+     identifier : 0x49ec788800adf0db
+     internal_properties : IQAAACAAAACVbYmAEcAHUJh0vHtywgUV0l3XkAQp91nA0I/MRVc6boRNXuf9PkPi2lNbv81I0gskjPJfLg8ZC2iWkg==
+     physical_name : .\cexcel.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Financement_PSLA
+     identifier : 0x49f2336500f98aab
+     internal_properties : IQAAACAAAAAp8U1EVYT7FMRoUJ/WVlzJ4zl3oILJp/nekLZSU1Hy1/a/6sMpIqmwhMGcPHG0bqdAoJ4jasvdT6wqJg==
+     physical_name : .\REQ_Financement_PSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Financement
+     identifier : 0x49f23a2f00b110b5
+     internal_properties : IQAAACAAAACf20tl8i3iFa4YHJkQuJg4yxZK5XZvn3EbYdzowAqEYxOmVStOGr1AwgWeBhlYHukAsY85jy0WFw==
+     physical_name : .\REQ_Financement.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_GFA
+     identifier : 0x49f23f0500b3f61c
+     internal_properties : IQAAACAAAABzP3+pxvnWWWLMYL30FaCu/TKlZ1ZXZ6l7pnu+z5/y8T2Au9X+1YSn6+L64j0E6jXMhdttWxn6ew==
+     physical_name : .\REQ_GFA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Login
+     identifier : 0x4a0c696a01ad3ed5
+     internal_properties : IQAAACAAAADZJVnJT6RI1Fwx81It3TUi0crGx77aj5ItF3wGWdRLR1tlNOIvEIqqVNpNeBceL+TjF1e9AR8eFhgy
+     physical_name : .\FEN_Login.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_AVenir
+     identifier : 0x4a0cacab04def4fb
+     internal_properties : IQAAACAAAAB4hDSg9jvRTSUY5HsEBNTBCGmPrIh5aAf4/2skqGiZChu7IPYJqX9vqftsGfA1Fs3Kfs42moaHgbeR
+     physical_name : .\FEN_AVenir.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_TABLE_Honoraire
+     identifier : 0x4e1f06cd071dcb76
+     internal_properties : IQAAACAAAACFHbmwITAXYKjkzOsCsZJwSMtMePlk/2GOEzBn8k+AYBf3ioOpne+2k6Tg995Ywnu0HAJPPj9JO1iGgg==
+     physical_name : .\FEN_TABLE_Honoraire.wdw
+     type : 2
+   -
+     name : REQ_Mission
+     identifier : 0x4a0cc7c213c2c53d
+     internal_properties : IQAAACAAAAB9BXWH3IPMfwCidkMi8w7AvZ1xHy7FgTH8J0q66a5Azr6tFhzv3HSBLRCQFG/yhFPqm+FXbQ/0dQ==
+     physical_name : .\REQ_Mission.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Interface
+     identifier : 0x4a0de88d00b70fbe
+     internal_properties : IQAAACAAAAC4xPKY2F8lKQkMuC9oyPgcho1Riw3NAANa5C+useJjRPSKNfmqmcz45tZIRSTh4hm2YipqdtBNQXfR
+     physical_name : .\COL_Interface.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_TABLE_Bilan
+     identifier : 0x4a0df8180253c687
+     internal_properties : IQAAACAAAADDW/tvPXIeJgx/YbwbwxudMU8Sc6eqs1on8et1ih/eBLLON+92wjhcG7+ZtFcW9/DHZSVvU83AuP4o
+     physical_name : .\FEN_TABLE_Bilan.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_AcquereurPourEnquete
+     identifier : 0x4a0f5aa300ca61b0
+     internal_properties : IQAAACAAAAAxUa3CK5ghAhZuSXDSR7sZWonS3KxrLAfCStbuorLC6h1zjXre1XZDAnRV9wm8a7OSCKdHNa3q
+     physical_name : .\REQ_AcquereurPourEnquete.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Lot_selon_acquereur
+     identifier : 0x4a0f6ecc025520be
+     internal_properties : IQAAACAAAABQrMxY/jPZZc1AfOOcjExOYjzfLisz5oEk0CBaiRyNNtjyuaVqKcM10HT0kWitnlVypuYuko6PiY+5
+     physical_name : .\REQ_Lot_selon_acquereur.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Lot
+     identifier : 0x4a0f74000909772a
+     internal_properties : IQAAACAAAAAi/FhrfJOizQ3Bp2yDPR8ECdTJedZDrBT9ZrSAXbmSax5eDSwyDqqTjE07eVrbQfQP92Xsk+L2ZrclIQ==
+     physical_name : .\REQ_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_TABLE_Acquereur
+     identifier : 0x4a0f74b3090e311a
+     internal_properties : IQAAACAAAAALk4OXldq2roL/yZD7G/Peq5sIVvhKz/oNX1Sjc8MErytVLDq3eoW1SJqLOtFUcaop3a3X+2VY0MZg
+     physical_name : .\REQ_TABLE_Acquereur.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_Commune
+     identifier : 0x4a0f7e47095e9c44
+     internal_properties : IQAAACAAAAC3z3/jsfaCAm5rlUy3p6+3WStoweFezzpvI4EYTF8GCGBgJfF8qs7E72vf7o2IRf6dSQEDz0lEPHLc
+     physical_name : .\REQ_Operation_Commune.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_DateReservation_Annee
+     identifier : 0x4a0f7e960960d12a
+     internal_properties : IQAAACAAAABnvy8zYUYSEh57RRxnl39lkc9o1ohyg6aDZ0FphNT7MFBoRemErZgyxR0Pvl3Y9S6tWRFzX/n0bKKM
+     physical_name : .\REQ_DateReservation_Annee.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Acquereur_CommuneOrigine
+     identifier : 0x4a0f86d909f213b5
+     internal_properties : IQAAACAAAAAgfJyIjuOJlZ3wzJPsHPweqsFngx0xxEceX503RPPkN7g2cT3WqdAGKMREQdhdbqUi1pb+wl5f2d9J
+     physical_name : .\REQ_Acquereur_CommuneOrigine.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Report_Service
+     identifier : 0x4a109eb101e480d2
+     internal_properties : IQAAACAAAACGHgISAGULGxdyThVunnZrBi/BqoVbjplswY0dgvn4U6TONeGul11pozUWt1bf7CekUBh8QNjVT0Hr
+     physical_name : .\REQ_Report_Service.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_Reserve_ParEntreprise_old
+     identifier : 0x4a10a08501faa56f
+     internal_properties : IQAAACAAAAC0wHDssveNARF0kDdA8BAETqF/AaLx6JNM527lUVe6gJk1rnh/hZ5UDk4wXTz5ygGeSgICzkpDPXPd
+     physical_name : .\ETAT_Reserve_ParEntreprise_old.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETATMOD_Standard
+     identifier : 0x4a10a09701fceead
+     internal_properties : IQAAACAAAADmPqKy4MWru7eSbvWOvlZKMPf1iCen3kEelYkWgfgbuKnJ9qDDqHxOdJT2l3a/jEdE8Ljc4Hh17yEL
+     physical_name : .\ETATMOD_Standard.wte
+     type : 21
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_Reserve_ParEntreprise
+     identifier : 0x4a10b61101a8d09d
+     internal_properties : IQAAACAAAABJ1clZ/zTYZMxBY+KdjUVPU77gadbuFyZb/MYVekDXw9LW5/eejfEFN4f9iGeun1Rzp+ctkY+Ohoii
+     physical_name : .\ETAT_Reserve_ParEntreprise.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ReserveEntreprise_Operation
+     identifier : 0x4a10d16301b0891c
+     internal_properties : IQAAACAAAAD2DrKi8DXba8dCfuWejkZdpkPdo+ZHKjFEfs+GWtfoEuLg8+M8zgdbFSMGh2avnFd0oOgskIiF/zEb
+     physical_name : .\REQ_ReserveEntreprise_Operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SAV_Promotion
+     identifier : 0x4a115fc4029cfd2a
+     internal_properties : IQAAACAAAAAY5j412jl4k1+3fbqxgy3pk7IspxSPJISxdoT80jiLRWwsX56MQD4JLcpQo4yJE8plTTOe7UhQwN0bFw==
+     physical_name : .\REQ_SAV_Promotion.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Trigger
+     identifier : 0x4a21df2d01bed96a
+     internal_properties : IQAAACAAAADiCq6+7MG3v7OOOqHqSoKLsqMhPy2fFqV17FmLkvOCOKAnsL7VXEEx08W6y6JjYJs47LzY5Hxx6y0H
+     physical_name : .\COL_Trigger.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_StadeAvancement
+     identifier : 0x4a21e0d902896254
+     internal_properties : IQAAACAAAACbF6+iNyblDtIaYongWASaWifNahgLyRPQ9HPh3ffWV/jfhpuJUvHgxO1nUHe+ZJlSsqgpUC07LU6MmA==
+     physical_name : .\REQ_Tranche_StadeAvancement.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Situation_DernierMois_TRAVAUX
+     identifier : 0x4a21ef91017ee2aa
+     internal_properties : IQAAACAAAAC3Q9vewwJxmlaW3hVc5JAXPg/E5hLqPbWCyLGcJnyDrWEmp/gu6OvoOW78xOMi+C3GLiyV5FFn2Tq4tA==
+     physical_name : .\REQ_Tranche_Situation_DernierMois_TRAVAUX.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Situation_DernierMois_LIV
+     identifier : 0x4a22915302cabf9f
+     internal_properties : IQAAACAAAAB9mT0tc6hMQNC1V/aBsejzqwAW9hEAfXTuIMOJit63i3JvXsAtHxx6VB4apHu6i0Bfi8PBDQsCeryW
+     physical_name : .\REQ_Tranche_Situation_DernierMois_LIV.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SCCV_Creation_DernierMois
+     identifier : 0x4a22929602ccae32
+     internal_properties : IQAAACAAAAC5xXnpr4Ro9HzRE7LNfZWDc5oQ9wiOF446UhRoUtLveMM6UwMCO8EtI7ut2Ld+T4QDN3edIT8+NnjS
+     physical_name : .\REQ_SCCV_Creation_DernierMois.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SCCV_Liquidation_DernierMois
+     identifier : 0x4a22b93802ce96b4
+     internal_properties : IQAAACAAAABMPLjPKJUkK/eNaF8rnuL0qZ45Ed29eD0FpZ9Ohsr2PRfoeoVRvGOuubss2CqbCsyNA6pESlCX
+     physical_name : .\REQ_SCCV_Liquidation_DernierMois.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Tranche_Situation_DernierMois_LancementCom
+     identifier : 0x4a22b991039bf2ba
+     internal_properties : IQAAACAAAAAgfJyIjuOJlZ3wzJPsHPwY8h3NCh+5eOe7DeR3e0L3O6THPCL9TJTw0uJEQdhdbqUi1pb+wl5f2d9J
+     physical_name : .\FI_Tranche_Situation_DernierMois_LancementCom.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Tranche_Situation_DernierMois_TRAVAUX
+     identifier : 0x4a22c1f403aeb5ef
+     internal_properties : IQAAACAAAADMKEgkeq9V2Vk8iF842MegGvuBI7hvkgHDiBAQU9VY3z+486NMAImpg81JdRQRMunmElq6BhILBQsl
+     physical_name : .\FI_Tranche_Situation_DernierMois_TRAVAUX.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Tranche_Situation_DernierMois_LIV
+     identifier : 0x4a22c2e603bc679c
+     internal_properties : IQAAACAAAAA9Wf1tM2gMgJD1F7bBcSgz60xKDico7dCKET12Q95tSgiBxFITZzw+FF7a5Lt6S4Afy4OBTcvCuvxW
+     physical_name : .\FI_Tranche_Situation_DernierMois_LIV.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_SCCV_Creation_DernierMois
+     identifier : 0x4a22c3c103cabea7
+     internal_properties : IQAAACAAAAABnYGRh+yAfPRJe+qVlQwPB/jaOeHMnZxEaberU9XSHX96z1+ivsSqgMq2wF+mp1x7r/8FyVdWzsBq
+     physical_name : .\FI_SCCV_Creation_DernierMois.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_SCCV_Liquidation_DernierMois
+     identifier : 0x4a22c8e103d5c155
+     internal_properties : IQAAACAAAACV4RUFG0A0ODgd734ZOWC7c+QEkKCkpSBYARCJi99oQ6UsDZEANz5WfPZiHPMyE8jHcztZZfPqYlT+
+     physical_name : .\FI_SCCV_Liquidation_DernierMois.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SansNom_PRomoComm1
+     identifier : 0x4a22d91603f81242
+     internal_properties : IQAAACAAAAAKQvbmhOmPB2tmglkyIioirMu5MD3TukmZyNGOe0GGjGxrNPp5hCz+1OxScwoLOPOQRAQAzFRJw/Vf
+     physical_name : .\REQ_SansNom_PRomoComm1.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Financement_1_pourcent
+     identifier : 0x4a231fe301df92dd
+     internal_properties : IQAAACAAAACAjhb94nGA6yfPNcIpK0cJoEYU+20DirIbryYWIlynOS/u4cQSEGMgGM0GDTTxq2KdBXvGtYCI+AXzfw==
+     physical_name : .\REQ_Financement_1_pourcent.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_DeblocagePSLA
+     identifier : 0x4a23394402a7b671
+     internal_properties : IQAAACAAAABziys/bUIuNjoX0QgDM9v75WyUhWYE1cgYXqAKWteWHHlwOe2kqauRS7+jIvk8CcLBdTVfY/3waK6Y
+     physical_name : .\REQ_DeblocagePSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_RemboursementAnticipe
+     identifier : 0x4a233d2e02a900df
+     internal_properties : IQAAACAAAADng+MNahV6jfYwZLE4ljxkt0K+l5g7DHINF4h3yo7YDwZ0P3OY8LNmzDe2LkEA9sF4KXfB94Vu7w==
+     physical_name : .\REQ_RemboursementAnticipe.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Participation
+     identifier : 0x4a23c41b010d0ea7
+     internal_properties : IQAAACAAAAAXb5+Dkdaioo6LNazXR4+RQW+qO+uen0r+Q62AccIf01VoPSnErN4+Ocm/zq1oZZ496aHj72lk3NJ8
+     physical_name : .\REQ_Participation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_selon_StructureJuridique
+     identifier : 0x4a23c485010fa9d8
+     internal_properties : IQAAACAAAAB8BHSG3Yz9DnW/5TK5Gb0VZnkkoIEsMQDdRsORyfIANNK4dU2wJWCXPbg3rcCBd0D5qvBYbg71dA==
+     physical_name : .\REQ_Operation_selon_StructureJuridique.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Comptebancaire
+     identifier : 0x4a23c6fc01d14b1e
+     internal_properties : IQAAACAAAABdZRUnvGOsX2DCVqNCkDpuS5gytRblqhX0pzBv7bA65GDWOSleGLdsxjGwNE8S5DPK+0H3ze/UVQ==
+     physical_name : .\REQ_Comptebancaire.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_CentreImpots
+     identifier : 0x4a23c81301d38d44
+     internal_properties : IQAAACAAAABUNIDnUK3cU8814Odj1kpMZtL7SaUrmW1/4mNt2ZjmcXg/wcyQeSuWUQPkYLLjQoTFO1IsUkiP
+     physical_name : .\REQ_CentreImpots.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_BilanStock
+     identifier : 0x4a23d717027a3532
+     internal_properties : IQAAACAAAAC7w3NnBWoG/nLP+WArC8PNrWdYPmjOT/qOU7DSilgPI4UYbXn0Kai+5QV7CuEkIdr5LX2HS9XIQHbQ
+     physical_name : .\REQ_BilanStock.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MDLC_TableOperation
+     identifier : 0x4a25135d0110c7c2
+     internal_properties : IQAAACAAAACd+R0NE0gsIDAVtxZhkXmhh7UyfpoomZDQwk5sWdN4ms/iv1dKKyAS2VXJxFva6yC/ayNhbeviWlz2
+     physical_name : .\MDLC_TableOperation.wdt
+     type : 20
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MStadeAvancement
+     identifier : 0x4d4f2fd308c44758
+     internal_properties : IQAAACAAAAARbZGBl9ywrIT5y5rlZRlHa0oowOOez7L9slcKaU0mierYxZHcTDlVY0v5MM9Wd6wr36/V+Wdm3tB6
+     physical_name : .\MStadeAvancement.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Situation_DernierMois_LIV_Graphique
+     identifier : 0x4a252c360124e247
+     internal_properties : IQAAACAAAACS3l6I75L/AH/Jb7Q7kyvvzK7YIIOil+tIZpEEcvXj/DEf9jxBkMYd1zKxK0YL7TrzrPJGfDgbGg==
+     physical_name : .\REQ_Tranche_Situation_DernierMois_LIV_Graphique.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FI_Graph_LIV
+     identifier : 0x4a252e8801f1f40e
+     internal_properties : IQAAACAAAAB0gDAscrdNQdG0UPeAsFBEthHt+C11NKv3lw4LseIV8cTfnApV7rzMxo7wnXy5ikFeisLCDgoDfbOd
+     physical_name : .\FI_Graph_LIV.wdw
+     type : 8
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_Simple
+     identifier : 0x4a2af709049a5972
+     internal_properties : IQAAACAAAACAHLyo7sOptb2QbPOMvFx0WqkLWVf1cJeVnsVtgTqvN/+cczvQpQJoXj4koXi9jkVC9rbe4n5/+T/p
+     physical_name : .\REQ_Operation_Simple.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_AcquereurAdresses
+     identifier : 0x4a2c1acb0224064c
+     internal_properties : IQAAACAAAAB5AXGz2IfIa2zeUq9OhBYSsc3Bd9ArvIoSp8gcOl3DgTTiERFmDYWoAiWkOEsW2Cfel+VTYRPwcQ==
+     physical_name : .\REQ_AcquereurAdresses.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Commercialisation_Resa
+     identifier : 0x4a2c470005cbb6ac
+     internal_properties : IQAAACAAAADqpPDz5GtKpVWZ3xRb5ZDtrQDWIRM+ongtNxGoL+0um4rnmN9N4EcszAVzxOIj+SzHLy2U+3qO/h/daQ==
+     physical_name : .\REQ_Commercialisation_Resa.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_EMail
+     identifier : 0x4a2c579e064b9e75
+     internal_properties : IQAAACAAAAC/x2frqf6aqoaDPaTff5eNGQMeU3JeU04M9ZJ9rqw3cIAdROoHOFpeTdW31rVwXZY14anr10E8NHrU
+     physical_name : .\COL_EMail.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Reserve_MultiEntreprise
+     identifier : 0x4a2d087e010fde6c
+     internal_properties : IQAAACAAAAA4QDBymcCJqhGbkW6F1JazkOtYgh1ilncAHoUcP9XPPKE05Ss+ieAzbWNrcYzVm2Sd1qQUotKxsA==
+     physical_name : .\REQ_Reserve_MultiEntreprise.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_EnvoyerMail_Reset
+     identifier : 0x4a2d643d01771e43
+     internal_properties : IQAAACAAAAD0vPw+ZQRF9o0nfXoxqKVDOJ/SOnmmTom68PpVMEwMnQLV8ADH6BHQwDe/JXj5/8hhEmjQ5pZ9/A==
+     physical_name : .\REQ_EnvoyerMail_Reset.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ReserveEnCours_OperationEntreprise
+     identifier : 0x4a2d65030179274d
+     internal_properties : IQAAACAAAADUosrB1gVEr3MjiSZNf9p5j2JXw1SHSnIXtxvZBsFwqO0sQ6b0Kh6vyJXXupidBz752UeK8UxczCnXUw==
+     physical_name : .\REQ_ReserveEnCours_OperationEntreprise.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Acquereur_Simple
+     identifier : 0x4a2e5fd50366d074
+     internal_properties : IQAAACAAAACT6wsfDWIOFhp3sShjk3uf9Sf8IS1yM+aCrdUGS3k2TXEMWQ1g5t7ch0PDwlnc6SKhVRV/Q93QSE74
+     physical_name : .\REQ_Acquereur_Simple.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Vendeur_Lot
+     identifier : 0x4a2e6a120368cf58
+     internal_properties : IQAAACAAAABptSk5H1Q4xKwhw4L9beXvi8Wi4o1w9XDyH0cVi1mKGCC5FIITFYa4/6edKMdOf7TTB0dNce/uZqiC
+     physical_name : .\REQ_Vendeur_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_CommVendeur
+     identifier : 0x4a2e6e560434761a
+     internal_properties : IQAAACAAAADbI1PHpYpm3lIv2YCL62NzjevAR/iKz7bs0ev+oysc4srDxpDRYKK0UycbqkHEgbrZDV2nKzUoIBYw
+     physical_name : .\FEN_CommVendeur.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_CommVendeur_simple
+     identifier : 0x4a2e6f9004364434
+     internal_properties : IQAAACAAAABNxVE4qaif+LD8xPP6WnVNWtXeVjwBZd0mcAGiUWMY2Ic8SUrQNeDxijP7X0XAWpOsFAq3xrfBs8A+yg==
+     physical_name : .\REQ_CommVendeur_simple.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ChargeOp_selon_operation
+     identifier : 0x4a2e9eff05b38c36
+     internal_properties : IQAAACAAAAAo9k5FSonoA88HbYrhUz44eS5klRH9IvCRV+w1xtAD6oxJfuVLIYwhaa4GVny5Y5pVvaMuXdjgUK0rJw==
+     physical_name : .\REQ_ChargeOp_selon_operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Table_REQ_ChangeOp_selon_operation
+     identifier : 0x4a2e9f1c06effdad
+     internal_properties : IQAAACAAAAA1QfXlu+CUmJj9z575GfHjf04Kosa265ZkrpTIfMCN6ZAtVBpn/D+1Q6uRPNNSc6gn05v5xVNKwvRe
+     physical_name : .\FEN_Table_REQ_ChangeOp_selon_operation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ChargeOp
+     identifier : 0x4a2ea36108b9a9dd
+     internal_properties : IQAAACAAAABnvy8zYUYSEh57RRxnl39kvwBUHHT0xVyscLvIZoUKrNfyn08icYw8LhwPvl3Y9S6tWRFzX/n0bKKM
+     physical_name : .\REQ_ChargeOp.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MDLC_Combo_Tranche
+     identifier : 0x4a318635013084d7
+     internal_properties : IQAAACAAAABVodVF2wD0ePhdrz5Z+REA9aHW7x0gbXw+mHKcWRT/M4J/BuglC0fLikwxXDPy0wiHs/sZpbOqopS+
+     physical_name : .\MDLC_Combo_Tranche.wdt
+     type : 20
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Avancement_selon_domaine
+     identifier : 0x4a31a729016b3da9
+     internal_properties : IQAAACAAAADhPaGx58ygnJTpG8o1Nd302WWgbB44PSj66NLISXz9nYQNWMZfKqlvrsClIP8Gx3wbz5/l6Xd27iAK
+     physical_name : .\REQ_Avancement_selon_domaine.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_SAV_Imprimer
+     identifier : 0x4a32b5660387dc3f
+     internal_properties : IQAAACAAAAAsSOhE2g/1eflcqD9Y+AgPbA0JsJ7VjJ8jicjPmjYh1VZdPuAnNZu5r0U4VTTx0gmGsvoaprKrpetF
+     physical_name : .\FEN_SAV_Imprimer.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_selon_operation
+     identifier : 0x4a32bf73028a21b7
+     internal_properties : IQAAACAAAAB3jz8jcbZCQi6rVQz3Z+/0v8hmzAX4NUyWaRmMaQ6PaCZDAtSpv15EDqyfLs1IBT5dicHDDwkEfLKc
+     physical_name : .\REQ_Tranche_selon_operation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Comm_Resa
+     identifier : 0x4a38338c01af9fd8
+     internal_properties : IQAAACAAAAA2cjJ8k86DtBOdk2iPzz+LuE/VdtFELXF7QgXDdxT88Im/AsC1y3qhS15td4rXmWaf0K4aqNS/vg==
+     type : 5
+   -
+     name : REQ_Comm_Resa_4
+     identifier : 0x4a38339f01b1e86a
+     internal_properties : IQAAACAAAACo0KDCKVA5OkHrQZ4V/el5qkuzgCNi10MtzsEuzfI8vDknflQ5w2yTeQybARwlyxQtZjSEMkIhIA==
+     physical_name : .\REQ_Comm_Resa_4.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_InterlocuteurSIE
+     identifier : 0x4a78e07a009f9a52
+     internal_properties : IQAAACAAAACC6g4eDGEXHxNumkHKqqKxIpvHkOGXylH5IGm9gvqtKcE4WwtUye1DMWfa64KDQPuYTBx4RNzRS03n
+     physical_name : .\REQ_InterlocuteurSIE.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Associe
+     identifier : 0x4a952c4e011173e8
+     internal_properties : IQAAACAAAACLEwMXFVo2LgJ/SRB7m3Nj/UfSZPvGS0JpOkIVR7fONOn7jlDB77BYQxcLulHU8SqpXS1Xe+XYUEbg
+     physical_name : .\REQ_Associe.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Banque
+     identifier : 0x4a953c9c011322c3
+     internal_properties : IQAAACAAAACz/7/pBrkWGaIMIP20KUy6j973L/gjAwQMd3+k82jCdD8q6cm+22JTM646ov1EKvUMRRutG1k6Ow==
+     physical_name : .\REQ_Banque.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Commercialisation_Annulation
+     identifier : 0x4a95689101697c7b
+     internal_properties : IQAAACAAAACX01Od+iXqHaYAFOEIUWZ+tzzME3ANyY63za9941b0T4xbaPjv18ht2e7m/hFQJvEIuYcxhzUeHw==
+     physical_name : .\FEN_Commercialisation_Annulation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Acquereur_Dun_Lot
+     identifier : 0x4a96f37502b00408
+     internal_properties : IQAAACAAAACw+LgKQSzXiGhhD2sUrwPEoE2ZBOnEiNwMWKuZ+Y3pxggrllyjiSId9BMSH3larnSzMnzMGlo5OA==
+     physical_name : .\REQ_Acquereur_Dun_Lot.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_XLPlanning_Tranche
+     identifier : 0x4a996a8401d11643
+     internal_properties : IQAAACAAAAABCZV8bezTPHzQmFeert9UnIXbSuh3b1eA9/AQQ0syT7J0LUpQWT6ZecI8malsNu8I6Fb7gvMFd4Ry/g==
+     physical_name : .\REQ_XLPlanning_Tranche.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Participation_HF
+     identifier : 0x4a9aca8200990e44
+     internal_properties : IQAAACAAAAAOqvo0WwZL/IslC9CnAgMVGOcYYlXIpAgNPOkh4tbGSoy3Csg1GtUmhpkVj+JvAc5nGGbS4JyHhg==
+     physical_name : .\REQ_Participation_HF.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Participation_NonHF
+     identifier : 0x4a9ad1d6009dae54
+     internal_properties : IQAAACAAAACeaLSHCM8+WaFNs3h/yfpW0TziTyEAksoTeO7yAdtAEZp+cZSC9ToDE2A27sZP1Qgjg/lYJxYiEmORnQ==
+     physical_name : .\REQ_Participation_NonHF.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : cXLCell
+     identifier : 0x4a9c4c0701a0003d
+     internal_properties : IQAAACAAAABCqs5ezCHXX9OuWgEKauLqjBsxvnujijE60MHQkvT9GStDFJr5GlTWxKSaK8JDADtYjNw4hJyRi42n
+     physical_name : .\cXLCell.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FENMOD_Master
+     identifier : 0x416c21d20f720bc2
+     internal_properties : IQAAACAAAABcKmIJnn2M5xvboU6lkW4lrdpf8dgNilI/S6XzjakUVXlUU/Zk4NxzLGmhsH6FH9YR8W/SuYSUhJFP2w==
+     physical_name : .\FENMOD_Master.wdt
+     type : 18
+   -
+     name : cCommResa
+     identifier : 0x4ab7946301076d0c
+     internal_properties : IQAAACAAAABbo9NHJQrmXtKvWQALa+PwO/dmYjnSQ66G7pSeVQtAwuX8oXX4AlG/iqibKsFEATpZjd0nq7WooJaw
+     physical_name : .\cCommResa.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_Reserve_ParLot
+     identifier : 0x4ab957850100a855
+     internal_properties : IQAAACAAAABfGwslsm2iVW7YXFlQyYC453DVMUx3ZHm2M6Ols6xwOqSWVR1sVwDJm1ZeRlkY3inA8U/5z+3WVw==
+     physical_name : .\ETAT_Reserve_ParLot.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Acquereur_Tout
+     identifier : 0x4ab9701601059fa8
+     internal_properties : IQAAACAAAADLU0PXVZp27kI/iVA72zMdRbuW0Lf6r7qcUTULSbsaROyNNCJv6YJCDdVLehEUMerpHW2XOyUYEAYg
+     physical_name : .\REQ_Acquereur_Tout.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_Reserve_AcquereursParOperation
+     identifier : 0x4abd43e6011bbbe4
+     internal_properties : IQAAACAAAADBXUHRR6xAvLSJO6rVVb3eoXGsAofMvchkf1CbpeO2VcHE1ZkIdvNRcIaFAJ9mZ5w777/FCRcWDgAq
+     physical_name : .\ETAT_Reserve_AcquereursParOperation.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Commercialisation
+     identifier : 0x4af70e8b00a1b30e
+     internal_properties : IQAAACAAAABxjTEhd7xQzKSZa/qFhU1LkwoK1BrCR942ODdTiVtsi0RnGsQt5utlE5P1kG+2l0xL/0+1GQcGfrCa
+     physical_name : .\COL_Commercialisation.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ListeTauxTVA
+     identifier : 0x4b210f262bf4d50b
+     internal_properties : IQAAACAAAAC1wXVlO2AUGBh9Tx55mVHgLdIsMh12mw6ExNGoOcAHV8AtfCLfG4Zo8gwxvFPS8yinUxt5RdPKQnTe
+     physical_name : .\REQ_ListeTauxTVA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Avancement
+     identifier : 0x4b225bb8153d65aa
+     internal_properties : IQAAACAAAABeptpKyB3zc/9apj1Gxu6TNq5FaXPtYGuRpDl1Ja/gv6ESVdlKB+T8461eTy731A+MuPAUuKCdl5mz
+     physical_name : .\REQ_Avancement.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Admin_PSLA
+     identifier : 0x4b518eee0fee05ed
+     internal_properties : IQAAACAAAAABqckbcK9gg/S2+se2LTacgYlJrwYNb960S88uxadP4YrnxJ7h4o6XM748oPN+cL92Lw27CauIiQ==
+     physical_name : .\REQ_Admin_PSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Contrat_PSLA
+     identifier : 0x4b5191af0ff0c7b6
+     internal_properties : IQAAACAAAABQrMxY/jPZZc1AfOOcjDjESv2HL8GV0Hfke9+GMJMgWyy8E5vwV1ZwYgoYkWitnlVypuYuko6PiY+5
+     physical_name : .\REQ_Contrat_PSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_TypeFinancement_OC
+     identifier : 0x4b51a111106dddca
+     internal_properties : IQAAACAAAADlMaW16zDkaMhNf+6piSHTZ6VQTI4QUexLHvZ1c6IDq7IcjRloIQDYm/shjGOio1h3o+splYN68iQO
+     physical_name : .\REQ_TypeFinancement_OC.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_TypeFinancement_1_pourcent
+     identifier : 0x4b51ab93106fe748
+     internal_properties : IQAAACAAAABmAmKM457zBAOtg1hfzJc9OKXdovMaaInJmuw7vgiuxtl+Y0+6Ajc8lF9dR1rniVbvoP5KeATvbg==
+     physical_name : .\REQ_TypeFinancement_1_pourcent.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_DeblocagePSLA_1_pourcent
+     identifier : 0x4b5204bf37a8bf79
+     internal_properties : IQAAACAAAAA5RflpLwTodPxRkzJN/QGPw0YgSLyek7qjGrcc8XwZ4i+TNjjJeH2J66NRWDf+zwSDt/cdob++tvhS
+     physical_name : .\REQ_DeblocagePSLA_1_pourcent.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_RemboursementAnticipe_1_pourcent
+     identifier : 0x4b5204dd37aa34f7
+     internal_properties : IQAAACAAAADP67v1Ar0SJZ4oDMmgf8z+J5cCSWpBn3Z+HwHSzMhsqpXy7TXCkIz1XZAOluloDtkQQR+pH11Gxw==
+     physical_name : .\REQ_RemboursementAnticipe_1_pourcent.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_XLComm_Synthese
+     identifier : 0x4b56247701165f31
+     internal_properties : IQAAACAAAAC2znLisPWbq4eCPqXeTmYdhgLj6y+NSP9cGSwSMfxpaQycE5tghVieVUPmx6ZvXJc04Kjs0EhFP3Hb
+     physical_name : .\REQ_XLComm_Synthese.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_SansNom1
+     identifier : 0x4b8b01b2041339f8
+     internal_properties : IQAAACAAAACj+xsPHVI+xqonwZjzY8tm25dqHiM+/6ojyk73gvuYYxyI3YlkJKux6JKzMslMebLRBUVPc+3gWF7I
+     physical_name : .\REQ_SansNom1.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_Resa
+     identifier : 0x4b8bd64d00b5b9f1
+     internal_properties : IQAAACAAAADXk5PdOuUq3eZA1CHIIS06YYyZ1g4f/zLUVySeih54lm+yuafZDLdaOL4mvtGQZrFIecdxR3Ve3w==
+     physical_name : .\REQ_Stat_Lot_Resa.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_Resa_N
+     identifier : 0x4b8bde5400b71420
+     internal_properties : IQAAACAAAACGIkJsgz6TpCONo3g/tqPYVo1t1Dk0qLQgOnbHWBctXjjLFvyDBV7XikW9J3rHqXaPwJ4qmCQPDg==
+     physical_name : .\REQ_Stat_Lot_Resa_N.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_Resa_Nm1
+     identifier : 0x4b8bde9000b9fe13
+     internal_properties : IQAAACAAAADA6IjaMeghwrlzOYbtvDVe9AHRziPyyg6LJp7vu7jYqILdwKLpQexxENvD2TQ9M/w1bsx8SmpJyA==
+     physical_name : .\REQ_Stat_Lot_Resa_Nm1.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_Resa_Nm2
+     identifier : 0x4b8be2b001b41ac5
+     internal_properties : IQAAACAAAAAtXdkuD/T9DiJatQz2Yz/9NPWa8DyjdtPQN+G6yfQScrvpewSQ88Jvzoh5i+XQX6fm5ItjKbH2
+     physical_name : .\REQ_Stat_Lot_Resa_Nm2.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_NbLogt_PSLA
+     identifier : 0x4b8be6ac01b6aa3a
+     internal_properties : IQAAACAAAACe5hoKCF0zMz8a5n0GBq5T1pe1XKEzhoW0GntWuqDt/haYE9u0VWEZw22eD+43FM/MeDBUeODdV1nz
+     physical_name : .\REQ_Stat_NbLogt_PSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_NbLogt_HorsPSLA
+     identifier : 0x4b8be75a01b851ea
+     internal_properties : IQAAACAAAABOajp0m8aLvMtlyxBnzpvggGxcpsOqkvbGsJpjhy0bTC7JtL61APh/Ym1VT6KvQY6n2KYSoNzHRg==
+     physical_name : .\REQ_Stat_NbLogt_HorsPSLA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_Resa_PSLA_N
+     identifier : 0x4b8be9a401ba4646
+     internal_properties : IQAAACAAAABxOYWsPdzjDMwAaIfuXcWGYattZoIIm236Yw4sugmEPBdbDm/9eR4ny5R/uHq8Zp9YuKYrUiM1J3Ri7g==
+     physical_name : .\REQ_Stat_Lot_Resa_PSLA_N.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_VEFA_N
+     identifier : 0x4b8bfb7002a0c877
+     internal_properties : IQAAACAAAADokOACaRB5+oErAd7VVA1m+jMrTqt6Sk7mtAlk0qe1dsxnThRjYUL56OPbwdxlC9RtJnTE8oJh4A==
+     physical_name : .\REQ_Stat_Lot_VEFA_N.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_VEFA
+     identifier : 0x4b8bfc2e02a2ae78
+     internal_properties : IQAAACAAAABdZRUnvGOsX2DCVqNCq6bLA45AE+5tcUNtY4aIw4Jsr5O2iQn43M2OfUiwNE8S5DPK+0H3ze/UVQ==
+     physical_name : .\REQ_Stat_Lot_VEFA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_LeveeOption_N
+     identifier : 0x4b8c052b02a4cd8e
+     internal_properties : IQAAACAAAADG4oKsw/7TZGPNY7j/dmOY8Eg+3rsqOuUGXtqeBawy00wn7pRjfAgXygX95zoH6TbPgN5qWGRPzg==
+     physical_name : .\REQ_Stat_Lot_LeveeOption_N.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_Lot_LeveeOption
+     identifier : 0x4b8c053d02a61323
+     internal_properties : IQAAACAAAADWkpLcM+4j1LP9swhvxrOoxHLVqtWYiFGaJvaufM2ZUm/Ckw98zkznmlVNV6q3uQY/cM56SHRf3g==
+     physical_name : .\REQ_Stat_Lot_LeveeOption.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Stat_NbPhase_Loc
+     identifier : 0x4b8c05de02a887fb
+     internal_properties : IQAAACAAAAAiot49GuOKeT1DrhXxeBjWFVl9K3O4bFKXtVU2NTnTZbHlH1YS/K1Y55FykuzZVJr78ZhWJL75
+     physical_name : .\REQ_Stat_NbPhase_Loc.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrestataireOperation
+     identifier : 0x455a7b2817016557
+     internal_properties : IQAAACAAAAATa4ufjeKOlpr3MajjYkc1qf0E7CVIGcjvFU7zXu+OAIDu40uWimFT4swoQdlcaaIh1ZX/w11QyM54
+     physical_name : .\REQ_PrestataireOperation.WDR
+     type : 5
+   -
+     name : REQ_FraisFinancierPub
+     identifier : 0x4bc9db2b10dbb122
+     internal_properties : IQAAACAAAABzP3+pxvnWWWLMYL30dyCK9c4/78CD4VXLI0Hb5ZI2GS3GnbVaR9Z9dQD64j0E6jXMhdttWxn6ew==
+     physical_name : .\REQ_FraisFinancierPub.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_HonoCommHFFacture
+     identifier : 0x4c015958155e384c
+     internal_properties : IQAAACAAAABotCQwZkshHRVolEu0tOSyMqgpxo43rpkunPafNRJHNwHh5vDzb/X9VCgc6YCFRv2aTh5mavb3caeB
+     physical_name : .\REQ_HonoCommHFFacture.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ProfilClient
+     identifier : 0x4c17c5700768d362
+     internal_properties : IQAAACAAAACPF3cbOW4KGhZzTRRvz0cc/3tMpLQSlzIVMc91hk5xhV9ZcH6Tohf7nqSHRiXg7SalURl7R9HMRErk
+     physical_name : .\REQ_ProfilClient.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_GFA_2
+     identifier : 0x4c362c16024b4a68
+     internal_properties : IQAAACAAAAAceJiUit9FSSmsWA8IaKq0VgAXTEw3niWd4W1XVAq55bAXiBYNG5P51JjaJcRBAjlWgsrK9mJb1dt1
+     physical_name : .\REQ_GFA_2.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ReducGFA
+     identifier : 0x4c364ef800f68d38
+     internal_properties : IQAAACAAAAB7gzOnxSrGPjIPuSBry0MUy1w6zKEEQeAC2zskirCBugKHfihV+zaslux7SiHk4Rq5bT1Hi5WIgLaQ
+     physical_name : .\REQ_ReducGFA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Financement_2
+     identifier : 0x4c3764b5072819cc
+     internal_properties : IQAAACAAAAAQWNgKYRhx8okjCdadVTnBDqzuMq2ImZgPcEZuxaO7+/9VLAZzOqhD6bQTieRtA8xlHnzM+rqZmA==
+     physical_name : .\REQ_Financement_2.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_VersementDepotGarantie
+     identifier : 0x4c3f37f70140b60c
+     internal_properties : IQAAACAAAABzD5d6b+7dNuqiCqFId6RJ2dnC/LzXadPARzehSUI9k1mXzuNxnuliR0xVRZCWDMF6WsABiPUDdYZ08A==
+     physical_name : .\REQ_VersementDepotGarantie.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CMail
+     identifier : 0x4c45883804bc3edb
+     internal_properties : IQAAACAAAADLU0PXVZp27kI/iVA723MaS4gSzbewQVQLDsmPUtTPK/LMNeGA0tCqXJaLehEUMerpHW2XOyUYEAYg
+     physical_name : .\CMail.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CPJ
+     identifier : 0x4c458e1805a83045
+     internal_properties : IQAAACAAAACsyGjEWo91+XncKL/YeMiIZrlLhOX5MMvaL6k5Q91w0hv1jlgv2OZoSoL41bRxUokGMnqaJjIrJWvF
+     physical_name : .\CPJ.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MPrepareMail
+     identifier : 0x4c45a09c077283d6
+     internal_properties : IQAAACAAAAC/S9OmK9oZcj5uVn10w2DM+OG+xFsG3RfEudDil+PAeWPj+hcNvTfUrQYAecxK0AU+ppQ9TCk/MUKwvA==
+     physical_name : .\MPrepareMail.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_EnvoiMail
+     identifier : 0x4c45acfb08bcda1a
+     internal_properties : IQAAACAAAABP1zdb+S7KWtazDdSvj4dgn4jqVSZgLUwRXo2UfgID6FNTCtwRIAZAKshHhmWgrWZlkdk7h5GMhIqk
+     physical_name : .\FEN_EnvoiMail.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrepareMail
+     identifier : 0x4c45bfdb08c1926b
+     internal_properties : IQAAACAAAAAOqvo0WwZL/IslC9CnVI/FwCt+PglswhylvoSOjMp8TJKnGhjtxF/UXLcVj+JvAc5nGGbS4JyHhg==
+     physical_name : .\REQ_PrepareMail.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PreparePJ
+     identifier : 0x4c45bffe08c31b23
+     internal_properties : IQAAACAAAAAJlYmZv/SYpIyBI6LdTcWW2X7CZNUidxZ3cfsdVCMuiVu30pzVET5ySG79yKduX5Qz56ft0U9Oxshi
+     physical_name : .\REQ_PreparePJ.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_PrepareMail
+     identifier : 0x4c45c1cf0a1734c3
+     internal_properties : IQAAACAAAAAodORwJgvhXdWoVAv0dCT2csTDim4T2lFsupLsvqOCbd3XiB71cQfFUEzcKcBFBj1ajt4mqra3sedB
+     physical_name : .\FEN_Fiche_PrepareMail.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrepareMail_A_Envoyer
+     identifier : 0x4c45e8810fe28769
+     internal_properties : IQAAACAAAABptSk5H1Q4xKwhw4L9bSXzCzYsuMTu08rD3WhIYuipMZt/EsStpFFJy2vdKMdOf7TTB0dNce/uZqiC
+     physical_name : .\REQ_PrepareMail_A_Envoyer.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Delete_Mail_envoye
+     identifier : 0x4c4ca9d600cb378c
+     internal_properties : IQAAACAAAAAKtsbgF0oHIZpTuea9DMUOCIirJDfelE1V0Nsr/ZYmTsGOQz/MEmgpOKMbwWylS+UbVCqeFKCDgg==
+     physical_name : .\REQ_Delete_Mail_envoye.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_IDCommercialisation_courante
+     identifier : 0x4c4cf40f04d4272e
+     internal_properties : IQAAACAAAADsCKiEms+1ubmdd6xcajKIojcNrYeXzlVQ9vbpbr4ZoTmLfCppkil1a81hssdoclJG8rra5nJr5SsF
+     physical_name : .\REQ_IDCommercialisation_courante.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Planning_Decaler_Date
+     identifier : 0x4c5a031605723945
+     internal_properties : IQAAACAAAABiii4+bEE3PzMOuiFqykIK9Dr/LW0BeGOSjXgcrO8WBCeh2kSzrDGBvAR6SyLj4Bu4bDxYZPzxa62H
+     physical_name : .\FEN_Planning_Decaler_Date.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancement_Planning
+     identifier : 0x4c4f7885023b92a7
+     internal_properties : IQAAACAAAADvuwMWu0qpwg7epm2EM5IdmgXOxB7XWQE2N+sScsRPqW4Ko9zKRa69pm9nC1zaQPUO9mTtnJmvofLgbA==
+     physical_name : .\REQ_StadeAvancement_Planning.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_StadeAvancementPlanning
+     identifier : 0x4c4fa5a00484c548
+     internal_properties : IQAAACAAAADHX0/TQaaysr6bZfyHt59C59zW2El02dRpagYJsySNPiGFwFbPGQga9D4vnn24lU5N+bHT/xkUDAIs
+     physical_name : .\FEN_StadeAvancementPlanning.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_Planning
+     identifier : 0x4c50f44501d7c7df
+     internal_properties : IQAAACAAAACN/XmOb1Rd7kI6lSyW2989CxgGPADxLuhmdSv/ZsmTDM2VTzAE7oq3NiiZq8XwvwdGRGsDiRFW
+     physical_name : .\REQ_Tranche_Planning.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_Tranche
+     identifier : 0x4c50fb87022422a9
+     internal_properties : IQAAACAAAACGHgISAGULGxdyThVunrZqEGKvMhM1IFf0LMZ9e4JP8GBgZz+8tUn1lPRWt1bf7CekUBh8QNjVT0Hr
+     physical_name : .\REQ_Operation_Tranche.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Avancement
+     identifier : 0x4c51df48037ecd3d
+     internal_properties : IQAAACAAAABH389TwSYyMj4b5XwHNx/HAeP4In5+v0Jdncx9ccGSMJ58CdWoe25EZ7uvHv04Fc7NeTFTf5mUjIKs
+     physical_name : .\FEN_Fiche_Avancement.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancement_DatePrevi
+     identifier : 0x4c5a093e065544ab
+     internal_properties : IQAAACAAAAC7w3NnBWoG/nLP+WArCwPKS2d+kfWuozaPGsqRXVeCvEmpGI4Df3sFPMa7CuEkIdr5LX2HS9XIQHbQ
+     physical_name : .\REQ_StadeAvancement_DatePrevi.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Min_StadeAvancement_Promo
+     identifier : 0x4c5a1b2007502120
+     internal_properties : IQAAACAAAADuNqq6mM2jo4+KNq3WVv6fjrZzfSrhSNtifWRlRTVOBIdhYgxrmbYYDxkO/55nZJ886KDk6HBt5ykD
+     physical_name : .\REQ_Min_StadeAvancement_Promo.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Max_StadeAvancement_Promo
+     identifier : 0x4c5a1b3f0752994e
+     internal_properties : IQAAACAAAABaZhZQR3pX2OdB1yzDaCtJkjoA/OVI2kEC6qQx+Ve79PV6y/cCuwnw+Lsps86TZbJLBFruxPDTUg==
+     physical_name : .\REQ_Max_StadeAvancement_Promo.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Commercialisation
+     identifier : 0x4c5c3d66068fac87
+     internal_properties : IQAAACAAAAB2jjIicLVb60fC/mUeDgbdjm/zjgBrUvGk35OxJ9nEfrErlBoJFyHnjWPGB+YvHNf0IGisEAgFf7Gb
+     physical_name : .\REQ_Commercialisation.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_TMA_Nb
+     identifier : 0x4c5c3ddb069176a8
+     internal_properties : IQAAACAAAAAVXd0fBLsUJ5gqDsuaWUr425YLCTqpj27CC2CiJy76zCtwV2uQCyAb96oYjOdqDNsSQxmvBbecnQ==
+     physical_name : .\REQ_TMA_Nb.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_Tranche_Adresse
+     identifier : 0x4c5c5a1a075dcd3d
+     internal_properties : IQAAACAAAABNxVE4qaif+LD8xPP6WfOFcm/kkO8Yz3HepWucKv4BbGEnuhPZOYXMjTKU5kbAWpOsFAq3xrfBs8A+yg==
+     physical_name : .\FEN_Fiche_Tranche_Adresse.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Lot_Adresse_SelonNatureAchat
+     identifier : 0x4c5c5d630909a1b9
+     internal_properties : IQAAACAAAACPG6O2W6qJ4i5+Rg1k0wX/b8l2pDPqvSUia8ssbeZ32X4ioyTKfMY5Ls/eXPw64BUuloTNvLnPQVKAjA==
+     physical_name : .\REQ_Lot_Adresse_SelonNatureAchat.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_REQ_Promo_Acquereur_Lot
+     identifier : 0x4c5f137f07572e51
+     internal_properties : IQAAACAAAABWrtJC0BX7C2dinkU+LmY6YE7d1rOJjHeLr1Q7g31mzM/WyZUOJzNZZMSmZwYPPPeUQAgMsKiln5G7
+     physical_name : .\FEN_Fiche_REQ_Promo_Acquereur_Lot.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Promo_Acquereur
+     identifier : 0x4c5f158108de05f2
+     internal_properties : IQAAACAAAAB+CJRnaO/eOQEtk1ifqFGA/TrIf1hXRIxFk4A3lpIJxHUKueg+1sCHV7CICKdvNegD41n4h/YCcoNx/Q==
+     physical_name : .\REQ_Promo_Acquereur.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Tranche
+     identifier : 0x4c65889602217a01
+     internal_properties : IQAAACAAAADfm4ulMu0i1e7xbuBZGwhkI6ibcSKxgBxiS14F9KRwnrOHfBbj/ud+FEvFNAa3XqlAcc95T21W1w==
+     physical_name : .\COL_Tranche.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Operation_AvecAlerte
+     identifier : 0x4c65a3f602896a2a
+     internal_properties : IQAAACAAAAAHn4+Tgebycv5bpTxH918Ij+hUnXr0qbykBJl3Vk30u4JhBOor9kDYiuBvXj341Q6NufETv1lUzMJs
+     physical_name : .\REQ_Operation_AvecAlerte.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Tranche_AlerteStadeTexte
+     identifier : 0x4c65cda700dc44d7
+     internal_properties : IQAAACAAAAD/u+slkgFgg30mDkqDokaDW0x4wzbl4AUgAbi5xZa6UDQAx7vCyiWCZYTxuIJxkVlWBU/574129w==
+     physical_name : .\REQ_Tranche_AlerteStadeTexte.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : TEST_TABLE_Operation
+     identifier : 0x4c6976050109bf2b
+     internal_properties : IQAAACAAAAAeWsrkC7YbLJsVG+AXtWtjsHFldtHsS8S+vgkFM1iif/MHcrDFC5AD7Qjl/xJfEd4XSBaiEKyXlg==
+     physical_name : .\TEST_TABLE_Operation.wxt
+     type : 17
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_XL_AdminClient_0
+     identifier : 0x4c6eacd4047072df
+     internal_properties : IQAAACAAAADL94ehzvHeWl0W+qcGSnrKLYVry+wnrpgmGXu1iO8jQX7CAdE+u79a1OfUCKtmCCDUjdNlU2FCww==
+     physical_name : .\REQ_XL_AdminClient_0.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_XL_TMA
+     identifier : 0x4c6eb1b004756dd1
+     internal_properties : IQAAACAAAACaFKCjNNsadaVJL8QrFMj6dNY3sZBXkrCxWWVBShJNfOKlyiF3v0/gnQLfnTPzqVyXf/1ESyo+Lk+NmQ==
+     physical_name : .\REQ_XL_TMA.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Subvention_Simple
+     identifier : 0x4c7012e602491df4
+     internal_properties : IQAAACAAAABG3sJSwCXLW9eyDtWuXvaxdh75weQ56A85A3RDNH1kN1JDANapnT5mARcW95afrGdkkNg8gJiVj4Gr
+     physical_name : .\REQ_Subvention_Simple.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancement
+     identifier : 0x4caa085c02b33749
+     internal_properties : IQAAACAAAABCqs5ezCHXX9OuWgEKaiLw3BMjnbkDxlW7efBQS//CdD+cdy/gCYyYQmbaK8JDADtYjNw4hJyRi42n
+     physical_name : .\REQ_StadeAvancement.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_ArchiveStadeAvancement
+     identifier : 0x4cb3252702b9426a
+     internal_properties : IQAAACAAAADRLVHBV5xw7EQ5i1olJW0k2SqCa0T+Y06ARPgyoaqz56B5YHb7ZlggzrCVcA8WN+zrH2+VOScmHhA6
+     physical_name : .\FEN_Fiche_ArchiveStadeAvancement.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_INSERT_ArchiveStadeAvancement
+     identifier : 0x4cb3274704978ff6
+     internal_properties : IQAAACAAAACrZ7+yJzYVfsJqUpnQb5rMNjkrsvPCz3/ERjV+scbJX1Fib6x6Am696ZLS22iudKlCopg5QD1LPV6cqA==
+     physical_name : .\REQ_INSERT_ArchiveStadeAvancement.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_ArchiveStadeAvancement_Export
+     identifier : 0x4cb399400700b472
+     internal_properties : IQAAACAAAABUoNBM0hftYfFUcNegUPCm9urd1sG3OsHfB25VbaQVFvfcr3+QlSPvmCwQ/ZyZqmF+quIirqqjnZO9
+     physical_name : .\REQ_ArchiveStadeAvancement_Export.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_Envoi
+     identifier : 0x4cb7047300fc8266
+     internal_properties : IQAAACAAAAC4xHRgNnsRDWXYJLvERNSDiM3fQvlVyOs90zdcUZdQnmG+6f2GsXWJW3ns2bB1Vo0KPg52WsbHQXfR
+     physical_name : .\ETAT_Envoi.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_Interface_Operation_Tranche
+     identifier : 0x4ccaaf50013663cb
+     internal_properties : IQAAACAAAADL94ehzvHeYVrUWKVM71Ci77ceXfb9b4QZJ3gDPCkJmNlata3SIEjdtUiiOlUc0h3UjdNlU2FCww==
+     physical_name : .\REQ_Interface_Operation_Tranche.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETATMOD_Portrait
+     identifier : 0x4ccac3220183d1a2
+     internal_properties : IQAAACAAAABXExNdumWqXWbAVKFI8eixx73Rz5LBe59tV2oUXlb4Nxtso0++22GAA06mPlEQ5jHI+Ufxx/XeXw==
+     physical_name : .\ETATMOD_Portrait.wte
+     type : 21
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_AvancementSuivi
+     identifier : 0x4cd1fe8e02416583
+     internal_properties : IQAAACAAAACT6wsfDWIOFhp3sShjk7uZFc9+TrWil7LHiaN6UxXYZ9k9RNIvD+KaWSEDwlnc6SKhVRV/Q93QSE74
+     physical_name : .\REQ_AvancementSuivi.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_IDListeAvancement_selon_DateReelle
+     identifier : 0x4cd215290356b240
+     internal_properties : IQAAACAAAADfJ0fLSZ56iubjHcS/X/emj++UY5d2OzKvKjSvvKVYNptrfmCxQ9U9YDIX9pWQvXYVwYmLNyEcFBo0
+     physical_name : .\REQ_IDListeAvancement_selon_DateReelle.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancementSuivi_DateReelleMax
+     identifier : 0x4cd2cf3901837fd6
+     internal_properties : IQAAACAAAADRmZnLIF8wM0TmSpfml3JX4f2VscxvBYEHW3rShu6eiQ1eFd2sV3uaaeTM0CMuwA8mXz2LOXtY2Q==
+     physical_name : .\REQ_StadeAvancementSuivi_DateReelleMax.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancementSuivi_NextDateRevi
+     identifier : 0x4cd2fab7022165fa
+     internal_properties : IQAAACAAAAAgfJyIjuOJlZ3wzJPsHMCkqqAbq80H/iX0nohypSVWmQH/oE41RB3X2sKQQdhdbqUi1pb+wl5f2d9J
+     physical_name : .\REQ_StadeAvancementSuivi_NextDateRevi.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_IDListeAvancement_selon_DatePrevi
+     identifier : 0x4cd2fc5800e7c35f
+     internal_properties : IQAAACAAAACMNES2zfzNfgWvdUIp0rWDxk8tOWdwhKD1kKZ81/zscL7BeOj+zIWKGi2HHXDxh1DpmuBoXh4FBA==
+     physical_name : .\REQ_IDListeAvancement_selon_DatePrevi.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrepareMail_pour_Etat
+     identifier : 0x4cd9d924015bb680
+     internal_properties : IQAAACAAAACY5BQAFlsxLQV4RBtk5LRdqDx70AX7MsWUumwvhNR3i1tdCty3rj5yfddMuVDV9i2qXi5WeubnYVfx
+     physical_name : .\REQ_PrepareMail_pour_Etat.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : cMantis
+     identifier : 0x4cee8287012601ee
+     internal_properties : IQAAACAAAAD/u+sFUg1C9Y44fHkwieYuL7ddtayvhn4ch/RjGVIo6uurnLZBGECFGVa+Jnn4/slgEW/Z74129w==
+     physical_name : .\cMantis.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Mantis
+     identifier : 0x4cee873d02446871
+     internal_properties : IQAAACAAAAAEkjoxprWU/0OT2RZd7mKxtEzBv+FjJgQ1iDZZTuKnYb9lGllHD5qNVtPuY+kt9y7JKRe6wbzMvNkHAw==
+     physical_name : .\FEN_Mantis.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_StadeAvancement
+     identifier : 0x4cf142c50319e5a7
+     internal_properties : IQAAACAAAAADmzsvfbJe5krH4XgTAwvPJdcKzrPG+xb+1bRnSvipYkqh+K7TTSzMt7OzEuksGdLxJWWvEw0AeL5o
+     physical_name : .\FEN_Fiche_StadeAvancement.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_StadeAvancementPlanning_A3
+     identifier : 0x4cf96e1d012cf716
+     internal_properties : IQAAACAAAACe5hoKCF0zMz8a5n0GBg7OcO4vP/mdDPMhsPynYQkOuMI3ZDI9woGNSMi+D+43FM/MeDBUeODdV1nz
+     physical_name : .\ETAT_StadeAvancementPlanning.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_SansNom2
+     identifier : 0x4cf96f750131362a
+     internal_properties : IQAAACAAAAB3jz8jcbZCQi6rVQz3Zy/0b4t299ymT65MMY2CSby5KfX2p3cO29mTXmzfLs1IBT5dicHDDwkEfLKc
+     physical_name : .\ETAT_SansNom2.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : COL_Planning
+     identifier : 0x4cf97d80013f12f7
+     internal_properties : IQAAACAAAAAWbpKCkNW7SyeiXgV+7qZ6uFZNYmb5yPetnJgbqW2CYLIPtLql6xMJDARmp0bP/DdUgMjM8Ghl39F7
+     physical_name : .\COL_Planning.wdg
+     type : 7
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_Fiche_AdminClient
+     identifier : 0x4d24b3e302a7455d
+     internal_properties : IQAAACAAAABNqc1dw1g8MCAl52YRAelSvULmumYWF4om0lzUu2Atit3A/ak0JyJubIrZFOsqG9DPezNRfZuSioym
+     physical_name : .\FEN_Fiche_AdminClient.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MAvancement
+     identifier : 0x4d4f358c0965a54b
+     internal_properties : IQAAACAAAABcuNhUyh+FCWlsmE/IqNQYvpi/R2oLfmGKH2pKs2U4Sy6m1UGutNUvNp5M5YSBQvmWQgoKtqKblZu1
+     physical_name : .\MAvancement.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CStadesAvancement
+     identifier : 0x4d50045c01107e41
+     internal_properties : IQAAACAAAADq4hYGZEkvJwsGojlSwiqI9P7nWjcVCItogTK9kTLDR1qu+a029zs/em6SUyrr2BOwZCRgbPTpY1X/
+     physical_name : .\CStadesAvancement.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CPlanning
+     identifier : 0x4d68447c01ad8d78
+     internal_properties : IQAAACAAAADLU0PXVZp27kI/iVA721Ogw8iAnM1AhRhw73MecsG8GqoR9KJTJdSUgnirehEUMerpHW2XOyUYEAYg
+     physical_name : .\CPlanning.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : ETAT_SansNom3
+     identifier : 0x4d6ac31301dfe5c9
+     internal_properties : IQAAACAAAABJcQEjSHdY2/xO4j9+zzrPkS9jbYg7wp9V7zL+67NLki5qMcHIFdvCoax0aLuGaLdOB1Xj0ePAQQ==
+     physical_name : .\ETAT_SansNom3.wde
+     type : 3
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_StadeAvancementIntervalle
+     identifier : 0x4d6be15003c90e9b
+     internal_properties : IQAAACAAAAC2znLisPWbq4eCPqXeTrE2XGkRepCBQGcRbufSjNF8Hr4vvGINfa0nFb8rx6ZvXJc04Kjs0EhFP3Hb
+     physical_name : .\REQ_StadeAvancementIntervalle.WDR
+     type : 5
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CIntervalle
+     identifier : 0x4d6bfaff05094a17
+     internal_properties : IQAAACAAAABnvy8zYUYSEh57RRxnl5/pob+y3ytmZ/pUWzAvMn3mGbssmQXoGI6GsSFvvl3Y9S6tWRFzX/n0bKKM
+     physical_name : .\CIntervalle.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : MTypeBatimentStade
+     identifier : 0x4d6c2639051423ec
+     internal_properties : IQAAACAAAAAkcOB8IgfdUcFEAMewoNvgymIfU1StJKfhT83kMvhRJdgtDpCHI8YILzlF7YyJunFumtIynrqzreNN
+     physical_name : .\MTypeBatimentStade.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : CTableurPlanning
+     identifier : 0x4d73d0f101074993
+     internal_properties : IQAAACAAAABwjCw4HlM5xa0g3IP8bAxvePDvU3pfFqlnFJDqgXpL7CydCpTfpxAk17X0MchNfrXSBkZOcu7vaa+Z
+     physical_name : .\CTableurPlanning.wdc
+     type : 4
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_GenerateTableurPlanning
+     identifier : 0x4d7401c001edf315
+     internal_properties : IQAAACAAAAAYZJSAltuxrYX4xJvkZBRmmin9+yH1MJ+La+KzeQQxMoVQD4dU677WiJzsOdBVdq0q3q7W+mZn4ddx
+     physical_name : .\FEN_GenerateTableurPlanning.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : PLAN_Default
+     identifier : 0x4d9f2b6101a65286
+     internal_properties : IQAAACAAAACd+R0NE0gsIDAVtxZhkZkeJTZklz7qb9ZAEIVjegYVnT6jJjCxXshOGPYpxFva6yC/ayNhbeviWlz2
+     physical_name : .\PLAN_Default.wpa
+     type : 23
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+   -
+     name : FEN_Fiche_Reserve
+     identifier : 0x4df167f10243ed19
+     internal_properties : IQAAACAAAAD4BLQgdrtRzaWYZPuEhHTHsDSnn83vIq0ZDtQjcYEC8VuiOS3iN4zQj/1MmXC1lk1K/k62GgYHATcR
+     physical_name : .\FEN_Fiche_Reserve.wdw
+     type : 2
+   -
+     name : REQ_Reserve_tout_tri_entreprise
+     identifier : 0x4e112b5b049fdccf
+     internal_properties : IQAAACAAAABfp8dLyR76CmZjnUQ/30eR0Sxk/0W8sTQrGAMwscfM3ivhpAqbkel/oQnHdhUQPfaVQQkLt6GclJq0
+     physical_name : .\REQ_Reserve_tout_tri_entreprise.WDR
+     type : 5
+   -
+     name : REQ_Reserve_tout_tri_lot
+     identifier : 0x4e112b8404a17baf
+     internal_properties : IQAAACAAAAAOqvo0WwZL/IslC9CntitFEDfHGssC0gdJoIrN85gAoJWMRX2AXmGKGtUVj+JvAc5nGGbS4JyHhg==
+     physical_name : .\REQ_Reserve_tout_tri_lot.WDR
+     type : 5
+   -
+     name : ETAT_Reserve_ParEntreprise_v2
+     identifier : 0x4e1e03e4029cf976
+     internal_properties : IQAAACAAAADpkeEDaBd4+5wuAt/e93II59s33QSx9TgPc6DMu4runVyjQMARlEq5QRTUyNtmCNduJ3XD8YNg4Q==
+     physical_name : .\ETAT_Reserve_ParEntreprise_v2.wde
+     type : 3
+   -
+     name : ETAT_Operation
+     identifier : 0x4e1e44eb01aaff20
+     internal_properties : IQAAACAAAAD3D7+j8TbCwq4r1Yx35+94F7z/ItmoaXBxhUnweQYxxi7u++OeXh9MApCfrk3Ihb7dCUFDj4mE/DIc
+     physical_name : .\ETAT_Operation.wde
+     type : 3
+   -
+     name : FEN_Test_Etat
+     identifier : 0x4e1ee46b07e494bf
+     internal_properties : IQAAACAAAAD7A7MnRapGvrKPOaDrSwOQ23Bm+20sbex1W6soSf1KuN4mu6vmVvo0Kkg7yqFkYZo57b3HCxUIADYQ
+     physical_name : .\FEN_Test_Etat.wdw
+     type : 2
+   -
+     name : FEN_Compta
+     identifier : 0x4e1f4da502610bec
+     internal_properties : IQAAACAAAABfK3NGS7r5Et4O9h1U44xO0b1SzLk5C6UmVmobWqLNK7Kx6NmPiJTX5AnWxewq8CXexrQdbMnfUaJQ3A==
+     physical_name : .\FEN_Compta.wdw
+     type : 2
+   -
+     name : REQ_Reserve_tout_tri_lot_2
+     identifier : 0x4eeb9bb1010dd8e9
+     internal_properties : IQAAACAAAAAiTi54n8KPsM95P4Tr7fffLDF1MoUY84e3pPcVaRpQBEcv4tC9Z7BT/QjB2zY7PYqj3KIWrMirqg==
+     physical_name : .\REQ_Reserve_tout_tri_lot_2.WDR
+     type : 5
+   -
+     name : COL_AriBat
+     identifier : 0x4f0f603701a744ab
+     internal_properties : IQAAACAAAAA8RDRGncy9TjV/JfL4sGfjBIPbWjcweUW+FKN8Fp23QJlnAk4Tjz71C0L47QBBN4C56rAYrs61tA==
+     physical_name : .\COL_AriBat.wdg
+     type : 7
+   -
+     name : FEN_Import_AirBat
+     identifier : 0x4f0f69ec02782d33
+     internal_properties : IQAAACAAAACW7hICEFU7y6ci3oX+b0qVthjhN477LhK8KjRfYY9WJT+XxVEe0Fm1qPxNKMZPfLfUAEhMcOjlX1H7
+     physical_name : .\FEN_Import_AirBat.wdw
+     type : 2
+   -
+     name : REQ_SansNom_PRomoComm3
+     identifier : 0x4f105e3f01289199
+     internal_properties : IQAAACAAAABymj4ufLFn70M+ilE626a8oISNu9XH+o6ofhdBGZi1zcd3FdkGe6xWGdsBfBITMOvoHGyoFAwBe72X
+     physical_name : .\REQ_SansNom_PRomoComm3.WDR
+     type : 5
+   -
+     name : REQ_Financement_PSLA_2
+     identifier : 0x4fd5f93701f1ccd2
+     internal_properties : IQAAACAAAAA+RvpqKH0TEx96Rh1m59KDJllFGM8t5EyKvpROevUUOuIufiDXjgTUnh7FsE7X9C+sWBB0WMC9t/lT
+     physical_name : .\REQ_Financement_PSLA_2.WDR
+     type : 5
+   -
+     name : REQ_Assistante
+     identifier : 0x4fd8eef903d46471
+     internal_properties : IQAAACAAAADDW/tvPXIeJgoHoThTzH8og4oUBcziC5/B64FmjdcqVYerA6tK07czJaHiUyns2RKxZSVvU83AuP4o
+     physical_name : .\REQ_Assistante.WDR
+     type : 5
+   -
+     name : MDLC_Combo_Assistante
+     identifier : 0x4fd8f1f103dffe69
+     internal_properties : IQAAACAAAAARbZGBl9ywrIT5y5rlZlGKYWwAqXYICZEveWLmiB3Ezwk9XQmI4aPRhwNEMc9Wd6wr36/V+Wdm3tB6
+     physical_name : .\MDLC_Combo_Assistante.wdt
+     type : 20
+   -
+     name : REQ_OperationCommune
+     identifier : 0x4ff39a65011da485
+     internal_properties : IQAAACAAAADwDKy4ntO5RS2gXAN87dAHSALF/JHd2NgT662FrWgvS4yp3/cUA6X/4n7DskjN/jVShsbO8m5v6S8Z
+     physical_name : .\REQ_OperationCommune.WDR
+     type : 5
+   -
+     name : FEN_Fiche_Acquereur_v1
+     identifier : 0x401d1230012d9807
+     internal_properties : IQAAACAAAABL08NX1Rr2bsK/CdC7qgMyszkAu22omTCx/ChroWrRoVKSD4f6Bi5eBXmM+ZGUsWppne0Xu6WYkIag
+     physical_name : .\FEN_Fiche_Acquereur_v1.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 12565608004436484430
+        excluded : true
+      -
+        configuration_id : 18010830982076065708
+        excluded : true
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : FEN_test
+     identifier : 0x401db89f0277b7f9
+     internal_properties : IQAAACAAAABZpdlJzyTIVNyxc9KtrAXAGT+KLLi6Q8o3YMguqu0YgxIudy/WixAsa3eW95eer2Rjl9c9gZ+elpiy
+     physical_name : .\FEN_test.wdw
+     type : 2
+   -
+     name : FEN_RechercheAcquereur
+     identifier : 0x4020ffde02027e79
+     internal_properties : IQAAACAAAACr82P3tfqWjuJfqTBbymOX2fV6FR5Acdiormu6QdjhZv8yr6fKfz2NuD7sWTH00QqJvY3320U4MGbA
+     physical_name : .\FEN_RechercheAcquereur.wdw
+     type : 2
+   -
+     name : REQ_RechercheAcquereur
+     identifier : 0x402100a702048f33
+     internal_properties : IQAAACAAAAA9Wf1tM2gMgJD1F7bBQOnM1cuIUGVKT16sSKM6qW2KeWKb1oCBlc5Id4Oi47t6S4Afy4OBTcvCuvxW
+     physical_name : .\REQ_RechercheAcquereur.WDR
+     type : 5
+   -
+     name : REQ_Acquereur_selon_Commercialisation
+     identifier : 0x402a475101316f58
+     internal_properties : IQAAACAAAABZYRFTuGeoS8x+Mo/uz0+o/XIOIvob3+69QbfTX3AIq9rtChZIeOPEpizE2Cs2OIe+90XzwfPQUQ==
+     physical_name : .\REQ_Acquereur_selon_Commercialisation.WDR
+     type : 5
+   -
+     name : REQ_SansNom_PRomoComm4
+     identifier : 0x4032bef209f91974
+     internal_properties : IQAAACAAAAADmzsvfbJe5krH4XgTEhtcw3YyGvWyK5pO5jfyi1r3eFuaKzNC1HOdfxc0EeksGdLxJWWvEw0AeL5o
+     physical_name : .\REQ_SansNom_PRomoComm4.WDR
+     type : 5
+   -
+     name : REQ_SansNom3
+     identifier : 0x45a32ad51126bb80
+     internal_properties : IQAAACAAAADWLlLCUJV7i+fiHsW+vdZQPKRB2fCPxt2pSXTuW3X2sexfQO4lB4r4u+lH5oaPvHcUwIiMMCglHxE7
+     physical_name : .\REQ_SansNom3.WDR
+     type : 5
+   -
+     name : COL_Declaration
+     identifier : 0x417047f505a4fce9
+     internal_properties : IQAAACAAAAA+RvpqKH0TEx96Rh1m9R4JFnGLcHdpaHeZzJX4d9pb5HaH3EI9FNZgMpL/rk7X9C+sWBB0WMC9t/lT
+     physical_name : .\COL_Declaration.wdg
+     type : 7
+   -
+     name : FEN_Table_Contentieux
+     identifier : 0x41743b4b0b5d47f2
+     internal_properties : IQAAACAAAACqotZGJAnvZ8tGYvmSkfpYoFhT+VmvcoGxjUMHnUtYoh00Tx/glQDQ45HTkmqrmFNwpOQgrLSpo5W/
+     physical_name : .\FEN_Table_Contentieux.wdw
+     type : 2
+   -
+     name : FEN_AvecTMA
+     identifier : 0x417466e30f4393f5
+     internal_properties : IQAAACAAAAAxeTlrgD+QE6QGKvcGh1EM3bg82/w/Djm6f+VeWz5icF4SWXmGXL1WmFTs8ANOIO8Gv50rmdu4uQ==
+     physical_name : .\FEN_AvecTMA.wdw
+     type : 2
+   -
+     name : REQ_InterlocuteurNotaire
+     identifier : 0x4175366006de11db
+     internal_properties : IQAAACAAAABSHh5Ir9K/QD+Jr3R7EcePVvQkbN8e4QekXiAgh/FjTFkd8OKXAoZveeRxa4bLrXqz7LIGvPjbWg==
+     physical_name : .\REQ_InterlocuteurNotaire.WDR
+     type : 5
+   -
+     name : REQ_InterlocuteurNotaire_Operation
+     identifier : 0x41754e4105625b34
+     internal_properties : IQAAACAAAADdOV3NU4hs4HDV91YhIOlpg8/0YLlOPypMsaL8R3Y3G2+Q1UGsQqd3YqDigxsaK+D/K2OhLSsiGhw2
+     physical_name : .\REQ_InterlocuteurNotaire_Operation.WDR
+     type : 5
+   -
+     name : REQ_SynchroTrancheDate
+     identifier : 0x418af9bf06aae7fe
+     internal_properties : IQAAACAAAAC7d8/C1wZFrnI6gilAihsrSi/l4ONWIZtYIZ02+uP8WMcLgoeVARc8CNmDe5WeBDny0kiJ8E1bzS6suA==
+     physical_name : .\REQ_SynchroTrancheDate.WDR
+     type : 5
+   -
+     name : REQ_SynchroTrancheDate2
+     identifier : 0x418b86af04ac70f1
+     internal_properties : IQAAACAAAADoNKSw5stJTYWIZNtka0Q5oA/R6gUTCqmKyTcaaUy9Rn+n4PZ9wJbgyqZFcDg93mVC9rbm6nZ38ScB
+     physical_name : .\REQ_SynchroTrancheDate2.WDR
+     type : 5
+   -
+     name : REQ_DateADecaler
+     identifier : 0x418bc98207aa7949
+     internal_properties : IQAAACAAAAByDGh7bOPSPX3RlzwzH+hFMZSW+4C/ZuRNHMUAWXfwbOvd6ml303eesl9N9ggLkUT/51X8g/IGdod18Q==
+     physical_name : .\REQ_DateADecaler.WDR
+     type : 5
+   -
+     name : REQ_SansNom2
+     identifier : 0x41e6fefd037bb293
+     internal_properties : IQAAACAAAABziys/bUIuNjoX0QgDAouMOw3gvS88DZC62RyYY2EKDS8wWQ10mqxQR6eEIfk8CcLBdTVfY/3waK6Y
+     physical_name : .\REQ_SansNom2.WDR
+     type : 5
+   -
+     name : REQ_AvancementAuto_DatePrevi
+     identifier : 0x420a745a083a7693
+     internal_properties : IQAAACAAAAA7909CV4bFLvK6AqnACkujpudsYDif36dgY0euKqx/Tkas1dLYmT7PjD3LKxUehLlyUsgJcM3bTa4sOA==
+     physical_name : .\REQ_AvancementAuto_DatePrevi.WDR
+     type : 5
+   -
+     name : REQ_AvancementAuto_DatePrevi_Internal
+     identifier : 0x420ad5de09e86485
+     internal_properties : IQAAACAAAAAn80tOU7LBKuYGboXsZjdVTv89oKLul2+4a/KFzhi//k607crQaA02Iv9VT3GyaJ1WvrwFdMHXSaooJA==
+     physical_name : .\REQ_AvancementAuto_DatePrevi_Internal.WDR
+     type : 5
+   -
+     name : REQ_AvancementAuto_DatePreviObjectif
+     identifier : 0x4211196a03c0564f
+     internal_properties : IQAAACAAAAA4xl5VepnYM3/XnVqRvfncBvrgD/P0rJxpDu+T2IdsRAhIS0pYIeZpobYhiappM+oF7VP+jejwYL07Nw==
+     physical_name : .\REQ_AvancementAuto_DatePreviObjectif.WDR
+     type : 5
+   -
+     name : FEN_Declaration
+     identifier : 0x43f32794032bdf59
+     internal_properties : IQAAACAAAAA3T/9jMXYCgu7rFcw3Nh/FlRls2mJsqTC0CrBockFwLzAfvqhllGnXxsCAbQ0IxX4dyYGDT8nEvPJc
+     physical_name : .\FEN_Declaration.wdw
+     type : 2
+   -
+     name : FEN_Fiche_GrilleFacturation
+     identifier : 0x43f3ab2a03c8e1e5
+     internal_properties : IQAAACAAAADcquKJHv0MZ5tbIc4lAE17QsA+qfbv4jp7fXw+w//gNB3O2RyKlL6pWcrXQv8Fn1aRce9SOQQUBBHPWw==
+     physical_name : .\FEN_Fiche_GrilleFacturation.wdw
+     type : 2
+   -
+     name : FEN_Operation_Simple
+     identifier : 0x43f3b49805cab880
+     internal_properties : IQAAACAAAACKwnZmBGkPh+vmAtmysZq2eJ0nOLIpoBtRlXxYpGMU7ygxqrSzoaMzGbPz8oqLuHMQxISATNTJQ3Xf
+     physical_name : .\FEN_Operation_Simple.wdw
+     type : 2
+   -
+     name : FEN_TABLE_Commercialisation
+     identifier : 0x43f3eb5607bc8bf1
+     internal_properties : IQAAACAAAAAxTfFhN3wQDGTZK7rFVH2lN3Q6xjLwIRQutfn8lq61xYeQyVUcQfZwRozez692V4wLPw91WcfGvvBa
+     physical_name : .\FEN_TABLE_Commercialisation.wdw
+     type : 2
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     name : REQ_PrestataireComm1
+     identifier : 0x455542880345491e
+     internal_properties : IQAAACAAAADRLVHBV5wYnPTZG6qVZA1zJ+fqClJK/4rLLzDakfGiDdlBqHYr6OeRvGaGt0cOj5QTx4eVOScmHhA6
+     physical_name : .\REQ_PrestataireComm1.WDR
+     type : 5
+   -
+     name : REQ_PrestataireMission
+     identifier : 0x455a22f40bead99b
+     internal_properties : IQAAACAAAAA4RPTgtvuRjeVYpDtEy0QX6OcBY/Znrtkce+WzmNDn7O9dEtyH+2RCGKCNWDD11g2Kvo722kZHwfdR
+     physical_name : .\REQ_PrestataireMission.WDR
+     type : 5
+   -
+     name : REQ_Lot_Adresse_NonVide
+     identifier : 0x455dc45605d43e19
+     internal_properties : IQAAACAAAACdFaFIWbjPKOAM9ANq68+ccg+9eAhsD8dwhRFkdqylBzxIYZ70mnVGIr+plPQw6iPcxLoHdsfRQ1COmg==
+     physical_name : .\REQ_Lot_Adresse_NonVide.WDR
+     type : 5
+   -
+     name : REQ_Commune_UI
+     identifier : 0x455dec800af02277
+     internal_properties : IQAAACAAAADdOV3NU4hs4HDV91YhIGln69jyMUUoaVjfH71MnPeo6pjm6/MuMsw2yCJigxsaK+D/K2OhLSsiGhw2
+     physical_name : .\REQ_Commune_UI.WDR
+     type : 5
+   -
+     name : REQ_Commercialisation_selon_Tranche
+     identifier : 0x45a3c14611436229
+     internal_properties : IQAAACAAAACLEwMXFVo2LgJ/SRB76qNzQfk00SrsHbCUuevcW7ZLtxkMtblo4cftVBpsuVHU8SqpXS1Xe+XYUEbg
+     physical_name : .\REQ_Commercialisation_selon_Tranche.WDR
+     type : 5
+   -
+     name : REQ_SansNom4
+     identifier : 0x45a59df6044d6b02
+     internal_properties : IQAAACAAAACV4RUFG0A0ODgd734ZCAHSBX8OHMSC03ZGvlq2saJtBvG4FZnUYb72lV3KG/MyE8jHcztZZfPqYlT+
+     physical_name : .\REQ_SansNom4.WDR
+     type : 5
+   -
+     name : REQ_AcquereurPourEnquete_Test
+     identifier : 0x45c4b80d03462913
+     internal_properties : IQAAACAAAAAceJiUit9FSSmsWA8IfwiIshJj2VitrFuuSxFIYc+qbMWXLPp1uVY8YzUJJMRBAjlWgsrK9mJb1dt1
+     physical_name : .\REQ_AcquereurPourEnquete_Test.WDR
+     type : 5
+   -
+     name : FEN_Fiche_Participation
+     identifier : 0x45c61dc10d796ecc
+     internal_properties : IQAAACAAAAC4xHRgNnsRDWXYJLvES8SWhpp50iiBPKOklbEZPJNOFfhMs6PIkmKSER8N2LB1Vo0KPg52WsbHQXfR
+     physical_name : .\FEN_Fiche_Participation.wdw
+     type : 2
+   -
+     name : FEN_Fiche_Mission
+     identifier : 0x45c62a860f914e8f
+     internal_properties : IQAAACAAAAAje5uPndK+RiqnQRhz8pt5yfbKtx9OV8alUlbhTcs0sxRSUwMCCnCICjR0sUnM+TJRhcXP821g2N5I
+     physical_name : .\FEN_Fiche_Mission.wdw
+     type : 2
+   -
+     name : FEN_Fiche_Financement
+     identifier : 0x45da60dd0cf23c0d
+     internal_properties : IQAAACAAAADcOFjUSp8FiensGM9IP0jSYpu1omODhhmWwADKMJJj1J7i4Y0C2WeXrVvJZAQBwnkWwoqKNiIbFRs1
+     physical_name : .\FEN_Fiche_Financement.wdw
+     type : 2
+   -
+     name : FEN_Fiche_ContratPSLA
+     identifier : 0x45db12fe04e906db
+     internal_properties : IQAAACAAAACS+h4OHFHHz6OeavGaiYJVWnHBXgj5PKegdQZqhNEEI17GOSX+fDCwVt5LmnKzkEtI/ExIdOzhW133
+     physical_name : .\FEN_Fiche_ContratPSLA.wdw
+     type : 2
+   -
+     name : FEN_Fiche_GFA
+     identifier : 0x45db2eb80ce85490
+     internal_properties : IQAAACAAAACU4BAMElctITEUsBdg56B9/OMNujBHOtk+K+pMjBVmJajwm0u0qJIk7hJxvFzZ6iG+aiJiburjXVP9
+     physical_name : .\FEN_Fiche_GFA.wdw
+     type : 2
+   -
+     name : COL_Debug
+     identifier : 0x463519190a028d03
+     internal_properties : IQAAACAAAADOVkraeK1DQy+qVg32Ra4OlOztmyZTurWtfQ8VUKRb7yJ9AtTPD7wCmRsv3r5HBD9ciMDECBANBwkj
+     physical_name : .\COL_Debug.wdg
+     type : 7
+   -
+     name : REQ_Interface_GrilleHonoGestion
+     identifier : 0x463902fb0d781a66
+     internal_properties : IQAAACAAAACqotZGJAnvZ8tGYvmSkWy+wGA53HerUlFRDVmAMf0myRx7xGoZNtIMz4VlkmqrmFNwpOQgrLSpo5W/
+     physical_name : .\REQ_Interface_GrilleHonoGestion.WDR
+     type : 5
+   -
+     name : REQ_ParticipationPourc_selon_partenaire
+     identifier : 0x4706beb1038bb6fb
+     internal_properties : IQAAACAAAACJEa2kNSQbdKRIsH92tl71mTUHEOJla33KzxP3A904cMPL/j9tbrkc/HFePtFUzgcggP5DSis9L0yKhg==
+     physical_name : .\REQ_ParticipationPourc_selon_partenaire.WDR
+     type : 5
+   -
+     name : REQ_Participation_selon_partenaire
+     identifier : 0x4706da93064ba46a
+     internal_properties : IQAAACAAAACJFQkZP3QYJAwBoyJdzWWT24mAXwKkETCnC+Tnq2lwO+W/xlAtJER4WyvdSCfu3xSzZydtUc/ORkji
+     physical_name : .\REQ_Participation_selon_partenaire.WDR
+     type : 5
+   -
+     name : REQ_SansNom5
+     identifier : 0x4706f1a50776c0e6
+     internal_properties : IQAAACAAAACY5BQAFlsxLQV4RBtk5NTh2IR5qhuPFq2idhwpW5dYl18jZHJx3tDeuXusuVDV9i2qXi5WeubnYVfx
+     physical_name : .\REQ_SansNom5.WDR
+     type : 5
+   -
+     name : REQ_SCCV_Liste
+     identifier : 0x4a088cd307ef0aab
+     internal_properties : IQAAACAAAAA4RPTgtvu5vZX4NIu0dIQ2AiEJWhwV0Gem48dIuWO2VeaIfxfkrto+2PS0oWjtrrUy5qb22kZHwfdR
+     physical_name : .\REQ_SCCV_Liste.WDR
+     type : 5
+  other_elements :
+   -
+     physical_name : .\_data\mantis_issues.json
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+   -
+     physical_name : .\asset\acquereur.png
+   -
+     physical_name : .\asset\admin_client.png
+   -
+     physical_name : .\asset\bilan.png
+   -
+     physical_name : .\asset\commercialisation.png
+   -
+     physical_name : .\asset\compta_finance.png
+   -
+     physical_name : .\asset\Honoraires.png
+   -
+     physical_name : .\asset\leafParam.png
+   -
+     physical_name : .\asset\logo.ico
+   -
+     physical_name : .\asset\logo.png
+   -
+     physical_name : .\asset\operation.png
+   -
+     physical_name : .\asset\param.png
+   -
+     physical_name : .\asset\sav_promotion.png
+   -
+     physical_name : .\asset\SCCV.png
+   -
+     physical_name : .\asset\declarations.png
+   -
+     physical_name : .\_data\HFSQL\ChampImportLot.FIC
+  array_of_analysis :
+   -
+     analysis : .\PRomoComm.ana\PRomoComm.wda
+  net_assemblies : []
+  uwp_api : []
+  external_components : []
+  internal_components :
+   -
+     physical_name : .\WDFAA\WDFAA.wci
+     configurations :
+      -
+        configuration_id : 11237030784233973418
+        excluded : true
+ test_data_directory : .\_data\HFSQL
+ data_directory : <RepDonneesCommun>
+ user_groupware_executable :
+  internal_properties : IQAAACAAAACOoGQbQCmFa2p7SOZG1CS7on6t+XQclxBdbFvorAYzN0Z68Ft7X2riYsX20L8Zz1/EBECydDzfb9qATLfGIILpi3YPnkF4G5ZCbHrzutOcclz9SwQ2sBDNvbAdrtKf2K12ZaKamXsghUa93aY7JHkxQZoslDB4eHLH4hvXbO2N81aV49sQUy1ZkISO
+ user_groupware_site :
+  internal_properties : IQAAACAAAADI1bbbABdRHV63sT8vVtzjTyD4PyQ++acQNTKGoP7mmqvVtcJtFhQ5OJa3NWHsTpWuHYmYr5o5Xc+4YPhrr2zzciJHn9fhdHc8v0YvrNIpPO+73WqfqSk4
+ languages :
+  - fr-FR
+ url_rewriting :
+  internal_properties : IQAAACAAAACEnnMswQH0QcsZCtzdwhluPOSNYz0OY0G2dnxNW1KAV0ePrw5Jd9N92A6lhBoJcw==
+ rad_options :
+  internal_properties : IQAAACAAAACg1RAa+F6X9X0o0X2CH2q4ztTAles1UA1yvBh1E2IbP9eH4VkIKk3YAJ5WhxQY1LOmExmnkzCRV78XkBV3GUIXmrzOKedi/hSp6mPfOSsjCG4SEhZ8WkX9G+r85w==
+ disabled_errors :
+  internal_properties : IQAAACAAAADLULq/xcvgCMEFAdjQiCC4FkjQCpOKdcrm9NWM6kT4aAwHS//6dTduHWbSVGAMy5Oi4zByaIoEIwl5d459M3D021df3feAT+qulQMV/AuE7j2OTXi+j8eMAaLplTEmPdOMAFUpzMbJ11/7hXDQGKJpjNSHxlVji0v0kTLnCxdMmHuSvrrEQ9vEV0DtH49OFdkxFtemOUNia7Ahh3fo4tOkwc0Bvo5n/9bd5mdfjGJA2xIggRQyeEE2+Y+ZuBJYvzYNphN3KCVL/abMhpqyyT1R97nZ5CpdnTF+kF2l5ecMvXKDj4rgmUQNTuXsOxNakXu65t2wbqRUp+99dmLY0NRgQlxjUyk7Sgk3reQTFAjR5R+RjZaJfSacaz2WNd160e3k02JSr8QH8LD8VQmlNKSW2NQYHPj0WNMqvbm2kSoPPFYO9aToZsU7CUXk4kUeUcVW7jzAuZ1s4GunBQ2P/5A6ZMQSXnr8ctXpp78VtY3SjUjP8vcj6bDp3jC+TrXuMibX2muLnG+SvJPVgCTPo3ipOz5YBVrRPH/VYaiFJp3X5RCSTs0jIHKCm9H9ASuih49Bo+3zqA8jZ0XpDAkKOTkFXcJ2fuXsBHD1JOC+rg1UjVt+mOJdwARjWbXd0CBMCWJ/Ijk08BWc50QpHcttfuZhEOeb9HWpTVX2JBtpfVjVQoSXVeT1IyFAiwOsimLPpZWarILRhJtldtNqrZekhFZHbkY8tqze0EuUr7yw5dHnNaqlZuAF37wD+qYBDdwtpJdk4Od5FPOmAIObbfSHjP+/zVroLx6FP4kM4gXw9fgJpq/yH4ZZDGqMwZN1ltMJdPvTYUlYaFY1qRiCF1jkkUuuYaqF5rOR9PD+sx09Nic7UP+h78AKdUeeKvnD5bCyTKqoflHb0hvl4DfvGqTCrKddsfoJiVChtOssZUs9sMMDpqlHD7KfJTostIDHNLp5baJx7axLQR/whhMIMm4s6e63LG9CiixX2rqw98fK1TIOvEVTBlOLI7ODDmN9elGp57W8Z28LDs24drNbUTqOMH09yl0w+1MOMy8D3MIdzjrePS7vRRsdvPbQizw7IOzBeSiCZNfPwcxMQVlIZUj6Zc8qO7ZrAZFsoNDGRwoawSZgyjw7egoZXW7Tn+thyN+DYTfCQ5WLPKlD5AQVGapAEGsiYUY9ZPRue0l4tL/E7Mkz1HGZrP4Rx8ZrZLF5wjZvzuMAdC5qGQS83yLHmmBeDOiNzKG5Zeuoo+IboTiUuRr0r+OFOV7CSLpYhBcUOlbTrzzj0nIgmiwhAb0qFh4iM99R8DgumUaLhx+pyYUFnSqksSh8Va/W7bbzRN9catpzj4jS4jPmsn2UekCTuq2DW5rQqo8wBVn/uRl09afEq02KoOxfqm7uERzKyBvwiuB0RzoWrbyQPI1l298ptIG02SFbCY/x/y5x2QHqhs8Om2j1sqYv1u/nnaP9lwtvjXkz719KzpF8Uahm4HHYiIyePs3XxFcSXgfho3Lw02r1NkMfqNtT5pW4Jc9huBRKPjWqSPtm3q47JBruQd29WaoFXv0uW0xh2hnCHuVSz4xlAb3/gquIPljAmgXI98r/YwmusCjzRGxrQp1heJ9eY4rx2t3gqMmq/kJ6dYEFvxt0KNWnzvx1vnuu+iqQRD/2AqCCUmuTHZpSXp381DvEko2N6qxngkNQQ2YpKFoKHJyOd1KGBQnZ95SA5JK2/3g2jKny9VF+gri6Ob2W11HziXNt+/6/xch9Tklsl/RcymP2JVEkO/5Kmr1xuDdcihmt8EX/bJghAF/vHDmNQPFP1fW+ggZbhyjiI3gffI+Jaelgl9wKxZZo/bN3xRAVI9WatsPnLr2Z7VT/LtShHfdig+HVzbOyYCxzAKF8SVQP4C1258i7oMa4I02P8nnAPPLNPz8WpU2VXBwhNLrSMJZQ0jm4WWj/yiThz4WAPe4nfTUYNclp7Yka4d3oUI1qWVIrXzP52iE9RwY1GWTY85BVbkiUxs9YeO7Z39Oc60tuSGPaV0CPHCPlSMn5abSjP+iIRlIvxw4uporQs+p6WO3DNfIJSd+u/82VFMr4wTxyhMKDtQQFqI0QmslsfvIkpa0Ds0N9vxNwJlFTGcCATxLbdNXL1ZUw3DmxXFH97Mbkj3bXwgmslx1CiJk6dvTg1gFOpE+c5sG1YO13tv6i+JuAR01GzLBmU0DdM5I349ReYM8gczUASIXJFbJ1/ORYuT7hDSS7HBNvBLfhUfsX2jLWciQhSsfkAkwIL/CtC5DmdWbVGLZRQ3vkPafY3lTxEEEa92T2QbijDlUU64RYLrFsrpFQ9UCBBFG9uUlW3qsKvqzoHOEWLaFqA1mtu5LHsDi75dxgtGRz9aUx2EKQ0kzUV6KF9WD44BOLZ9xzHlP+bmBl0yOgg3EejxcQsfA1QxVBH8m/eNV8jV5Hsz4RYShoF5jp1npGPd/gKC4DloOnrTA+M8w62BCfXRhDgKk+Ufaj+/zYzSjOf4kU5gDVl4VwLIyvaKYNmTCNNNpsMqxPuTr081Ha/aB4lu/dgGY2kkdz901lOgnp/8TO31FgSUCm2Gbdg+JbkufeX3+QWXKamT9MtVjIw9l4tyr/rE/VMOVHg++QEJoYuH6iuIYLciWOM3m5KMmwOw7iP4KjPa0yypWDtcV019Wrz0YxJeb5vkdPzAKJO6ver31145EoXDYVxUmKx65EVwKroCGYcwFZ04zBc7evwziw3qnRF0TQDAunNXATlJv+sD/xewFohMceJfvgt/R/qw/yaZtR8ebWBj4/zRHfI6p79ZeZkFb6jahowvLPDrUkt1d2hSm26JYP5JCAe3u/w9836P41RXddf83Wc9jSEzsJZIB3umcqi7AzmMhP1pIqneFWVzcnzLOaz3LMqr630VjNa/sIXv3t9gHe8kUfP0eo+vV034PI1V9bFcA+unexnE8lPptPZHRdLKvVfHRBtW0ZKVHLUuIGrqx5lkZvn1arOpgHdsA7KNRi+R+5ax05abJDKWiDlVMjaysog8zWHBIYPE72yS5PBTD3G3GZ2+s5S9uXaS79XCAzKvSI5Lr8QWlMsQ18YoUOsNHzavXtE4t456vPZKfWoLGBDTp7NvyJToJFtPdKD7N9MgzjaLpxnRU2FgQxhWznrrxQAmFEy1I/7oR43TBNMyCk5A3Zv+x7qOHED3vwKB9JNp6kolZpdOJXzv/upTp6OQfacKKI+oOnQnsgU6RGhfm2vR9uMgyWS3OgGQiOcornUciadSrynYyNxjctOJZae1OpoVb5Dj4qTbIAVasRc+XZkQIDK6bmO5iRba215My1D+DqBlQFw8gMUE25E9/6KNLrd2GGYbYi5Zo8/XtQFBMCKsLEe9YFDlF62T9bmfKHZ4rFcBZzXhom3L0mpltKm0hlJWbDS1BKuJj+K2luorZm3MmERhovFDRYF5JznTI5+6FOTFy+QY5etRRjb2e+pJXny2exBwbu5MJT4KOt3E1/S97U97Wq29hqyKfov/pDe73NxB6yP9QqYwke8hmrlCXMeErCyKBE8T/+sja2XwuRihlmwa+LoL3VBF8BaVEX1ExWKmUQIUyDQ9nhKFmQICDa0O5Yd1VcH9evdiE+SPJkmNWFRJgGTAQk9H4o5vrSEmaDxT2X9I8Ag1sTw97UVtLcO7TAyPCTAObFcaI8o6oGlsgn3Yc+IvpfYQb2FG5MAYyi9SiUh7onUvzKCxbDf6u8CXqKyFBMR5snTjPh3xtXV667a20ogiBaTyu4Z7aDkuqeu1kat5rg8xFCCjecO7HkPKgHqY7sTuPNQpSZWw9H0dMo2mJQuGrcKp3bd9f/UTH+STkHIG78uvWbR2bj1k7boNZPYiK/dGiUNCFgKzbSKnED/qbR2YeIPgGVx/gbjVa8sDgobJM4FVGSF7NH2I9etH7bbvxjw3T57+VAd5XoelrlaOo/67DQ7VrtxxlBg+yX4RmoRJWqYi0cxRyZi31IzywbXSF18/Yv8nCTw8Ibj9C1xjyr1KMd6a5+iXFWKVPzQtnl2nkkqDEvot3O/JKrXasp7KGCcvTmOrvXk4bWKRFNi7Fa1qhrX/VeLdQ0P6k6BWVlNazBYzAlJJod4r6Dx+j8gXw03ez7apNU6sJsGtASNK7GIw4eg9G8c454idkuQxvvot8WVQnZs0AqP/OWKcuPD/VFAj2vz6jq1J9orkIcR/rMRSVVnXCc/psC/PqD4KXrQ+FcK5GAxrnorqK4McXTmxp1CSuGfvxM6YHBMG2koa8kD8dF8VZrHxK4wAkwJyVJOCDmuJmtk4E5SZBinqFZTUHYk63n7QHNbM87B8xeyAeqsYlzOZhgejVruAftm3qyt281vzaBZWL+qAn3KVhcmL+z+lv98G9W9ZCKUbFOBOed/LybF1vEfHnsfacWsI2kWOqBAucLhZaXceuXJ5bWvT81fBK0TuhtohjySeJAb7YIyhuDQkw4lmHS9V373QEBhytcYhnf5ETBXJCSSsMEOTdtdkZ+b+Tk+4y2s9xaGRqyD0ZjQuUUfgwXw19o5aN7KSUixsE2YmUwjCUHQAAfi9Zl4z7AO/xX/jUhT1yAhIisEFBSPdCMvMMR2ioHywTvh3bmzUKlbK/Ppcj1hUG54Tme6iR1p6a9yz7KYJerewzfZS3uOonsjUdDQENtx0lOad+rlv9DLeWihujhVpffr18NmTX4WmsuGrxaqWvJOSP3BGNwS0kDbYTChaJQ2jlt4f9Ml5LLUhQZ6414f/sIC6LdKKnG4v1nLRC4J6bcRI/etCvQJ2ioZ30PTN3N+G26sCNrCVuNf4hZWBcNDRH1lmWIVXMe4DPg3MeIfqNdjXL4B/k4pI6xZaJaCjn3fYb/Yo9i7gqGOMqFJiGSVJQc9DEi+hrYU5y7ZkLUlRMSbbqrGPD/5rfoPxGWA5S749zIKtqO36KB2xO6m/Kg2+ejKbszwkDnyLGvNCv7+okrRu8TLsZmLi6hG++RJ5qnBGNuKFYnAOhOmHm/wlFs2kpiChccmYzHpNMkIvKGTJmYsSzYkJxwbcZNFGk8yVE7a/5/qjszWxZl1mtJ9L+y9O7wgLpt2E4rvNOwCoz3mfRyN6Cg7UvqbqVLAn/cwa2CameecHWaHcf8NYBVrKVtUNYfD/AnM8eVtjTydWo50EEwPqiatOWNlgYkJ3hUMSkWp4t174ke0ux0Mh6B20fUK6cZU+X07qdXy1FzFfIX/KnJe44/bB7mD+NXZCVSMreqZYZjxZUgEyvhIVcAm82M0/Luz878CQLuW2UtTCoW3bNYR1EQO/2fK6lHHZ8daGXoVcRfIjN5zN5FCza44iM3gOljHXqaI2/jgPRnhWUVu1piQpM0J38w9a6B4tQK1K3sMkZ5LOjmAFXWPE4SdG7NT367LzX8PFRwnmql9m59lK34H5ljpH/93wmlihkjAqDdKftuJdILqEwUGm7ujcWIu757dH5QndsjzCf6AJEjcdNDzvjNqgkAMShHt/53J5frtQplSFT+/tQz6rfQt6IG6QQhfbpgpFSjpPdOgW+MGshr4Lnlz6/OMiC0l5EZUw1dzu5z/E9MtsgQjFy0KPyRj8KS1VriXLMbdY4fKHLWk9gM+YvpcMR8IeQeYCDAHrIiTn0aWERAEjtnFm4BxSv6jGOROD/9DoY6UNERWvUa5xPFhRz1YiwA5u2LMfuN0L8vLBadbwBnAXxLE+q/6bDYKK6RRL/kamgqWBE/pnE4Rc82z8Vu0uuPh6pKofjg+h5+hcixsp1tJmkf/0WYVFMcL6mJdn4+x+9V+fl8BezkYUjvMDhQbkHNsPQ9sMp0ot3sqztMKF+9VWd8e8ryyleOIsBbFBBw3k+fzUdytpUIZ+zDOqlhx3joHNxW9J3zU3Q1wQ9goYW5m4D5HGmRsSXwHD9BBLv2YD6xBzQbKXzK/5FzBpxEL4bL83Dm5So2qKGtRxJJjIuU3hCrz3FYzLrBy+2Dqi8pPfnFU4ASq4wflTipGEaTXSe3L7J2e4YyIzWRH+rP0+hNWJKfKoYdC2XVV3B3JBkk+qO32ynMLwTE+YRqjyICMmEuWGKrS/BIPt9S/EgK875B8ysrHzrwASwUJKnAUczWdqWUvF/1bhTqtyWyAwvxtcfRRW1rv3KCxEKCeL09LGkdK+fT7EAGUmurSZt4fr95rPPb/G36W1g8ooEjNywkHh7GMBpOynGaLgDpT42fTMlktqilfLcno3RkqLekrXVk/G32HomYn9Mih4fhRntmCKCeqNLVCuWutfNOThkL5GLqZcNxnHSgWtHpW9k969yCTFAODwc+2E15lmr2UVxqP3DdspUAreYXeMEb0pq32HmMdFaCgnQa+Xa8oL8j6+1Yh/RAdfAYXyPVHZuUTBW9vXNOMBvDaLXp9fXRVBSmbRmsbiQmz1zSQm5SokQKYM8TXBZJdw5DPZwNstRZXIm7jzS1GaK37qK1ynL1OZcoMSjrOEHn2zWZ5j8tlbJnA9NOUWws+HABwgbVQg4Z6UK5n0cuQNAu8l+fDfyK3Z/15ISpn3vh8dCHSKZJSIsD5N4qLQPvchqLA7H7IlL50xutsOO6FLZojYKyhVka76i+GBp2B1J47ipbXg8EafJdBbBglhcs+EZsNPVP0+HUwJs070YkSpqJ2MKcA9kaXbnU0OC0zIyJHFVWoZaK2/rPZN+YX0XjG63ZiNVJ/YytQ5K5aDvtGZQ2/zqS7kUsmynx8YCgB25k2Hac78dPQyUL65dYR8OasEcDp/kHfmq7rFyMF77booHEWvUqtfXcMkVITIui0KLkRwosFgsXZfidf3ROzkwGNqXZIuQY9c7GhHxe9szz4x8pV00ylDwEwHGJkpgVHpVV/I07E4GwwKmYPZMbhA/0yZVHN04no4pPC5eg1cMEowk13MNHEF38cio1tT6SBzrhiOmic02pZIct1w730DlmblisgUXFO4UHJis0pQhjnA/Mh7SpnndoAlcl/a4r7ttWUrIzYMqL2hVVQPdDIB4mm+jetnokeJGBNQ0d+8zcKhIDfqK3QpR3xhCRWoheXeZ0Zs9Hl4ly+9a9taPWCT7osaLPAJ4W40WZh++70GrLizARMpgv2CqJvfNAHIeiCmj3h8P1Ti3yW6ycGDrYHxMBP5YpwguiftY2lFilKIQzdMQmZff9Os0rqmJ6OgDz9EjLEwOwGz/NI8nrfyElgr292OhG3iQs2wrHmX70JYSvR2OPzpt9ira66icbPLLsMfxRbyB88LbXmoR3iS9Wude4NBXO7BoAyj/YmsWsYexiayjIRhoMQixR4yj/npfBl2bNR7cdkIRgy+3jEx8EuHqaBbELZL8lzNOOO6h4E5rqiBaW8DdIU/4Ap3ef3Urd0r5ze3B52w1MD6bT/2TVHiul62zkTWJtdfk/Sql1cbox93jy75Eyk0jWlPiRK7mG48P5JkK75/lhocyGGqTnnbaf8xvb/07XSvGWj+yThg4wAZnqpCMc2YU7FYAfpjIxXHRyY9Wz+HxZi9wk9o7uMSupPuYWMP0jZ2MTvWc/NcYkO9XYA3d7o//jJ5zckQ2XlLQ8gfi6jnly2nYcIr29HEyKr5NegcrB3Oi4Y55Z3539yg3jrIPuBO9zCWx+j3VYpiZ/dKGRa9/NTWe9tx2/cltvcKZOzpOd2X/dD+K9VCys7AuDwBsbps7Aub7+TKEnkNCnH6Q+dkkh5iYLSh4VkLnHIF+/AKRDgpmQXqEsL71VGOiDQSwvsnT0NNtu0ZpImAC+hyHAS4WfTXj1VjwnPRd/Ix+rWBahKweOlif2JvTi9r+NLDAwbNsYBjYXuLCkEu7dSIf8Brj0iyuCHHmyqOD9t1pN+Qs6KegltqS+TZKUB1v/yWYMMybL7Ua9WSdqX/3hNVI79oncoMWKWqkOM16+QOqD7CLWTiCGjMEROUjySmhyTe5ngTyeE3dmELKfndby6Q9PcZAW4i91FcpjRLzEZ1ao0tw3cf2+tldeQlK7GTMS0IZUli2/6CCTzI5A8IGcQd71u0iqcr/HtCmeW06eN2dv8XXxAThemwlBrX/OJQHtZIkvQU9V7HnqBqlYkqTNvEoTWnhq1DwkEmexkNutBQgcCnTJkyhHfVvJpzFeZId02khj4c55CETlV8cMA8YBBR17N6x5TtE5MW7yYOffHU7VHjWEvSAscijbOOIVmvQkBbH75VTXIyi/KFlP9I8CojYGIW0LjSeReh4+ldqpCzUVKaRio0teBuQsmbWKldnp8RlvIAXZzkvpa9wWh47DJjFROix7VbJYzj/zDta3JFKmorw7jQRTduwgJKd7ukrbznMohCNYnE2JQ7UvEEo5y4NvLlNJtmXrWD3KZ4L2kUkZViWeOWHE0srx77iBjBB8LVzT+wVFJx/Nk0uRbYuh6GLsGWQa91Mql1hAtyGZA1p2tW/qxLBGquVILKbmYWWKvPQb8hIqAUiYtXzmEqN8JIZBNHUWQ42joL88lDEeqqr23AL1Cdt9cjscsmy7NT7ZbYgU/N7mK5oo1iQnhM00566EqwGsbIu1mCGvm4M+WmFNrIaHjlKtVT6bay2T1+REgKPqHHbCchTMG/rhjdHp+t+9DQu9piL4i829dkTfHPq91tJdEXNap9OpUB0PSthQL6jvvbPXx3HdOtgf/SNBTPBMHLcepZtoCVIBoJUmT5Abd/QbLBNHsYXhevPWPGNm6BJBocP0CPJm4cvcEOPZ3YMZ+Zlb4Rm+m9Ig1CUNSej+cfXLp1iiqQ6k7dwFbF4hVRHB8I8dP5Y1NbPR+2nGWt8n0yp6OApDfCNTcRI2RXiKkmWMLjupwcXYQK/7l9/hk4ui2WiXoVjBfqfqz9LlW8kEaWfZxP+vsH/Recne/0yHNFRh+kP619gf4Yc1AfhTp42sDLOpbycj61tnmVFg2DwRe1sx2BBqdn9nEPbnzhUvLhZ1PsrVSs8EnCYrL4aZo/xOEP1ruXr1Ia7wlpGBlmfSNYLR/NtAZdi6KaS/UC2ehIa/dMgkdnU2dVgrw1/lBkS0FzLtllX4CFmn7FQSpPzCdcYwvAjKmxXHr+3t7jsexd03DFiCjfBdopXhisL/1XivSFvbweyx5MbOSjK1cvl+xL8f109bGdq3F391GZ7054BvINYSpz898gNpyT0b6raZMZF5JppFwC0/q/E80NSm56kquVStgILFOgT4V99UNLVXRYUKCvbULMH7GalDMvUOM3viko+BC36ZnvXTQbtRXwvMkhJY//ESS266WnYlm54Yo/SaI4aZFUHc9/2n1s9aZzZDNWSvpTIEDGzLtEvdPT+KbtdkAcqjlpsrtefayZqK28mPfcqIDYWNT2nLgnuUMj78ogooB/X4CJuJeKm6onIZLJxtTL4PRrPRUIp1GUmW9ftRcJe4BMRTNT3bKGsOXhbZm6g+VPIiC6xkWr3JQFIamQZ1Xxeu9ly7AHg23qD58wQz7gENI2AoORUp6SjQjqOjYGu6PhxPFV6awudtXdWzS3raank5CQFrwiWX5aA1BIuD+hhkLveRXvnRQ2Tq/xuI305fAmBn4G2H8gXsHjcNTuKdTTBsaqPw5HyjrQ4O97pN8JtqfRPiDzIxfcARvZctsgVRbWw8vSc3NhOxh5wrODbvKk7qV31EwkM=
+ code_elements :
+  internal_properties : IQAAACAAAADyadhBlta5/55Iw3iMrg6bJENZrdBSDjzjYCI1RKCUVggpgEc94veOWDKqdtLLd+VjMpyjbBXtNBUiVmeeb29oEvpw
+  type_code : 0
+  p_codes :
+   -
+     code : |1+
+      gbIsDebug		is boolean
+      gclMyDataBase	is clsParamSystem
+      gNIdSession		is int
+      
+      gclMyMantis		is cMantis
+      
+      gtaAvancement	is associative array of MAvancement
+      gtabAvancement	is array of MAvancement
+      gclMyAvancement	is MAvancement
+      
+      
+      
+      
+      STAirBat		is structure
+      	nIDReserve					is int on 8 bytes
+      	sClé						is string	//Bâtiment + Désignation + Numéro
+      	nNumLigneExcel				is int
+      	nNuméro						is int
+      	sDesignation				is string
+      	sEntreprise					is string
+      	sLocalisation				is string	//Pièce
+      	sTexte						is string	//Texte2 + Compl
+      	dDatePose					is date
+      	dDateLevee					is date
+      	sNumLotgauche				is string
+      	sNumLot						is string
+      	nIDReserveEntreprise		is int on 8 bytes
+      	nIDReserveEntrepriseActuel	is int on 8 bytes
+      	nIDReservePiece				is int on 8 bytes
+      	nIDReservePieceActuel		is int on 8 bytes
+      	sInfo						is string
+      	EMode						is EAirBatMode
+      	nIDLot						is int on 8 bytes
+      	sPrefixeReserve				is string
+      	sAction						is string
+      	sCodeReserve				is string
+      	bEstVerrouillee				is boolean
+      	nIDAirBat					is int on 8 bytes
+      	dDatePVConstatLivraison		is date
+      	nIDTypeReserve				is int on 8 bytes
+      end
+      
+      STStadeAvancement is structure
+      	sCode					is string
+      	sLibelle				is string
+      	dDatePreviPromo			is date
+      	dDateReelle				is date
+      	dDate					is date
+      	dDateSource				is date
+      	bDatePrevi				is boolean
+      	bJalon					is boolean
+      	nIDListeAvancementPrec	is int on 8 bytes
+      	sCodePrec				is string
+      	nCouleurFondPrec		is int on 8 bytes
+      	nIDStadeAvancementPrec	is int on 8 bytes
+      	dDatePrec				is date
+      	dDatePrecSource			is date
+      	nCouleurJalonFond		is int on 8 bytes
+      	nCouleurJalonPolice		is int on 8 bytes
+      	nCouleurPeriodeFond		is int on 8 bytes
+      	nCouleurPeriodePolice	is int on 8 bytes
+      	nIDStadeAvancement		is int on 8 bytes
+      	nIDListeAvancement		is int on 8 bytes
+      	nIDTranche				is int on 8 bytes
+      	bRetard					is boolean
+      end
+      
+      STAffaire is structure
+      	sLibelle		is string
+      	rDureeH			is real
+      	rDureeConsomme	is real
+      end
+      
+      STTranchePlanning is structure
+      	taListeRDV	is ASSOCIATIVE ARRAY of STStadeAvancement dynamic
+      	nIDTranche	is int on 8 bytes
+      end
+      
+      
+      STRessourcePlanning is Structure
+      	sLibelle	is string
+      	nIdTranche	is int on 8 bytes
+      	nLigne		is int
+      end
+      
+      ENomService is enumeration
+      	COMPTA			= 1
+      	PROMO			= 2
+      	CONSULTATION	= 3
+      	DCIAL			= 4
+      	ADMIN			= 5
+      	JURIDIQUE		= 6
+      	DIRECTION_PROMO	= 7
+      end
+      
+      EAirBatMode is enumeration
+      	Ajouter		= 1
+      	Modifier	= 2
+      	Ignorer		= 3
+      	Verrouillée	= 4
+      end
+      
+      constante
+      	CODE_APPLICATION				= "PromoComm"
+      	DATE_NULL						= "00000000000000000"
+      	DATE_NULL_COURT					= "00000000"
+      	NUM_LIG_START					= 6
+      	COL_DATE_START					= 12
+      	COUL_APRES_LIV					= 10092543
+      	COUL_AVANT_LIV					= 12632256
+      	COUL_COM						= 16777164
+      	EVENEMENT_RESERVATION			= 1
+      	EVENEMENT_ACTE					= 2
+      	EVENEMENT_ANNULATION			= 3
+      	BASE_GROUPWARE					= "PromoComm_groupware.accdb"
+      	BASE_MAIL						= "PromoComm_mail.accdb"
+      	DROIT_LECTURE_SEULE				= 1
+      	DROIT_MASQUER					= 2
+      	//HF_RS							= "HABITATION FAMILIALE"
+      	IDGESTIONNAIRE_HF				= 10
+      	BALISE_OUVRE					= "["
+      	BALISE_FERME					= "]"
+      	MSG_MAIL_PREPARE				= "Mail préparé, prêt à être envoyé dans la boite Envoi mail"
+      	MSG_MAIL_ENVOYE					= "Mail préparé et envoyé"
+      	USER_PARAM_LAST_ACCESS			= "LastAccess"
+      	USER_PARAM_ID_PREPARE_MODELE	= "Last_id_prepare_modele"
+      	GANTT_COULEUR_REELLE_FOND		= DarkGreen
+      	GANTT_COULEUR_REELLE_POLICE		= White
+      	MANTIS_API_TOKEN				= "gFId-jR5ah_CUk-0QluRAIvpACs_TuhN"
+      	MANTIS_API_URL					= "https://support.in-set.com/api/rest"
+      	PARAM_AIRBAT_FICHIER			= "FichierAirBat"
+      	PARAM_AIRBAT_IDOPRATION			= "IDOperationAirBat"
+      end
+      stGstMyService		is stServices
+      gtabGtabServices	is array of stServices
+      
+      EFormatEnTete		is enumeration
+      	FormatSaisie	= 1
+      	FormatPromotion	= 2
+      end
+      
+      STFormatEnTete is structure
+      	CouleurFond		is int
+      	CouleurPolice	is int
+      end
+      
+      ETypeDate is enumeration
+      	DatePrevi	= 1
+      	DateReelle	= 2
+      end
+      
+      EEtatStadeAlerte is enumeration
+      	Vide					= 1
+      	NonVide					= 2
+      	SoixanteJoursEtMoins	= 3
+      	DouzeMoisEtPlus			= 4
+      end
+      
+      ETypeReserve is enumeration
+      	GParfaitAchèvement		= 5
+      	RéserveDeLivraison		= 3
+      	RéserveComplementaire	= 4
+      end
+      
+      //req is SQL Query =
+      //[
+      //	SELECT Tranche.DateConvention, Tranche.DateLivraisonContractuelle  FROM Tranche
+      //]
+      //req.ExecuteQuery()
+      
+      gstMyFormatEnTete	is STFormatEnTete
+      
+      gtaListeFormatEnte	is associative array of STFormatEnTete
+      
+      gstMyFormatEnTete.CouleurFond				= LightYellow
+      gstMyFormatEnTete.CouleurPolice				= DarkBlue
+      gtaListeFormatEnte[FormatSaisie..Value]		= gstMyFormatEnTete
+      gstMyFormatEnTete.CouleurFond				= DarkOrange
+      gstMyFormatEnTete.CouleurPolice				= white
+      gtaListeFormatEnte[FormatPromotion..Value]	= gstMyFormatEnTete
+      
+      gtabStade is array of 10 string
+      
+      gtabStade[1]	= "ESQ"
+      gtabStade[2]	= "DPC"
+      gtabStade[3]	= "AO"
+      gtabStade[4]	= "COM"
+      gtabStade[5]	= "OS"
+      gtabStade[6]	= "RECEP"
+      gtabStade[7]	= "LIV"
+      gtabStade[8]	= "LIVC"
+      gtabStade[9]	= "SAV"
+      gtabStade[10]	= "GPA"
+      
+      
+      stServices is Structure
+      	sNomService		is string
+      	eService		is ENomService
+      	bWithPassword	is boolean
+      end
+      gbIsDataTest is boolean
+      if fFileExist(fExeDir() + [fSep()] + "data_test") or fFileExist(fExeDir() + [fSep()] + "data_test.ini") then
+      	gbIsDataTest=True
+      END
+      
+      gbIsDebug						= fFileExist(fExeDir() + [fSep()] + "debug")
+      
+      stGstMyService.sNomService		= "Promotion"
+      stGstMyService.eService			= PROMO
+      stGstMyService.bWithPassword	= true
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Comptabilité"
+      stGstMyService.eService			= COMPTA
+      stGstMyService.bWithPassword	= true
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Consultation"
+      stGstMyService.eService			= CONSULTATION
+      stGstMyService.bWithPassword	= False
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Direction commercial"
+      stGstMyService.eService			= DCIAL
+      stGstMyService.bWithPassword	= true
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Administrateur"
+      stGstMyService.eService			= ADMIN
+      stGstMyService.bWithPassword	= true
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Juridique"
+      stGstMyService.eService			= JURIDIQUE
+      stGstMyService.bWithPassword	= True
+      gtabGtabServices.Add(stGstMyService)
+      
+      stGstMyService.sNomService		= "Direction Promotion"
+      stGstMyService.eService			= DIRECTION_PROMO
+      stGstMyService.bWithPassword	= true
+      gtabGtabServices.Add(stGstMyService)
+      
+      geCurService		is string
+      gStCurService		is ENomService
+      gbModeTest			is boolean
+      
+      gsCurUserWindows	is string	= NetworkUser()
+      gclMyDataBase.ParamPath(gsCurUserWindows)//Laisser vide pour GWP
+      if not gclMyDataBase.ConnectDatabase(False) then
+      	EndProgram()
+      END
+      
+      
+      //HDescribeTrigger(Lot,"HAJOUTE,HMODIFIE,HSUPPRIME,HRAYE,HECRIT",Lot_update,hTriggerAfter)
+      
+      
+      
+      //sFullPathToXML is string =SysDir(srCommonAppData) + "\" + CODE_APPLICATION + "\Param_" + gsCurUserWindows + ".xml"
+      //InitParameter(paramXML, sFullPathToXML)
+      
+      <block "Onglets Paramètres">
+      	global
+      	enumOngletParam is enumeration
+      		opNull								= 0
+      		opDefault							= 1
+      		opSystem							= 2
+      		opValeurParam						= 3
+      		opArchitect							= 4
+      		opIntervenant						= 5
+      		opStadeAvancement					= 6
+      		opAssocies							= 7
+      		opCommerciaux						= 8
+      		opBanque							= 9
+      		opCivilite							= 10
+      		opConcepts							= 11
+      		opOperation							= 12
+      		opReservePiece						= 13
+      		opReserveType						= 14
+      		opPrestataire						= 15
+      		opDroit								= 17
+      		opAssurance							= 18
+      		opLabel								= 19
+      		opCertification						= 20
+      		opPerformanceEnergetique			= 21
+      		opMissionMOEInterne					= 22
+      		opCommune							= 23
+      		opZonageABC							= 24
+      		opModeleMail						= 25
+      		opStructure							= 26
+      		opRegleAlerteStadeAvancement		= 27
+      		opCategorieSubvention				= 28
+      		opOrganismeSubvention				= 29
+      		opStructureListes					= 30
+      		opArchiveStadeAvancement			= 31
+      		opBudget							= 32
+      		opAcquereurPlafondRessources		= 33
+      		opSuiviTicket						= 34
+      		opTypeBatiment						= 35
+      		opeSecteurGeographiqueDeveloppement	= 36
+      		opTypeMission						= 37
+      		opNotaire							= 38
+      		opCategorieFrais					= 39
+      		opFonctionInterlocateurNotaire		= 40
+      		opMoyenPaiement						= 41
+      		opEquipePersonne					= 42
+      		opPartenariat						= 43
+      		opGestionnaireSCCV					= 44
+      		opMotifRemunerationAssocie			= 45
+      		opImportLot							= 46
+      		opTypeFoncier						= 47
+      		opUsageFrais						= 48
+      		opEditeurCode						= 49
+      		opEditeurRequete					= 50
+      		opMotifClauseParticuliereComm		= 51
+      		opDomaineStadeAvancement			= 52
+      		opMotifAnnulation					= 53
+      		opDestination						= 54
+      		opNatureAchat						= 55
+      	end
+      <END>
+      
+      gclUserParam	is clsUserParam
+      
+      //TODO 1 fois par semaine
+      bUpdateStade	is boolean	= false
+      if bUpdateStade then
+      	ToastDisplay("Mise à jour des stades d'avancement",toastLong,vaMiddle,haCenter)
+      	Update_All_Tranche()
+      	ToastDeleteAll()
+      end
+      
+      STIDItem is Structure
+      	nID			is variant
+      	sCode		is string
+      	sLibelle	is string
+      end
+      
+      MyIDItem																is STIDItem
+      gtabList_Organisme														is array of STIDItem
+      gtaReserveType															is associative array of STIDItem
+      gtabBanqueActionType													is ARRAY of STIDItem
+      gtabGarantieEmpruntActionType											is ARRAY of STIDItem
+      gtabTypeBatiment														is associative array of STIDItem
+      gtabTypeBatimentStade													is ASSOCIATIVE ARRAY of MTypeBatimentStade dynamic
+      gtabCiviliteCourt														is ASSOCIATIVE ARRAY of  STIDItem
+      gtabCivilite															is ARRAY of STIDItem
+      
+      gtabInterlocuteurNotaire												is ARRAY of STIDItem
+      gtabDecalageUniteTemps													is array of STIDItem
+      gtabFonctionInterlocateurNotaire										is array of STIDItem
+      gtabListeStatutPartSociale												is array of STIDItem
+      gtabGestionnaireSCCV													is array of STIDItem
+      gtabPrestataireMission													is array of STIDItem
+      gtabPrestataireOperation												is array of STIDItem
+      gtabPartenariat															is array of STIDItem
+      gtabPeriodicite															is array of STIDItem
+      gtabMotifRemunerationAssocie											is array of STIDItem
+      gtabEquipePersonne														is array of STIDItem
+      gtabMoyenDePaiement														is array of STIDItem
+      gtabCategorieFrais														is array of STIDItem
+      gtabIndextaux															is array of STIDItem
+      gtabListeFinPret														is array of STIDItem
+      gtabBanque																is array of STIDItem
+      gtabTypeFinancement														is array of STIDItem
+      gtabActionAlerte														is array of STIDItem
+      gtabOrganismeGarantieEmprunt											is array of STIDItem
+      gtabMotifClauseParticuliereComm											is array of STIDItem
+      gtabNatureAchat															is array of STIDItem
+      gtabOrganismeAgrement													is array of STIDItem
+      gtabBanqueCourtage														is array of STIDItem
+      gtabUsageFrais															is array of STIDItem
+      gtabDomaineStadeAvancement												is array of STIDItem
+      gtabTypeMission															is array of STIDItem
+      gclMyTypeBatimentStade													is object MTypeBatimentStade dynamic
+      gtabPeriodeTauxGFA														is array of STIDItem
+      gtabTabActionFinGFAType													is array of STIDItem
+      gtabStatutApportPromoteurGFA											is array of STIDItem
+      
+      LoadDataList()
+     type : 196608
+   -
+     code : |1+
+      SaveParameter(USER_PARAM_LAST_ACCESS,DateSys + TimeSys)
+     type : 196610
+   -
+     type : 196621
+   -
+     type : 196627
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+rad :
+ internal_properties : IQAAACAAAACYP0h+bAd91/mjkPHq9cpKhhx82cdYyh+wsXk=
+project_explorer :
+ explorer_type : project
+ children :
+  -
+    explorer_type : windows
+    children :
+     -
+       name : Commercialisation
+       explorer_type : custom_folder
+       children :
+        -
+          name : REQ_InterfaceCommercialisation_Lot
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Commercialisation_LotResa
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_InterfaceCommercialisation_Lot_2
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_Commercialisation
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Reservation
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Reservation_Tout
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Lot_selon_acquereur
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_PrestataireComm2
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Commercialisation_Resa
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Acquereur_Simple
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Vendeur_Lot
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_CommVendeur
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_CommVendeur_simple
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_CommVendeur
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Comm_Resa_4
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Commercialisation_Annulation
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Acquereur_Dun_Lot
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_ListeTauxTVA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_XLComm_Synthese
+          explorer_type : element
+          type : 5
+        -
+          name : Synthèse
+          explorer_type : custom_folder
+        -
+          name : REQ_ProfilClient
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_VersementDepotGarantie
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_IDCommercialisation_courante
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_RechercheAcquereur
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_RechercheAcquereur
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_AvecTMA
+          explorer_type : element
+          type : 2
+     -
+       name : PanneauAccueil
+       explorer_type : custom_folder
+       children :
+        -
+          name : REQ_Tranche_Stade_COM
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_SCCV_Creation_DernierMois
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_SCCV_Liquidation_DernierMois
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Tranche_Situation_DernierMois_LancementCom
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Tranche_Situation_DernierMois_LIV
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Tranche_Situation_DernierMois_TRAVAUX
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Tranche_StadeAvancement
+          explorer_type : element
+          type : 5
+        -
+          name : FI_Tranche_Situation_DernierMois_LancementCom
+          explorer_type : element
+          type : 8
+        -
+          name : FI_Tranche_Situation_DernierMois_TRAVAUX
+          explorer_type : element
+          type : 8
+        -
+          name : FI_Tranche_Situation_DernierMois_LIV
+          explorer_type : element
+          type : 8
+        -
+          name : FI_SCCV_Creation_DernierMois
+          explorer_type : element
+          type : 8
+        -
+          name : FI_SCCV_Liquidation_DernierMois
+          explorer_type : element
+          type : 8
+        -
+          name : REQ_Tranche_Situation_DernierMois_LIV_Graphique
+          explorer_type : element
+          type : 5
+        -
+          name : FI_Graph_LIV
+          explorer_type : element
+          type : 8
+     -
+       name : Operations
+       explorer_type : custom_folder
+       children :
+        -
+          name : FEN_TABLE_Operation
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_SansNom_PRomoComm1
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_ChargeOp_selon_operation
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Table_REQ_ChangeOp_selon_operation
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_ChargeOp
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Avancement_selon_domaine
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_StadeAvancement_Operation
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_XLPlanning_Tranche
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Participation_HF
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Participation_NonHF
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_StadeAvancement_Planning
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_StadeAvancementPlanning
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Tranche_Planning
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Operation_Tranche
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Planning_Decaler_Date
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_StadeAvancement_DatePrevi
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Min_StadeAvancement_Promo
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Max_StadeAvancement_Promo
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Subvention_Simple
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_StadeAvancement
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Interface_Operation_Tranche
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_StadeAvancement
+          explorer_type : element
+          type : 2
+        -
+          name : ETAT_StadeAvancementPlanning_A3
+          explorer_type : element
+          type : 3
+        -
+          name : ETAT_SansNom2
+          explorer_type : element
+          type : 3
+        -
+          name : ETAT_SansNom3
+          explorer_type : element
+          type : 3
+        -
+          name : FEN_GenerateTableurPlanning
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_DateADecaler
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Operation_Simple
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_TABLE_Commercialisation
+          explorer_type : element
+          type : 2
+     -
+       name : Admin_Client
+       explorer_type : custom_folder
+       children :
+        -
+          name : REQ_InterfaceAdminClient_Lot
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_XL_AdminClient
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_TMA_Nb
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_TABLE_AdminClients
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_Tranche_Adresse
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Lot_Adresse_SelonNatureAchat
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_REQ_Promo_Acquereur_Lot
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Promo_Acquereur
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_XL_AdminClient_0
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_XL_TMA
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_AdminClient
+          explorer_type : element
+          type : 2
+     -
+       name : Promotion
+       explorer_type : custom_folder
+       children :
+        -
+          name : FEN_SAV_Promotion
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Table_ReserveEntreprise
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_ReserveEntreprise
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Table_Acquereur
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_Acquereur
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Reserve
+          explorer_type : element
+          type : 5
+        -
+          name : ETAT_SansNom1
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_TABLE_Acquereur
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_DateReservation_Annee
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Acquereur_CommuneOrigine
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Report_Service
+          explorer_type : element
+          type : 5
+        -
+          name : ETAT_Reserve_ParEntreprise_old
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_Reserve_tout
+          explorer_type : element
+          type : 5
+        -
+          name : ETAT_Reserve_ParEntreprise
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_ReserveEntreprise_Operation
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_SAV_Promotion
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_AcquereurAdresses
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Reserve_MultiEntreprise
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_EnvoyerMail_Reset
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_ReserveEnCours_OperationEntreprise
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_SAV_Imprimer
+          explorer_type : element
+          type : 2
+        -
+          name : ETAT_Reserve_ParLot
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_Acquereur_Tout
+          explorer_type : element
+          type : 5
+        -
+          name : ETAT_Reserve_AcquereursParOperation
+          explorer_type : element
+          type : 3
+        -
+          name : FEN_Fiche_Reserve
+          explorer_type : element
+          type : 2
+        -
+          name : ETAT_Reserve_ParEntreprise_v2
+          explorer_type : element
+          type : 3
+        -
+          name : ETAT_Operation
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_Reserve_tout_tri_entreprise
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Reserve_tout_tri_lot
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Reserve_tout_tri_lot_2
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Import_AirBat
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_SansNom_PRomoComm3
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_Acquereur_v1
+          explorer_type : element
+          type : 2
+     -
+       name : Compta
+       explorer_type : custom_folder
+       children :
+        -
+          name : FEN_Compta_old
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Financement_PSLA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Financement
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_GFA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_PSLA
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_TABLE_Honoraire
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Financement_1_pourcent
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_DeblocagePSLA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_RemboursementAnticipe
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Avancement
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Contrat_PSLA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_TypeFinancement_OC
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_TypeFinancement_1_pourcent
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Mission
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_FraisFinancierPub
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_HonoCommHFFacture
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_GFA_2
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_ReducGFA
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Financement_2
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Compta
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Financement_PSLA_2
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_Mission
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_ContratPSLA
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_GFA
+          explorer_type : element
+          type : 2
+     -
+       name : SCCV
+       explorer_type : custom_folder
+       children :
+        -
+          name : REQ_StructureJuridique
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Comptable
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_StructureJuridique
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_Participation
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Operation_selon_StructureJuridique
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Comptebancaire
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_CentreImpots
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_BilanStock
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_TABLE_StructureJuridique
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_InterlocuteurSIE
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Associe
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Banque
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_Participation
+          explorer_type : element
+          type : 2
+     -
+       name : Param
+       explorer_type : custom_folder
+       children :
+        -
+          name : FEN_Fiche_Operation
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_Tranche
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_Lot
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Param
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_Avancement
+          explorer_type : element
+          type : 2
+        -
+          name : FEN_Fiche_ArchiveStadeAvancement
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_INSERT_ArchiveStadeAvancement
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_ArchiveStadeAvancement_Export
+          explorer_type : element
+          type : 5
+        -
+          name : AlerteStadesAvancement
+          explorer_type : custom_folder
+          children :
+           -
+             name : REQ_Operation_AvecAlerte
+             explorer_type : element
+             type : 5
+           -
+             name : REQ_Tranche_AlerteStadeTexte
+             explorer_type : element
+             type : 5
+        -
+          name : Intervalle
+          explorer_type : custom_folder
+          children :
+           -
+             name : FEN_Intervalle
+             explorer_type : element
+             type : 2
+           -
+             name : REQ_StadeAvancementIntervalle
+             explorer_type : element
+             type : 5
+        -
+          name : REQ_Assistante
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Operation
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Table_Contentieux
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_InterlocuteurNotaire_Operation
+          explorer_type : element
+          type : 5
+     -
+       name : Tranches
+       explorer_type : custom_folder
+     -
+       name : Mail
+       explorer_type : custom_folder
+       children :
+        -
+          name : FEN_EnvoiMail
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_PrepareMail
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_PreparePJ
+          explorer_type : element
+          type : 5
+        -
+          name : FEN_Fiche_PrepareMail
+          explorer_type : element
+          type : 2
+        -
+          name : REQ_PrepareMail_A_Envoyer
+          explorer_type : element
+          type : 5
+        -
+          name : REQ_Delete_Mail_envoye
+          explorer_type : element
+          type : 5
+        -
+          name : ETAT_Envoi
+          explorer_type : element
+          type : 3
+        -
+          name : REQ_PrepareMail_pour_Etat
+          explorer_type : element
+          type : 5
+resources :
+ string_res :
+  identifier : 0x0
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA9YLld/+gQYDghvN8BIg1Gctp7t+1TdhRD1WiHo1B83EO716015wba00s=

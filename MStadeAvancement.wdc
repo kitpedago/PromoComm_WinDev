@@ -1,0 +1,66 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : MStadeAvancement
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1d4f2fd300ae4738
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      MStadeAvancement est une Classe <mapping=StadeAvancement>
+      
+      	// Le code se trouvant entre <MAPPING> et <FIN> est généré automatiquement.
+      	// Il sera effacé et recréé entièrement à chaque génération depuis le menu contextuel
+      	// du fichier dans l'explorateur de projet "..Regénérer la classe modèle".
+      	<MAPPING>
+      	m_nIDStadeAvancement			est un entier				<mapping=IDStadeAvancement, clé unique>
+      	m_nIDListeAvancement			est un entier				<mapping=IDListeAvancement>
+      	m_nIDTranche					est un entier				<mapping=IDTranche>
+      	m_dhDatePrevComptaDebutAnnee	est une dateheure			<mapping=DatePrevComptaDebutAnnee>
+      	m_dhDatePrevMAJPromo			est une dateheure			<mapping=DatePrevMAJPromo>
+      	m_dhDateReelle					est une dateheure			<mapping=DateReelle>
+      	m_sCommentaire					est une chaîne UNICODE		<mapping=Commentaire>
+      	m_nAjoutNbMois					est un entier				<mapping=AjoutNbMois>
+      	m_nOrdre						est un entier				<mapping=Ordre>
+      	m_rPourcentageAvancementReel	est un réel sur 4 octets	<mapping=PourcentageAvancementReel>
+      	m_moMontantPrevi				est un monétaire			<mapping=MontantPrevi>
+      	m_bAvecAppelFondClientSuppl		est un booléen				<mapping=AvecAppelFondClientSuppl>
+      	<FIN>
+      	m_dDateIntervalle 				is date
+      FIN
+     type : 131072
+  procedures :
+   -
+     name : Constructeur
+     procedure_id : 2111959333556143928
+     type_code : 27
+     code : |1-
+      PROCEDURE Constructeur()
+     type : 589824
+   -
+     name : Destructeur
+     procedure_id : 2111959333556209464
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructeur()
+      
+     type : 655360
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1d4f2fd300b74767
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

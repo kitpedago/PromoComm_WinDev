@@ -1,0 +1,489 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : CPlanning
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1d68447c01e98d78
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      CPlanning is a Class
+      	m_gtaStadeAvancement is ASSOCIATIVE ARRAY of STStadeAvancement dynamic
+      	m_gtaTranche is ASSOCIATIVE ARRAY of STTranchePlanning dynamic
+      	m_nIndiceStade is int
+      	m_gtaRessource is ASSOCIATIVE ARRAY of STRessourcePlanning
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 2119018924076600696
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 2119018924076666232
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+      
+     type : 655360
+   -
+     name : LoadRDV
+     procedure_id : 2119019005681129471
+     type_code : 12
+     code : |1+
+      Procédure LoadRDV(sdREQ_Tranche_Planning is data source, local nTop is int=0)
+      
+      stMyStade is STStadeAvancement dynamic
+      dDateStart is date
+      dDateStart=DATE_NULL_COURT
+      dDateFin is date
+      dDateFin=DATE_NULL_COURT
+      bDatePrevi is boolean
+      pstMyTranche is STTranchePlanning dynamic
+      bRetard is boolean
+      nTranche is int=1
+      //nIDStadeAvancementPrec is int on 8 bytes
+      sRessource is string
+      stMyRessource is STRessourcePlanning
+      
+      //HExecuteQuery(REQ_Tranche_Planning)
+      FOR EACH sdREQ_Tranche_Planning 
+      	if (nTop>0 and nTranche<nTop) or nTop=0 then
+      	
+      		sRessource=sdREQ_Tranche_Planning.Operation + " | " + sdREQ_Tranche_Planning.Tranche + CR + sdREQ_Tranche_Planning.Commune + " | " + sdREQ_Tranche_Planning.ChargeOpe + CR + "OS : "
+      		if sdREQ_Tranche_Planning.StadeOS<>Null then
+      			sRessource+=DateToString(sdREQ_Tranche_Planning.StadeOS,"JJ/MM/AAAA")
+      		end
+      		stMyRessource.nIdTranche=sdREQ_Tranche_Planning.IDTranche
+      		stMyRessource.sLibelle=sRessource
+      		m_gtaRessource[stMyRessource.nIdTranche]=stMyRessource
+      		
+      		REQ_StadeAvancement_Planning.ExecuteQuery(Null,sdREQ_Tranche_Planning.IDTranche)
+      		
+      		pstMyTranche=new STTranchePlanning
+      		
+      		FOR EACH REQ_StadeAvancement_Planning
+      //if REQ_StadeAvancement_Planning.IDStadeAvancement=3393 then stop
+      			bRetard=false
+      			dDateStart=DATE_NULL_COURT
+      			bDatePrevi=False
+      			if REQ_StadeAvancement_Planning.DateReelle<>DATE_NULL_COURT then
+      				dDateStart=REQ_StadeAvancement_Planning.DateReelle
+      				bDatePrevi=False
+      			else if REQ_StadeAvancement_Planning.DatePrevMAJPromo<>DATE_NULL_COURT then
+      				dDateStart=REQ_StadeAvancement_Planning.DatePrevMAJPromo
+      				bDatePrevi=True
+      				if REQ_StadeAvancement_Planning.DatePrevMAJPromo<DateJour() then
+      					bRetard=true
+      				END
+      			end
+      			stMyStade=new STStadeAvancement
+      			stMyStade.dDatePrecSource=DATE_NULL
+      			stMyStade.dDatePrec=DATE_NULL
+      			stMyStade.nIDTranche=sdREQ_Tranche_Planning.IDTranche
+      			stMyStade.nIDStadeAvancement=REQ_StadeAvancement_Planning.IDStadeAvancement
+      			stMyStade.dDatePreviPromo=REQ_StadeAvancement_Planning.DatePrevMAJPromo
+      			stMyStade.dDateReelle=REQ_StadeAvancement_Planning.DateReelle
+      			stMyStade.dDate=dDateStart
+      			stMyStade.dDateSource=dDateStart
+      			if stMyStade.dDate<>DATE_NULL_COURT then
+      				stMyStade.dDate=FirstDayOfMonth(stMyStade.dDate)
+      			end
+      			stMyStade.bDatePrevi=bDatePrevi
+      			stMyStade.sLibelle=REQ_StadeAvancement_Planning.Code
+      			stMyStade.bJalon=REQ_StadeAvancement_Planning.GanttJalon
+      			stMyStade.nIDListeAvancementPrec=REQ_StadeAvancement_Planning.GanttDureeDepuisStade
+      			stMyStade.nIDStadeAvancement=REQ_StadeAvancement_Planning.IDStadeAvancement
+      //if stMyStade.nIDStadeAvancement=3393 then STOP			
+      			if stMyStade.nIDListeAvancementPrec<>0 then
+      				REQ_StadeAvancement.ParamIDTranche=stMyStade.nIDTranche
+      				REQ_StadeAvancement.ParamIDListeAvancement=stMyStade.nIDListeAvancementPrec
+      				REQ_StadeAvancement.ExecuteQuery()
+      				REQ_StadeAvancement.ReadFirst()
+      				stMyStade.nIDStadeAvancementPrec=REQ_StadeAvancement.IDStadeAvancement
+      				if REQ_StadeAvancement.DateReelle<>DATE_NULL then
+      					stMyStade.dDatePrecSource=REQ_StadeAvancement.DateReelle
+      				else if REQ_StadeAvancement.DatePrevMAJPromo<>DATE_NULL
+      					stMyStade.dDatePrecSource=REQ_StadeAvancement.DatePrevMAJPromo
+      					if stMyStade.dDatePrecSource<DateJour() then
+      						bRetard=true
+      					END
+      				END
+      				if stMyStade.dDatePrecSource<>DATE_NULL_COURT then
+      					stMyStade.dDatePrec=FirstDayOfMonth(stMyStade.dDatePrecSource)
+      				END
+      				stMyStade.sCodePrec=DLookup("Code","Avancement","IDListeAvancement=" + stMyStade.nIDListeAvancementPrec)
+      				stMyStade.nCouleurFondPrec=DLookup("CouleurPeriodeFond","Avancement","IDListeAvancement=" + stMyStade.nIDListeAvancementPrec)
+      			END
+      			stMyStade.nIDStadeAvancement=REQ_StadeAvancement_Planning.IDStadeAvancement
+      			if stMyStade.bDatePrevi then
+      				stMyStade.nCouleurJalonFond=REQ_StadeAvancement_Planning.CouleurJalonFond
+      				stMyStade.nCouleurJalonPolice=REQ_StadeAvancement_Planning.CouleurJalonPolice
+      				stMyStade.nCouleurPeriodeFond=REQ_StadeAvancement_Planning.CouleurPeriodeFond
+      				stMyStade.nCouleurPeriodePolice=REQ_StadeAvancement_Planning.CouleurPeriodePolice
+      			else
+      				stMyStade.nCouleurJalonFond=GANTT_COULEUR_REELLE_FOND
+      				stMyStade.nCouleurJalonPolice=GANTT_COULEUR_REELLE_POLICE
+      				stMyStade.nCouleurPeriodeFond=GANTT_COULEUR_REELLE_FOND
+      				stMyStade.nCouleurPeriodePolice=GANTT_COULEUR_REELLE_POLICE
+      			end		
+      			
+      			stMyStade.bRetard=bRetard
+      			m_gtaStadeAvancement[REQ_StadeAvancement_Planning.Code]=stMyStade
+      		end
+      		pstMyTranche.taListeRDV=m_gtaStadeAvancement
+      		pstMyTranche.nIDTranche=sdREQ_Tranche_Planning.IDTranche
+      		m_gtaTranche[sdREQ_Tranche_Planning.IDTranche]=pstMyTranche
+      		nTranche++
+      	end
+      end
+      
+     type : 458752
+   -
+     name : DisplayRDV
+     procedure_id : 2119689166577899032
+     type_code : 12
+     code : |1+
+      PROCEDURE DisplayRDV(local Control_Planning is control)
+      pstMyStade is STStadeAvancement dynamic
+      cRDV is Appointment
+      pstMyTranche is STTranchePlanning dynamic
+      nIndiceStade is int
+      gtabRDV is ASSOCIATIVE ARRAY of Appointment 
+      gtabIndiceJalon is ASSOCIATIVE ARRAY of int on 8 bytes 
+      gtabIndicePeriode is ASSOCIATIVE ARRAY of int on 8 bytes 
+      gtabIDAvancementRDV is ASSOCIATIVE ARRAY of int on 8 bytes 
+      gtabIndiceRDV is ASSOCIATIVE ARRAY of int on 8 bytes 
+      
+      for each e of m_gtaRessource
+      	Control_Planning.AddResource(e.sLibelle + gLink(e.nIdTranche))
+      end
+      
+      i is int
+      j is int
+      TraceDeleteAll()
+      FOR EACH pstMyTranche of m_gtaTranche// gtaStadeAvancement
+      	j++
+      	FOR EACH pstMyStade of pstMyTranche.taListeRDV
+      		i++
+      
+      		if pstMyTranche.nIDTranche=pstMyStade.nIDTranche then
+      			//Trace(pstMyStade.nIDStadeAvancement)
+      			cRDV=GenerateRDV(pstMyStade)
+      			AjouteLigneGantt()
+      		end
+      	end
+      	//	stop
+      end
+      
+      	INTERNAL PROCEDURE AjouteLigneGantt()
+      	nIndiceStade=Control_Planning.AddAppointment(cRDV)
+      	gtabRDV[nIndiceStade]=cRDV
+      	if pstMyStade.bJalon then
+      		gtabIndiceJalon[pstMyStade.nIDStadeAvancement]=nIndiceStade
+      	else if pstMyStade.nIDStadeAvancementPrec<>0 then
+      		gtabIndicePeriode[pstMyStade.nIDStadeAvancementPrec]=nIndiceStade
+      	end
+      	gtabIDAvancementRDV[nIndiceStade]=pstMyStade.nIDStadeAvancement
+      	gtabIndiceRDV[pstMyStade.nIDStadeAvancement]=nIndiceStade
+      	end
+      
+     type : 458752
+   -
+     name : GenerateRDV
+     procedure_id : 2119689578894789834
+     type_code : 12
+     code : |1+
+      Procédure private GenerateRDV(local stMyStade is STStadeAvancement dynamic) : Appointment
+      cRDV is an Appointment
+      dDatePrec is date
+      dDatePrecSource is date
+      sCodePrec is string
+      nIDStadeAvancementPrec is int on 8 bytes
+      nCouleurPrec is int
+      dDateStart is date
+      dDateStart=DATE_NULL_COURT
+      dDateFin is date
+      dDateFin=DATE_NULL_COURT
+      
+      dDateBorneMin is date=REQ_Min_StadeAvancement_Promo.le_minimum_DatePrevMAJPromo
+      dDateBorneMax is date=REQ_Max_StadeAvancement_Promo.le_maximum_DatePrevMAJPromo
+      
+      
+      
+      if stMyStade.dDate<>DATE_NULL_COURT then
+      	if stMyStade.dDate>dDateBorneMin and stMyStade.dDate<dDateBorneMax then
+      		if stMyStade.bJalon then
+      			cRDV.Reset()
+      			with cRDV
+      				..ID=GetIdentifier()
+      				..StartDate=stMyStade.dDate
+      				dDateFin=stMyStade.dDate
+      				dDateFin..Day+=30
+      				..EndDate=dDateFin
+      				..BackgroundColor=stMyStade.nCouleurJalonFond
+      				..Title=GenerateTitleRDV(stMyStade.sLibelle)
+      				..Resource=stMyStade.nIDTranche
+      				//..ToolTip=DateToString(stMyStade.dDateSource,"JJ/MM/AAAA") + " " + stMyStade.nIDStadeAvancement
+      				..ToolTip=stMyStade.dDateSource.ToString("JJ/MM/AAAA")
+      				..Note=stMyStade.nIDTranche + ";" + stMyStade.nIDStadeAvancement + ";" + stMyStade.nCouleurJalonPolice + ";" + stMyStade.bRetard
+      				..Location="0;0"
+      			end
+      		else if stMyStade.nIDListeAvancementPrec<>0 then
+      			sCodePrec=stMyStade.sCodePrec
+      			nIDStadeAvancementPrec=stMyStade.nIDStadeAvancementPrec//DLookup("IDStadeAvancement","StadeAvancement","IDTranche=" + stMyStade.nIDTranche + " AND IDListeAvancement=" + stMyStade.nIDStadeAvancementPrec)
+      			dDatePrec=stMyStade.dDatePrec
+      			dDatePrecSource=stMyStade.dDatePrecSource
+      			if dDatePrec<>DATE_NULL_COURT then //Pourquoi ?
+      				nCouleurPrec=stMyStade.nCouleurFondPrec//gtaStadeAvancement[sCodePrec].nCouleurPeriodeFond
+      				cRDV.Reset()
+      				with cRDV
+      					..ID=GetIdentifier()
+      					..StartDate=dDatePrec
+      					..EndDate=stMyStade.dDate
+      					..BackgroundColor=nCouleurPrec
+      					//..Title=GenerateTitleRDV(sCodePrec + stMyStade.nIDTranche, stMyStade.sLibelle + " " + stMyStade.nIDStadeAvancement, dDatePrecSource, stMyStade.dDateSource)
+      					..Title=GenerateTitleRDV(sCodePrec, stMyStade.sLibelle, dDatePrecSource, stMyStade.dDateSource)
+      					..Resource=stMyStade.nIDTranche
+      					..Note=stMyStade.nIDTranche + ";" + nIDStadeAvancementPrec + ";" + stMyStade.nCouleurPeriodePolice + ";" + stMyStade.bRetard
+      					..Location=stMyStade.nIDTranche + ";" + stMyStade.nIDStadeAvancement
+      				end
+      			end
+      		end
+      	end
+      end
+      
+      result cRDV
+      
+      
+      
+      
+      
+     type : 458752
+   -
+     name : GenerateTitleRDV
+     procedure_id : 2119690437888317150
+     type_code : 12
+     code : |1+
+      Procédure private GenerateTitleRDV(local sLibelle1 is string, local sLibelle2 is string, local dDate1 is date, local dDate2 is date)
+      
+      result sLibelle1 + " > " + sLibelle2 + " | " + dDate1.ToString() + " > " + dDate2.ToString()
+      
+     type : 458752
+   -
+     name : GenerateTitleRDV
+     procedure_id : 2119690437888317150
+     type_code : 12
+     code : |1+
+      Procédure PRIVATE GenerateTitleRDV(local sLibelle1 is string)
+      
+      result sLibelle1
+      
+     type : 458753
+   -
+     name : DisplayTableur
+     internal_properties : IQAAACAAAAAOAS1vx2md+MwP8KkISAtYua+C8DovJ0Ya3OOdLET8vo18dNHCyYDQhx5ISU8VHaT2jjyl2hSuxOD3OUxIUMOjSOaEfEDC0aQA00k2sWaft3fSYjjRoGroMWS2psEcf7jQgrHLYumi0BwxgQBKC5Qx+NOMcgPiZWXzW1DQ0tof7V+9lAAx8ACY5WH1Yk8Hi9IH3zJPyNjvEYskwJ9BYkLKk/vprD/WSTTjrfYTBfgY/D1IBnscvgfzi1phdsh+dNKFZEPigbfTfzSoGjM8doWOuvhAbAmtdPNvQRax/8psotnhDSO+dMhpcY1VAd1MasZdPo77jNDau1Er35LVItCZj4/EGqtjzoPX+qTbAuPg8vLs8MmgKHJHQgK1JVjCe4stRArhOjDhM3nzM9H5tv8XWGry7A3Bsl4R6XukNcTMWugpcwIAX3atjG4CVwBvEivEDI1reyugKUgXXbhkhphhIvfYyM7jaoZVlwqJyXclS9RwYmP+hA+TrEQ=
+     procedure_id : 2122332474166131516
+     type_code : 12
+     code : |1+
+      PROCEDURE DisplayTableur(local dStart is date, local dEnd is date)
+      
+      i					is int
+      j					is int
+      cRDV				is an Appointment
+      
+      nStartLigne			is int		= 1
+      nStartColonne		is int		= 1
+      sStartColonneLettre	is string	="A"
+      nLigByRessource		is int		=3
+      nCurLig				is int
+      
+      dStartCalendar		is date		= FirstDayOfMonth(dStart)
+      dEndCalendar		is date		= FirstDayOfMonth(dEnd)
+      
+      taBRessourceID		is ASSOCIATIVE ARRAY of int
+      tabCellules			is array of cXLCell
+      tabAnneeMois		is array of int
+      taAnneeMoisColonne	is associative array of int
+      
+      clMyCell			is cXLCell
+      MyCell				is xlsCell
+      nNbMois				is int
+      nMois				is int
+      dCurDate			is date
+      nCurAnneMois		is int
+      nCurColonne			is int
+      nCurColonneFin		is int
+      taBRessourceLigne	is associative array of int
+      taNote				is array of string
+      
+      
+      //Place ressources dans cellules
+      nCurLig=nStartLigne+2
+      FOR EACH e of m_gtaRessource
+      	MyCell..Value		=e.sLibelle
+      	clMyCell.m_nNumCol	=nStartColonne
+      	clMyCell.m_nNumlig	=nCurLig
+      	clMyCell.m_xlCell	=MyCell
+      	tabCellules.Add(clMyCell)
+      	e.nLigne=nCurLig
+      	//m_gtaRessource[e.nIdTranche]=nCurLig
+      	nCurLig++
+      END
+      
+      //Charge AnneeMois
+      nNbMois	=CalculDureeMois(dStartCalendar, dEndCalendar)
+      
+      dCurDate=dStartCalendar
+      
+      FOR nMois = 1 TO nNbMois
+      	tabAnneeMois.Add(Left(dCurDate,6))
+      	nCurColonne									=nMois+nStartColonne
+      	taAnneeMoisColonne[Val(Left(dCurDate,6))]	=nCurColonne
+      	IF Middle(dCurDate,5,2)="01" THEN
+      		MyCell..Value		=Left(dCurDate,4)
+      		clMyCell.m_nNumCol	=nCurColonne
+      		clMyCell.m_nNumLig	=nStartLigne
+      		clMyCell.m_xlCell	=MyCell
+      		tabCellules.Add(clMyCell)
+      	END
+      	MyCell..Value		=dCurDate.ToString("MMM")
+      	clMyCell.m_nNumCol	=nCurColonne
+      	clMyCell.m_nNumLig	=nStartLigne+1
+      	clMyCell.m_xlCell	=MyCell
+      	tabCellules.Add(clMyCell)
+      	dCurDate..Month++
+      END
+      
+      nJalonColStart	is int
+      nJalonColEnd	is int
+      nCurAnneMoisFin	is int
+      
+      FOR EACH pstMyTranche of m_gtaTranche// gtaStadeAvancement
+      	j++
+      	FOR EACH pstMyStade of pstMyTranche.taListeRDV
+      		i++
+      		if pstMyTranche.nIDTranche=pstMyStade.nIDTranche then
+      			cRDV=GenerateRDV(pstMyStade)
+      			StringToArray(cRDV..Note,taNote,";")
+      			if cRDV..StartDate >= dStartCalendar and cRDV..EndDate <= dEndCalendar then
+      //				if cRDV..EndDate<>DATE_NULL then
+      //					Trace(DateToString(cRDV..StartDate) + " " + DateToString(cRDV..EndDate))
+      //				else
+      //					Trace(DateToString(cRDV..StartDate))
+      //				end
+      				nCurAnneMois=Val(Left(cRDV..StartDate,6))
+      				nCurColonne	=taAnneeMoisColonne[nCurAnneMois]
+      				//if m_gtaRessource[taNote[1]].nLigne=14 then stop				
+      				if nCurColonne>0 then
+      					if cRDV..StartDate=cRDV..EndDate then //RDV
+      						MyCell..Value		=cRDV..Title
+      						clMyCell.m_nNumCol	=nCurColonne
+      						clMyCell.m_nNumLig	=m_gtaRessource[taNote[1]].nLigne
+      						if cRDV..BackgroundColor=0 then
+      							MyCell..BackgroundColor	= LightGray
+      							MyCell..Font..Color		= Black
+      							MyCell..Border..Color	= LightGray
+      						else
+      							MyCell..BackgroundColor	= cRDV..BackgroundColor
+      							MyCell..Font..Color		= CouleurLisible(cRDV..BackgroundColor)//nCouleurPolice
+      							MyCell..Border..Color	= Transparent
+      						end
+      						MyCell..AlignmentV	=vaMiddle
+      						clMyCell.m_xlCell	=MyCell
+      						tabCellules.Add(clMyCell)						
+      						nCurAnneMois=nStartColonne+1
+      					else //Jalon
+      						nCurAnneMoisFin	=Val(Left(cRDV..EndDate,6))
+      						nCurColonneFin	=taAnneeMoisColonne[nCurAnneMoisFin]
+      						for nICol=nCurColonne to nCurColonneFin
+      							switch nICol
+      								case nCurColonne
+      									MyCell..Value=cRDV..Title
+      								OTHER CASE
+      									MyCell..Value=""
+      							END
+      							clMyCell.m_nNumCol	=nICol
+      							clMyCell.m_nNumLig	=m_gtaRessource[taNote[1]].nLigne
+      							if cRDV.BackgroundColor=0 then
+      								MyCell..BackgroundColor	= LightGray
+      								MyCell..Font..Color		= Black
+      								MyCell..Border..Color	= LightGray
+      							else
+      								MyCell..BackgroundColor	= cRDV..BackgroundColor
+      								MyCell..Font..Color		= CouleurLisible(cRDV..BackgroundColor)//nCouleurPolice
+      								MyCell..Border..Color	= Transparent
+      							end
+      							MyCell..AlignmentV	=vaMiddle
+      							clMyCell.m_xlCell	=MyCell
+      							tabCellules.Add(clMyCell)						
+      							nCurAnneMois=nStartColonne+1
+      						END
+      					END
+      				END
+      				
+      				//if nCurColonne=0 then stop
+      			end
+      		end
+      	end
+      	//	stop
+      end
+      
+      FEN_GenerateTableurPlanning.TBLR_Planning.DeleteAll()
+      FEN_GenerateTableurPlanning.TBLR_Planning.SelectPlus(sStartColonneLettre)
+      FEN_GenerateTableurPlanning.TBLR_Planning.StyleSelection(psheetAutomaticLineWrap,True)
+      FEN_GenerateTableurPlanning.TBLR_Planning[sStartColonneLettre]..Width=400
+      FEN_GenerateTableurPlanning.TBLR_Planning.SelectPlus("A1")
+      for each e of tabCellules
+      //	if e.m_nNumLig=3 and e.m_nNumCol=8 then stop
+      	MyCell<=e.m_xlCell
+      	FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig][e.m_nNumCol]					=MyCell
+      	MyCell..BackgroundColor																=e.m_xlCell.BackgroundColor
+      	//	with FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig, e.m_nNumCol]
+      	FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig, e.m_nNumCol]..BackgroundColor=e.m_xlCell.BackgroundColor
+      	FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig, e.m_nNumCol]..Font.Color		=e.m_xlCell.Font.color
+      	FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig, e.m_nNumCol]..Value			=e.m_xlCell.Value
+      	if e.m_xlCell.Value<>"" then
+      		//FEN_GenerateTableurPlanning.TBLR_Planning.SelectPlus([e.m_nNumLig, e.m_nNumCol])
+      	END
+      	//FEN_GenerateTableurPlanning.TBLR_Planning[e.m_nNumLig, e.m_nNumCol]..AlignmentV	=vaMiddle
+      	
+      	//		
+      	//	END
+      FIN
+      
+     type : 458752
+   -
+     name : CalculDureeMois
+     procedure_id : 2125649060767881308
+     type_code : 12
+     code : |1-
+      Procédure CalculDureeMois(local dDateDebut is date, local dDateFin is date)
+      
+      
+      result (dDateFin..Year * 12+dDateFin..Month) - (dDateDebut..Year*12+dDateDebut..Month) + 1
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1d68447801e37cbf
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

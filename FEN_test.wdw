@@ -1,0 +1,168 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_test
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_test
+ identifier : 0x201db89c0ea4af4e
+ internal_properties : IQAAACAAAAABbiGvoCELYAjpsIaPob7XQEIbLi/BdFt9fiUWChUJ5w8h3hLGAPmxroDPeUzqsXz1iDZvA3sWNi9LXtcYKhOWh/66ftkWR9sZ/mv48nzHtgaHMGNNrR7qKwr0XMzjdOAnjAy6F5IET2r8bxQ8Sw87l5kZr/C++7vLNNgRtPvjgqGQ68GlxXSwSKq8vdy8BiC2Dv/L07FeM4UMBIQb+xtoJsKGyREH2usWP6PH1UbrXsLYrPf4mOf1AzlKppXSy8cSAN8FSO4bFYmh48mKXkF2dYbnTvIApLFc5Ul0Wdu9LC7A1DvMcD/nfI9Is91WZMdKCAyl08DGvAwlB9AMbraNgYZVvVo8bWaXwKCnEB4ihp/1bIbw40o4GyBTCf2yde/UW5B3IdBCTx0kRPZJP01aaghJX9gHoRu14PzYlDse8JO/7/TJ8Bt0/kNy6FaRWl52OVkccaLX1F8AoMJhSOPtrbkZHgx4+zDhDbn5nGfLYUgKtGzbtnAJ1quI680ol/NboaH8PoONF+gngxphUYcd/IB7E/LKHo4VDEpNox9aSsmI9mUEnQcqae3bdwofJOJ0wkSq7/66Vm8s6MqILyM1ocebyn7U2WvhfGp1bla0iYpAfudKf1Uo2eSOBT4ZndlPNZDWxYTomkaoRpsbuPpEVCIB4YxcZGUmblJtS67NftC9Q+hnJR4g/YYZoIXF15tE9vmsaG4UStjmThWWzt+klahH4JBR33JchchPx9SBZdO1yfeT2c1sl/r0R6boLmiC5rGnA2aXEZ0Lo6w+odVUoFCJCzvsVxoPKOA=
+ properties :
+  width : 1280
+  height : 1024
+  widthClient : 1278
+  heightClient : 992
+ controls :
+  -
+    name : SAI_Texte
+    identifier : 0x201db8af0f58f9a6
+    internal_properties : IQAAACAAAAD0VOOwMV9n+K2D8YR6vkTsFt5u1GlNxWU0j5BUU0Wyi7ajKOZJoIqyAuzgx1N1ufGCgo0TFtYUpz9TOvVYHMwDe/vv/hlSA53KmEuytgCRk65ju9RZW7jeCMI/48kB/Y+jOhjoIymlYovif3+btiXXR+dNL4AII9kg5H+kEcArQfEbtBoHEPXAPMk6SH2SgZXKoKeiCyMkSRoqdah4vilNZmeY3roP9QT8Eqj+k7fcNhT1tgr6jpB7o8ooFknhfb3OYGrFHLoZz+GsuJtxC57A60Y/kpqnAys7G4nmxWjE/nAA2Wi2Fc+E0SLeUIh7dNssXye05G6yaLcrgM6MTfOBnZuI2DpPCHbmSfPEpeimbMcjATpSLPLD1Gyrw9deiLYmMwwN9oYi6B6BV+zaO2AKd1fLsrKIy3zj2FgoRu8z28tdsEmmZKG8kkcUSt/C62gjMtBAEqnjOtSlBpxfyXZAYILvJZaqbGJh9StJtIkXgnYgyg4MdMEdN7wYH9YNxTb8cv3NMFKx3isB3TmhS49pS9ftgNCs5Jd8ECWhIZmHhjdvnUxTgLi3wdpGg3rC1sBmFk8XQsH/ZqNt3NykyeZ0KOMdXi5kNHAOR66eVn7+zO1sYIQeGhIwmyd2U7SiGMzW+aSsYml4AkMScQGMxfo5fRjln+ed6Pf3/4646oPFN62G8kCpJZfSEqFiHEiRCE692ugK6PBdp0ZjphG/1hjmgPrCrGreYcqW5fl8WNrkVPgPygDMIuFsbsN5fZ8FHvvP09z14p3nHR5wwpD0CPt+Zq03FKY0YD3BGjD4aNB3qhEY7rpbtZUqD23fU3fhCQ3lD3/tU5xYq+2I8mBQhC2wcf6RADVYV70XyptHewGWKhFmTzBA2cU6847+dM+qosW9LElhducNUj/xtlCeiQdEzioJDwejxVUtg6p++XyyDIbBAzKqgBuyX7lSlHOTyrHtwDCGPMWjdFXjM3T+6L8Y3906Q4Y/JL8Is/CWhOayQJj+xsRUUbueZ0Xlq4A04hd97XU1tJxX600+0VmMQgFcZEDjIj+P2iJmpDShrvUbhXE5uUE82cKVFYubH+TV63Xq/VCba3NpBdAzXLFAdeom/wkqnc3eYT69EJbiHsWDz97mpl6vSgBJy4f71BKvwWSW0fdO21VV4mYQe4LuhRrnrXDYK8py5sgLIVANEUm4Y+40MAPLBOWxogZq6Lq8x+PNR8fKZKwxpLSHo5XXNv341QnNDLZFOsdvFzPaZGIQ9dxIcxGpvSP0A2r2ci1ihVPVP+ebFzvTszS8pih5er1W/w89Y75IuL9nUVectTPnyFohvvpecMEFXlWmsmOcdMxAF6ue4vkxjR5Jz1OPOA==
+    properties :
+     x : 111
+     y : 158
+     width : 225
+     height : 25
+     caption :
+      fr-FR : Texte
+     accelerator_key : 65535
+     tab_order : 0
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Saisie de texte
+        type : 14
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Texte1
+    identifier : 0x201db8b10f5afed6
+    internal_properties : IQAAACAAAABnB9rB4iGwCR02XeBZChcx1aHH7egwZ9lZE82diUeplXhmHJfSplk9Tckk99zXKlB20aJdrKWdHlcyaFeB+mtPuFi1muXM0RqWMu1cQ+xhN4Wji3LtPgKRh2IqfAF7c9k08jt9uo1tDnfy84kXC4gXbOKKErhemLm6kryFTqH04vVgUg44UCEUXSKKvqaosrLipowJ+67k8f9XIybhlxDuQlzmXrFd8pn4h5RKChEeXE/XWrK2ss860LIo8KwhjQrsB82bqq+X2fW5cKKdrx173s8EYKT8AmCBvTwNwy+ftn7rgHQMKqUrNVnSLdPDQ+cV9S4xQzpvQSQdARbZfhPmlJNJ4kWg1cseZKUBN1eMSjJRpEPcwcdd1j1NF9hqsVKqnKgwSNTXKNl5/McEgeFmdeVezzgZcBk2We7jv6ELdvGXfvigXWgVgm6HWN3F5a/F6XuO+3x8jRvl4IRrdaMp3/lF8lS5z6RYVFdVREqQIFA9rwwZG0o+b+1jqbGqAjaFYewTXna3nCi7HOp4o8//n1tUH9eBy2pUdMCGyLdbdFg0JQoB8C6vgiFUE0O1DQkvS4q4uhkw/dk6w3ArFqZwbs305fbtKju5F2107vGIH7xutu4feSs9K0KPGznF0g/c4klHwT/SWpQWVtU7M8dgvnVufba2CiJJme3/z2s+vn9V3IbXibVslLFaxjq3yvy5u09ztfIccwAomG+4Ab4/cXs7SgQB0Z7xe5Nb2o4GLT7XDETZmDW0OnCNtqrLRlu895alE9SLyqO6nCpduMZeCd0NKlircER9Lv+HytbDRdZoMTHLN5VMXTILYFjPUW4bjlIk0X9imyy10Q2XHlRnrFO+3S6oYLkWus8dAwx67+Lzmw+vpU2p45KymxAduJDQuwThb4BpOy+U3PoRiT8qtX6oll816TBifaaR4yjQdto+bfuniw76i+9oaGh3DB+Z9Kzu3kYY7PmyniY5SVr+oDS9BQYuhzvfdBbArZfb0/olq7NHzK5LrX/egHJAn/0bwHp9ahfcuOqFHw42OWFn7wsx69zRFHUeonMkMjjjGoNPEFshYSkkbpd9OfDLkWmpOf0e8jzIqsgPZ1gZFr4KyNtl4KJoH/LW4gB6mtCkChV6eOQaQvDEKKIXtJtPmJzHL02bGsMnz3ktjdcsRCOeCpXhkwT3JxXeuWR4xvf+Uv8arxlcSKrIP6KH87XOdc3LMcFAvlL4fKHhGBuxktO/9neJKW0HvquJff9dZBfrE5rjCjW2ifz3r1GIzsnRXCCbPsr9
+    properties :
+     x : 126
+     y : 230
+     width : 225
+     height : 25
+     caption :
+      fr-FR : Texte
+     accelerator_key : 65535
+     tab_order : 1
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Saisie de texte
+        type : 14
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Texte2
+    identifier : 0x201db8b30f5c085b
+    internal_properties : IQAAACAAAACbs26FJmVwRk0ZAlyJ/rs9RaEvS71ZFyUDP25Et+oRGd5IdtV/JF4UOrC0BYId8xrCqRMz3u/bXRWDzh2HdJ/gK5mUHcmTeDElIMDZypNlKxh9O3mCKq2Hh92UdQ99JQsp8JE88xmAxDWeYf0aqCY2AOvLurpQPY/3WaZSra7gjAzuyBFe0d+RJYqBIhFcrH9Xswy9HVhu/YztCyoG1JoB1EUGLN+N/xiHr/U/3r4QQ3zFwrLqJFyg0Z7ruMhuWB7RXvQmu7lJtRA9xjAZN0uwgxLTMB3wch2AjIPgci9TY+l4IXx73OMMFvdg24iRlRdaxVbPvpBvU10mb8XNdpex5tEEjvJBOfeIT3d4nM35bLlutfOqB8JVgpadbrRD7oqzCk0pdZcNrIHjkmJ9v7rhHRdFZtwUuAJXFmjISDV/qDZeKaTiCOnsgFLjv/Fy9R+guLQk1jFeFbxFWW2v17JJo1YSvNk9IDNJHOa8VZSFhACHH0UCanVriaZOJzmYR14C9j+NgqND85P+6z4+z1cqqhc//EFelKbYOz+es//4htFyq3zYlcRBEUWd2pzDiMk8Z7wyPLNaRaGafdsMY1dpTbgLOFDXkIGXQ/5pr6YdvAs5md2yW0Ml09KFSvW9ayjX6CaqbNxnudaORiVLA90adh0yHy7eOIhTuy+VTfVUcIt5uJjnOWOifpO8QJgJiA6rRfW2mmwwQIhlC+MIcV+9SRsPxSG3qdOQ5WA2MyIzWmDmIdJ2oAHKL+vo8q2D0H4gXwQH73JNauzdv6oVIvqi8DKU9wgh3cF+OgKCwceskxFz1MyTWwDKJGvCrqI8cB+/UtOqFE6ydEWn8BcTU7bP5CvVcZQkTpL2DkYuHpHcZbmLH90aQd6ccQDR1ZLe0xCb/uwn25p/tXADPCYm0ZGoB+dNcxc+14dKqcxp4mRkIsH9EQheGTogqvAIXb8OPdPlFpCdNS+t3ofM4KmvFRzjvZ7mK53fNEnAumXA5noo0/6ql8wxmt6ZrwUCr/09kgn4Egf3jBgM4DbUPDIm9PQYSIIMRZUaZC0PxpcZnp+kP8ZgkjM6qIn/n3xgAeDJwV9HJxYWN2UB+MJk1n9jzu37biEf279tCRHwZOEQupHnzwgkc69cqPuOPPqpAmFWPTRC5iw9pMnZmXbQPRluN9SZD6x0ow6Lhn97qfxL7v5mPlZABCvj+QVvBAPx/xoxXqS2Ax3yCB+1u4BgcNRvCdhZmG2fcwHhx2oJ6D4AXeYDOiEq8awjZN84zFE5X3kNmNzX8nZB
+    properties :
+     x : 177
+     y : 312
+     width : 225
+     height : 25
+     caption :
+      fr-FR : Texte
+     accelerator_key : 65535
+     tab_order : 2
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        code : |1+
+         // Version 1
+         // Description 
+         // Saisie de texte
+        type : 14
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1+
+      PROCEDURE MaFenêtre()
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAADUbOjaFI/uPavIq9M4QKVvp5VfqhBfcwGMgSm/SLme8RSF2krzI07VUk25eBzMa6ddSs8jfhbXj2ZtIUK/wm88WsidAtKedG50SoICNFjgkNNCHSgf1Y66ZveIEw==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x101db89801a39c91
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

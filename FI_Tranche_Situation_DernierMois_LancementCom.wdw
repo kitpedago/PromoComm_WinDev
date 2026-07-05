@@ -1,0 +1,350 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FI_Tranche_Situation_DernierMois_LancementCom
+ major_version : 31
+ minor_version : 0
+ type : 8
+ description : ""
+ subtype : 0
+window :
+ name : FI_Tranche_Situation_DernierMois_LancementCom
+ identifier : 0x2a22b99138d8f2ba
+ internal_properties : IQAAACAAAAA2ySHgfYoiXvAzhOScDKkMT8wilEe2BWFMR9aLfEZyJhsRFHb/JMGRkdQG/+B3+cTct4xTn/NDHnDvOzBaogO9+wtzNAk+arA4ayP4WNvrCgEcZKLtH/FsOO0t+4gJJyr+F693+L5X5K1wq5LxnoRpRBuqfUWYWY4SKVDzaozx2j9bsRZywCKhkSlvTgUjFTnXTFfRFpWAWf+WG/hxCjJjIBwDdQcYP/3fI3n3BIHT+Lffd9efpX6xa85xpUdjbwHS+GcZ6Fj85v+p1Fshfci9GvozVVrxaW28TOeuAceaGGHcLJZmOFMmb7hEpE9V7uZa1qvWwGuNQNkGQnwjs2XJ9ySL/DSqnDIVShStv/fjT98uNHHUULOavA6doXU62lGTQdCaECO3X24K7S/oPaRLn2JFYYhGSv1ddgFusVlSlustvJpzmc+3L/WOl9UfqFjJ792US7sPcXDuzt3nDEW1zo3mCXHDtLsDri6IdzL5QONmd3gVMZNbroUgd/qhaHKb0cr/X0/XJ4D6Ba7m+sKWR9W2k3XJgU2Nn/HoiyCyVTofatALzHhbHii7evcEH0O1faWIZvewiY+/hJajOGmYq6rTfR+1th3q+e7085nGuTM0tFlw+9+WTBT009MgjLQ6e2XoQwO+YhvWpzZ1xm28cUUa4vyQz1fdE0w4j2BLBp7k8+tQPH3UjJ7w0wTBO1sp9RDF4KZgI1yy7AfqzIPul99g/ZVDizU3Nnk0jN0aZruQ9/8ych8H9Ze6ZtQYgYWXcHcKnlb49/5TP+Jx74rKAxZUW7tc5UYNMQFEof4NpqLfzkS/gON0A+hDJD15SyMy
+ properties :
+  width : 556
+  height : 327
+ controls :
+  -
+    name : FI_Tranche_Situation_DernierMois_LancementCom
+    identifier : 0x2a22b99138d9f2ba
+    internal_properties : IQAAACAAAACUTO6slso4HOcrE9CNvVBSmPTq+/eBuiAC0DykivzeW0yTOOmNHY5nNIY1Nkw00PNL8LqQxZC+H0K2KVRn7zSgdSQmpczre2HT28HfE7kpvp6A0T9nHzvOetCiW0KAayj9fyq58DkCqTNAsv4aLUvLf+lCPLdshl8pmMKZbbWoW1xC6DBlwhV6Dv8nKnxVuK2Ca0LIoykpxHdh4JZWo9ST5qBD0YgMH0OZqDndA+KX73bK3A3jNxvy8ceeQZ2VKluMF2XZlWVZiqnsLbWSqX9iPHUon9DAOxR4ri57XecpZ1z2ss1HFnAqViH4aZY+RTG4cw7V6ADT7ngqTobWlHABSsHnGGGMupTlBhC5akKBiGz7SDoks6jrKqDCVv102HgEzfesDxYgmIsBemBdpiJP6uI6w8uKuZzFZ9BscdsANoptN0yhVfItghHvbf6uaAos0V/dfftq1IOboFesas/iBj91RwtQ
+    properties :
+     width : 556
+     height : 327
+     tab_order : 0
+    controls :
+     -
+       name : TABLE_REQ_Tranche_Situation_DernierMois_LancementCom
+       identifier : 0x2a22b9b938f18ff4
+       internal_properties : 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
+       properties :
+        x : 6
+        y : 58
+        width : 535
+        height : 260
+        state : 1
+        caption :
+         fr-FR : Table REQ_Tranche_Situation_DernierMois_LancementCom
+        anchor : 10
+        tab_order : 1
+       style :
+        scrollbar : {}
+       columns :
+        -
+          name : COL_Operation
+          identifier : 0x2a22b9b938f49013
+          internal_properties : IQAAACAAAAC/Gn0oZjVVGvPH+xlg/fD1ipEvJw/SjizqH78OkFEPoK+x/GunlQkGGlCFYLg8tAF2AOujWa6gkibpZtMluBUomOhaqqaPfNrEiVFzDVsGR8Ed/TWq+8Hm1fMt4nyttMqcYAaxZNCNMRZFisclHqWF4bWUY7HSw7Q3wZgsQw9RCspB252tiozTDNDVRsp3xL9w7EhZ1ADfQbMMIoWof+9dK9QP2C4DXZrm3OmTUqWOk8R/3RexKdnD3ueVKWN+d3OgKuWx1qXyyVrFN6etaiPh9N2ySw5OUOBiuTP0mGThUKYwPA==
+          properties : {}
+          type : 2
+          content :
+           internal_properties : IQAAACAAAADdCBvFLrCRIHJazP5DXvs1xQ05pfvKuKQM1W6BmtReCgnDxPCH73m6+HHD3DYPSSwjXNMq4zu1iX629XewQARdUgs1FnSaIn0NN2xNAypcpaW7xbiukipsvCLKOb7JbpK+mZYiHGy2QhIOI8g4g6Kcl90ix0ny/XRJtoCsma5KU6k+NkN5aAPQMDbFp3tgGBdCR+Dn4nZ7KOuyKy910N6yuppbAHLYpVcFkOCl+ePdTZo2yx8S0k8UBDnlg3FBo5QkqvngVES+9we88ndJgQw0v3gKrpYflpDhoYieIAZ6ZvEvJt9E3vAsux3cme780uNpl0fi9TekajUo6sSvts7s4Zt2dQVQoqCHJ45YAlsmwtptsnYYfbfXoiCRQPfQ98LtYheJXIKcOJL2KGcdOPN3e16g5poyeti+z+2VCJEz6p00r5jhEUQoSi95DKFi7L1nxVDAbPomUpKz1bv9WB7oDCVbUIvyYhyNb508XB8BsbWGdvu4iH0FhSrP7jTMEJoEdZeK36VRY2MTmob0noJVOnbjDTfpsGdOo6nBex2IKxxxx7i8lyf0NrU065bOumQ9pSnxmL3d/sF4d5fLm+TJDqbi3yhucwwBmkBtpO/OfRl0gKg+7we+TQbzvQavgylk8YflGPya5oTkiophl6b7P8kTk5XOpFZ1kNJ9NqRWFlmjOZ+B94+YO5ozFh9llZ+LOgzIFo8CDsEA/U0t73wy5VyvkztBSplSlv4n9oWL+t9qJ5nnDAU2QNMO8+F4htutmLTg5QVrTspMgiAopKuHsmTkfpYUCuiOx1sLlfqK21H3YDbUvUfwWRr08vtZOnWpIyK0vLifrQolMkGlWhYeYysJt2U4OnWRNh/i2oFjL1zkycnuJd2aUhbri3mhm2zrOhi2lwOJ0hsiqotPveFE0dFD48gKlRBDzITzMINABqQlyEW6EPgN/v8/Yu0Rv48m8yMbQhzydPBzKMIo8BFhWg9qWyYHeWi41Wz5gJz2jpOK0x+h0SiXC4oSCDG1/lKBDmL2wG7OUw==
+           properties :
+            caption :
+             fr-FR : Nom opération
+            accelerator_key : 65535
+           type : 2
+          code_elements :
+           internal_properties : IQAAACAAAADWMPG4bNxOJpIpM7Y0kkqnPjzy06MjS3P1DzoLedn0NR9lhsp0Ix+h/to51kKE9V0QXEojI/NlDk5HYvFjc7j+jF7OdvxbFqoqX6jYZAmx2uHXlULw
+           type_code : 3
+           p_codes :
+            -
+              type : 276
+              enabled : false
+            -
+              type : 277
+              enabled : false
+            -
+              type : 278
+              enabled : false
+            -
+              type : 338
+              enabled : false
+            -
+              type : 339
+              enabled : false
+        -
+          name : COL_Commune
+          identifier : 0x2a22b9ba38f89080
+          internal_properties : IQAAACAAAACFsSUjhS2z+oBCie6fsrs81KHeLx5sdXGOcydqOsFSMYD/Plzbpg0vkzyCnSp5GK6obwAJ63E2YUFtSCmWvybcSoekE3fvydNsbfAA4c96uucHkORGt2wUTW5TI1NcNevDRlrP4W0X1S4K26snysEb/CXnhI+LU9gaumLkudIQmiz3PpfN1ImZpL0P5dKNZM8700H/kSxCFl+H9xT8JNBZz/BGEB6ePU5eNDVErsS1zS82m6NY8yeWL8ReCwGuWUZCCu047kbC1y4nOXNegOiTUVE7rOyo29PHbw==
+          properties : {}
+          type : 2
+          content :
+           internal_properties : IQAAACAAAABlsPOtxlgJuPrSNHbL1hN9HcVBHSPioKwE3WaJUpxmAtGrHFgfd5HSAOpNsiwllUqtYude4fVXGX5O913m9ry/wCFd3k7A4HkJYzpPXXS0z0dBtWhYuOiY6E6AX8Sf8iDwTzqePlL8hrYqudryHRqmrdeqx8/0t7BBdjoqj+QOacuA7rvH0gXIqJa/1TFGIGH4Dbj3DMzZDDdOhZ0bxuL4/KDjuNA6byN5vE5z94kpc6BIE1fkSP20TOGv5bO7B6oKXAXcFvpEz58sjPkzO+gSSdaGCiRp0Ag1heoUtvRm5FdlIrv+pGZAy43uu3h+6r0zFVtep8X6JrmEaJpFZPqqH31W/fOCfCBbM+iuwKHCAESDsoYKuy0nDoSL3l0mrzyzlC8xujQ+JMbCHplfso+1KaBc+rQYuJzGD2e/KsOX0JsWNyC7j0Lw4qdD+jcw2Ou9V9gQvkgcJs7vxwXvqqLu8rerGNl0BPid/4c6Ck1V//NUTuOWYtedEUbFFDrSwNQGFzcKzpaAdlxseadlfa8yLyuOIiL+5yIL8FRmsPTFiNluMj2//Fqn+0pHmMsp5xF+bngiY1pYWQI5thA8XgXqf08BIOODxv9K02cGPd5zqupFd4FtUHLZVp8aHueqFKIlch5eH7WRnQ3tgdNqUmMwsILqvGBjS90i3a0aS+tvN66wxAQsZMqj1OP6B9gMQuR0I0tp/fhRPd6dKBrCaoUr+mlyYO62hXBDh+0w/7BAD7D7znIa8eCx7QA5iE7rF2SaVe8VsKLihfPVIbmhkxh0l7knayX1OYcPWPp0PiHvSCLAv1fLhgIzkvPby3z8v5rSzMHFFzXuYJ8KFe7qgdNjJHSoOGQpWcACJx6jKwRcIFXViIqtbiRha39CdFLk3NVwR0NLgsik3VSbEaTAHP5Bwsoy9KN/DPdguf94nUola8kCE4rhCTOUVxjGm9YMsJiPbLqE1dH9xyUoW48dX6n58qfyw85f0cDArbSxeJT+lpuS63dZGXBfw/KKkLk9dsoZpore6AZm6w==
+           properties :
+            accelerator_key : 65535
+           type : 2
+          code_elements :
+           internal_properties : IQAAACAAAADWMPG4bNxOJpIpM7Y0kkqnPjzy06MjS3P1DzoLedn0NR9lhsp0Ix+h/to51kKE9V0QXEojI/NlDk5HYvFjc7j+jF7OdvxbFqoqX6jYZAmx2uHXlULw
+           type_code : 3
+           p_codes :
+            -
+              type : 276
+              enabled : false
+            -
+              type : 277
+              enabled : false
+            -
+              type : 278
+              enabled : false
+            -
+              type : 338
+              enabled : false
+            -
+              type : 339
+              enabled : false
+        -
+          name : COL_Tranche
+          identifier : 0x2a22b9ba38fa9090
+          internal_properties : IQAAACAAAABecZnRRO7V2C2/SYLJciXG31MYJ/9+603hm2qYTHFGJjXRD9MHCQTXFLOcdBkJ3LuO5HHgBFM4S5zpXZo0C7AhVUBGNbz9zuDcNiMwbPkdEBYL+mcgVgLgK/HcaZdkCkUjPzrzroZUac/FGJLuakmkrvgiGVbevtSlaqN2/WD8oBCuqWfp87cLxVxzH7aGghiNFWZFRdOU4AHOBC7AF5+AZFm/6YOrAbfBnpV8U3zd+AtLAXqgaln23UrTKcO84b0MoUzJucRIEUlOt9EbXSV81hy24K7gzpLifp4jQw==
+          properties : {}
+          type : 2
+          content :
+           internal_properties : IQAAACAAAABlsPOtxlgJuPrSNHbL1hN9HcVBHSPioKwE3WaJUpxmAtGrHFgfd5HSAOpNsiwllUqtYude4fVXGX5O913m9ry/wCFd3k7A4HkJYzpPXXS0z0dBtWhYuOiY6E6AX8Sf8iDwTzqePlL8hrYqudryHRqmrdeqx8/0t7BBdjoqj+QOacuA7rvH0gXIqJa/1TFGIGH4Dbj3DMzZDDdOhZ0bxuL4/KDjuNA6byN5vE5z94kpc6BIE1fkSP20TOGv5bO7B6oKXAXcFvpEz58sjPkzO+gSSdaGCiRp0Ag1heoUtvRm5FdlIrv+pGZAy43uu3h+6r0zFVtep8X6JrmEaJpFZPqqH31W/fOCfCBbM+iuwKHCAESDsoYKuy0nDoSL3l0mrzyzlC8xujQ+JMbCHplfso+1KaBc+rQYuJzGD2e/KsOX0JsWNyC7j0Lw4qdD+jcw2Ou9V9gQvkgcJs7vxwXvqqLu8rerGNl0BPid/4c6Ck1V//NUTuOWYtedEUbFFDrSwNQGFzcKzpaAdlxseadlfa8yLyuOIiL+5yIL8FRmsPTFiNluMj2//Fqn+0pHmMsp5xF+bngiY1pYWQI5thA8XgXqf08BIOODxv9K02cGPd5zqupFd4FtUHLZVp8aHueqFKIlch5eH7WRnQ3tgdNqUmMwsILqvGBjS90i3a0aS+tvN66wxAQsZMqj1OP6B9gMQuR0I0tp/fhRPd6dKBrCaoUr+mlyYO62hXBDh+0w/7BAD7D7znIa8eCx7QA5iE7rF2SaVe8VsKLihfPVIbmhkxh0l7knayX1OYcPWPp0PiHvSCLAv1fLhgIzkvPby3z8v5rSzMHFFzXuYJ8KFe7qgdNjJHSoOGQpWcACJx6jKwRcIFXViIqtbiRha39CdFLk3NVwR0NLgsik3VSbEaTAHP5Bwsoy9KN/DPdguf94nUola8kCE4rhCTOUVxjGm9YMsJiPbLqE1dH9xyUoW48dX6n58qfyw85f0cDArbSxeJT+lpuS63dZGXBfw/KKkLk9dsoZpore6AZm6w==
+           properties :
+            accelerator_key : 65535
+           type : 2
+          code_elements :
+           internal_properties : IQAAACAAAACmgBdUYrNScn9C70j6qJP3BbF8asKa3mt5imy1Kn5PYt41MTzdKrvHNu4HeF81JskprT6B+743E80lSyW1cAFUUcsS/DbuELOt6XOcJPyByAbrEwk0JGXGRKw=
+           type_code : 3
+           p_codes :
+            -
+              type : 276
+              enabled : false
+            -
+              type : 277
+              enabled : false
+            -
+              type : 278
+              enabled : false
+            -
+              type : 338
+              enabled : false
+            -
+              type : 339
+              enabled : false
+        -
+          name : COL_NbLogt
+          identifier : 0x2a22b9ba38fc90af
+          internal_properties : IQAAACAAAAA0xhmm8cUlKv0KKgsZ32Gn5c+VzHF1xYsjlh0HXSU0WaJS3Vq5ldrCDLLO462h/1XztiT3ZoSQw4PtetYK7MmIsZJBGFlz9PZilOE4Kc0Iy01p+5WJTGvHNzE4E6khN2MyAs4i38/aTJEGDtdSykasyrF+Pt+0MHQ/wkQkb9yIxN1+b3TCpbMoMv+qAdM8IaxaroLkxJS/Pr+G/QS0YRErqp0QMW/qHk7cpbVf5iVOhzznilvcImxVHuQaEzHZ3267sVMGsskxRR8TzrjPZWaMuANf3hpa0R+//IIn8KvOYWnfs6SS
+          properties : {}
+          type : 2
+          content :
+           internal_properties : IQAAACAAAADeWHnVax2OfjjiqdrshO0DQ0xH6wMVIZ2ZK3Rf1jEIJZKJ/YLu90gdL4Viu5guVAOKJvPzsgJ4Pf01UHMnzjJyljioetVu4UvmuG45xgKYmnoHz/J/xzSr7QepbwGWi3GXMwIcWWwbAYbGe9+n2g3nDMYZJXKcV81Y+DT8GlYhUwZ708L3AHVCDHTPVvVom3x+BAQWIXgi0Xz8e8dJZ62m6JjJ6iRIgbujgG0i8WQWf/A9r/PtfJPb4sABn7lsABbCfxrTirFhZc9V4Fr8bAzdIrPp3MwdvvXmwwy4gr2CLA9cF9f+Vsxrw6k2YLoEjgVd2Ite6NKO5Kv7W0UY0YwalR6m7IlSKIQsveGkLL3YXpwAoqCSSWjRHecHpG1cFM6H6+lLTB22lruu8cZsN5apMLQLK/dKhEWtl164VmjeHxPNc5Rr8vuQ+tzG6DDWQaiIUJs8l8Jym8hTyd3zBnLbRM3a+WVhyA0bMK8twOPZNHA/JJPVLjAr8O7Alwvkf6fnWHWI8OsfDjlj3vphvx5mfFZXDqaCgsp7RB34m0sK2j5lQbW/TA+dvTCcEhDO4OHbWcvoxZgVCeiDHRI7AT7e0pxOxD/XxRGuq6oOmOkcmhXuPDUTev3T7HlF9nB37WiaBUsG0VNuW/+z4AtJuVisIbkLFCLJ+ovARyYW5poMwcWBf7bknPXR8GMri53VQbL9LsJjfdhqp3zf9z5hmYSPM5S7EE6WxpKLKzq0/JFXAaSJmewOzPD4Q8Zpnzc9VyQxCRBNVbVHsXBea/hs0xag60NPvxXMFtglPo6kSWzKQpAb7JMBvrt+JZNluA9bzTu450iE7gXVn1Qv7BD8vJbWETDIbaDoosGh/y63ynZwfZRmMcCr2M9PF29thkkXUzWd/nBrFhQZ4xK9Xkrbrx3RAyOLimkxS8WiD3txqaAHgKuq73eEzjETmD3GSszM1hEXthiPyEYdQn3TVqG3j6d8+MtwRZtVID4sNx0U9VCsz1tQByhbMTY5VtdXjXTGToYQiGDB3NQ6XyHiGIdT3Z3d2wzR5dEJRBJg7QiX
+           properties :
+            accelerator_key : 65535
+           type : 2
+          code_elements :
+           internal_properties : IQAAACAAAAABN0S7yn9c/ps/10Pg2vvvsBS9Mi5rqxGJrcQayMay0+p3ISDQ68Qj8NTHKLd9b6Mqfug+1wAnqMB2rxmG6JbcvhK2Z2oIPApeLpBM+6TBCi+ndaZXOY4=
+           type_code : 3
+           p_codes :
+            -
+              type : 276
+              enabled : false
+            -
+              type : 277
+              enabled : false
+            -
+              type : 278
+              enabled : false
+            -
+              type : 338
+              enabled : false
+            -
+              type : 339
+              enabled : false
+        -
+          name : COL_StadeCOM
+          identifier : 0x2a22b9ba38fe90ee
+          internal_properties : IQAAACAAAACeZsC0RtF6Ka74Q/Dt8PXelI39IeTNH7mjot+sgtXpk/ZESzR/3a88PQVbbeozcmb7eQtRSXuwGctUEE+s4ke8vvhaJih+T9VFcsfhmCQwN7PTe0481UmhdmgTemTxphwB/cBFXoc47YoIsejK9rySLxnzTgTjs+tZrstLsM6S97TBei6EglDd9uvrVKVj3kiMrKNgo2CYb8PuRBHtcXJOEzaVZzI9HAsaX5JcldA8jZEpAt4XObLR6YYJGU43/MYfpgUyqf0TV81AX4yhq4mX0Bk3qSHpJEwDgZqSChotc9CQu30uBSWoJltZZW9gvLU9ys6/TmN0qjSr8XibZg+iPf8cwfI4CDDfLOwYfZdKmojLz91Rag==
+          properties : {}
+          type : 2
+          content :
+           internal_properties : IQAAACAAAACEhsWXJWjsHrTWDLvTbLKcSYsFF7MIuMUBHN9/2+epYBkEeXoPuxMn+yTafmvArYu8z6hEauh2w6M39TOBWnRLQmKbu2lR+mxz2oiYSwcsgbpBgkrAAw7RYGK1osEvwOll7u7krW8932VBerriPRawiIkJW0xjb6s+MlOsfn7hgz+QMM9PVKxa7o2IK/QMGVYklYoWYAl3S+bXPqVsAyfPIT7qjdmk9KqMuXOij8L48PPOGmVauU8Rr2D1FqUKk2Qt83+BGeoT4YT+eT1yp5a2ZZQWkhjb1/XRYAjmPRonxgrYRuXCQv5Bwxz5DKc8B1PHqgIiWHqcXn2W9Rqropv3uqMtJgbmf/IURrP3rty8kxNiACznVgG1j8lgPf2ccop9vDv5BxONkit6u+cHRup9GeRafsNadbKT4ZNVz+ch8V8a1lc0Kt678liC0Qn5Lz7T7UVin+V3poUR/I7HDg0+I1J2C6sWh0lsrAHx7XatCffx/Ax7qjZen7LV1dClX9YOrZsHRAictnjMqxZf8nAjVYsS51CfGlJxUufWfWkEGMwvm+8TMO+dpYAwSqxSaGnDrbecE0IdIc6ZNwZTaUbmumSodkmN4x8i52qIEu8anFeQpHtxHKkvCD3xMuodUczuIW16GUtWU+/b7Nnbh35WG6P/CF6VvM0E614SWIgej+ND39qCPuMvHHcvfeOffTYBAi6tteACz1SPL8Ln4ygzN/i5KJp6Mn6vDxKa+uP1o7aP9QSUhjpiYx41K4FzrzThId4VVbXlP8wSh+Ty3XwKZTG7Jx3ECsyj1CD45XA47FoZ+q0b5OUok0mrnBU12w1qPbYqPK/tl1axFvwEhEgEr4p4PZr+OLfdg6ZRroJeN94I0ay5ylfX548JJtcJUffP3DQzeOr/OSSX+Pbvuwk9r2//DsnJ1b8qjz+71YQlmnU8AQla+OOVBotw9rbyKq2DHmjbGP7D2MdJ/EBbzzo4YxYMHo7F0eomhxKT6u6Sscu/ehVB1d7sAys6U5Ikhrjf3FTJooPEbLEyMzTQC12ugmUYF6w9FhGxqgvggiDRYXGyouO870pgppGQOw==
+           properties :
+            accelerator_key : 65535
+           type : 2
+          code_elements :
+           internal_properties : IQAAACAAAACJ3h4pZeUvB/raSjV05w+/0GdFLz5cGL/vDEEAAB1Lv2kQZLy8Q3GyZDNaZNUAEG1DkDrav2QXBy1lZiiYpS3FyvI/yW5l
+           type_code : 3
+           p_codes :
+            -
+              type : 276
+              enabled : false
+            -
+              type : 277
+              enabled : false
+            -
+              type : 278
+              enabled : false
+            -
+              type : 338
+              enabled : false
+            -
+              type : 339
+              enabled : false
+       type : 9
+       controls : []
+       code_elements :
+        type_code : 9
+        p_codes :
+         -
+           code : |1-
+            
+           type : 14
+         -
+           type : 22
+           enabled : false
+         -
+           type : 24
+           enabled : false
+         -
+           type : 23
+           enabled : false
+         -
+           type : 25
+           enabled : false
+         -
+           type : 230
+           enabled : false
+         -
+           type : 241
+           enabled : false
+         -
+           type : 340
+           enabled : false
+         -
+           type : 263
+           enabled : false
+         -
+           type : 262
+           enabled : false
+         -
+           type : 222
+           enabled : false
+         -
+           type : 223
+           enabled : false
+         -
+           type : 224
+           enabled : false
+     -
+       name : COMBO_Delai
+       identifier : 0x2a22b9f5394f7840
+       internal_properties : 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
+       properties :
+        x : 295
+        y : 19
+        width : 219
+        height : 24
+        visible : 0
+        caption :
+         fr-FR : Délai
+        accelerator_key : 65535
+        tab_order : 0
+       dropdown :
+        internal_properties : IQAAACAAAAA9WmISrh4StHMWNW7mDnAUZ1lSoIv5W7jttOYtimEoPXSnj9BRlumzBPhSq30S7p7Ig8yLMNqfDUKxggVOxrxgntxuT63LIuYvL3NaXUDQ8iLwKMpxt3TQa3p7tLBBVNTFqhRWADAKNBiCHHz0CikARaU7qB8dPN0fZsrKn8Gt5KKH2CvGeuUEx5jxYcSvPmFk8vXrrBwpASmx0WXai7Tpb97pPUdsuUKzPGJwuXiMXn5l1b4bwP+oR5XTX9oTL09gCgBTbvubzNnr2pin8vO85kYQYg3qUJvICP9nClFzEiN2HyTGkOpKtuMUBk1sxvN2nBRpx0hEo+c8TteCvbMQM5aU6cAmo6DiF23df/zVsA0OVP5pEFg28cP3Z2zvYmSn2j/LCjQrijZxUFbKWfbpMEAF3vBYprtOop6pp2vPF4UYHbV0JY8C2/TDQHoGd/AeUJglDM+6A5zjLrrAEaUinhHVmz7AC+jD1ghF4f9WKPgIYER+9t3wHBgeaWtKPQRNh1Ij8niEqdXyaORYJlk+I1wEAZCKe8NVoPqUaQwpBsIxMv5JNP2bvd6HWX+54AJUv4+1/VtVaGB4zlgnmOQCTfO1MsmDYBXWS64unJJk0c7RPbYSvvgcLEO8/DzpKZ/iox1i0rzT3bKO6CeU44PS4A4DjHvT1rGgH0y/n/yrvBRNiOHc94PHhEz31TcIAiX+TmYOeYDVxFfHPhXy4vOvBA/FKjnzWgl8G6trfu4wYYfNi8G4bO/jb3Ms8H5yoiPjHOBA1665ATfuLSn3wRop
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 35
+           enabled : false
+         -
+           code : |1-
+            
+            TABLE_REQ_Tranche_Situation_DernierMois_LancementCom.ExecuteProcess(trtInit)
+           type : 33
+         -
+           type : 17
+           enabled : false
+     -
+       name : LIB_Lancements_commercialisation_depuis_les
+       identifier : 0x2a22bfa53996b1b4
+       internal_properties : IQAAACAAAADv9J6IxwSuooBcrG66QGHLeMJdnEGOmKUbkCraAeT9o0tvod7vGeQDf9kG4YfWOMM4Kyx9T22fH0la9Y+ttetVZMNChCfsikXGYBEH2vdHT7I/TA2F8t5cVjgMffMO7VH0i+H4XXQzPc6vD16TuEb0H4OLWZk6Tq7VLZqU2AshR2ATry+yFpmYJY6iP7VXbm4d0J6KAFCGaaGzWD5du5GVLd809nBgTP284pWAg9xEhO0Fp1NHMyBA2MVDg44/9wsr23n+LG/pFV7Bs1n+XKxEmN/MCoChysSFpMIN92KJcPYvod/T3b8tNwVqvzHIEb1s8vzung3wOODIyW73cVFdirBnZgDOID9HoDwa5FBwWl8gJTsEb32EFAoFgyohp9Ytkw4TLJMbk19K9DjnUb09iSJI/hZC4dvbN5BKo40NXeJ2
+       properties :
+        y : 19
+        width : 550
+        height : 39
+        caption :
+         fr-FR : Lancements commercialisation depuis les 90 derniers jours
+        tab_stop : 0
+        take_focus : 0
+       type : 3
+       code_elements :
+        type_code : 2
+        p_codes : []
+     -
+       name : FRM_Titre
+       identifier : 0x2a22c12b3a37a18b
+       internal_properties : IQAAACAAAADYx9+ZNtKoGUWDbGRRNCXexXvuTKwSCH/rEmQ6Skjg2aH5X9qz3ZQVy0dk/b0zx8e6DRHVZrA2m2P0jP3OwTTn80n8cTAQtvtY1F6XU3aqly/y87NWopYvfQyyCDnnaXyqswUBzpQzGsYXUKjpV0doEyqoAbRGhHRInS6KD/suJB6SHs81MdFX7Q2WfXMipJc3pSCr2C3vakG9PrYzlt/RU9Hbta8V7y5t3uv1XbTemt/CIK3+Com1DQQR6cJK66/zD6o43GgJLNlPkKhD+54KKLckPs7oKNrPLR4xt/nGhU7XVO4/K3YzpOQv0U2EX4oMpLwl+FZbVEqlZ6svmb8OOjIeXuvSNiq0LytmFlWiT+w1dHOBF3CW8wLePc8UCZ3ZCmwBz5BfQm4NJxVOwXIg3EVP6B0xcTSYYjHahIyMjrVB
+       properties :
+        width : 565
+        height : 5
+        anchor : 8
+        tab_stop : 0
+        take_focus : 0
+       type : 20
+       code_elements :
+        type_code : 32
+        p_codes : []
+    type : 32
+    code_elements :
+     type_code : 70
+     p_codes :
+      -
+        code : |1+
+         PROCEDURE MaFenêtre()
+      -
+        code : |1-
+         
+         Generate_Combo_Delai(COMBO_Delai)
+         COMBO_Delai=90
+         
+         dDate is date=DateSys
+         dDate..Day-=COMBO_Delai
+         
+         REQ_Tranche_Situation_DernierMois_LancementCom.ParamStadeCOM = dDate
+         REQ_Tranche_Situation_DernierMois_LancementCom.ExecuteQuery()
+         TABLE_REQ_Tranche_Situation_DernierMois_LancementCom.Display()
+        type : 14
+ menu :
+  name : _Menu
+  identifier : 0x2a22b97e38d5a5c3
+  internal_properties : IQAAACAAAABYtCkCLhMWoJMWCFzFqZiVzPG7vZpAtgsnALVkvm7TT+jUkR3A0gj1O10sXiJEll9Qvwd2ergWvF7E97sE+S9D/p9k1JieHkkTUbwJEhK4m1ROheWqfQQbqdiL/hlPpS7mKeT5HtqnZFrvYWFwwAAYJC9UtzTAHS27ky4DwlvGaVcI7X9Bu4fpymOPkK+9mUNuHopFuKtYjtdT0kzY4DNqiti5e9cX8lN5RdAcx00O22xCYsqBJzPjXTa6mx/JZSrxu1GJFkToTrYiPaUpdwn0SQOtdiOi3hq8zOlN9Q2z17QfLcR5EHaFnAmVmiZTrQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar : {}
+ actionbar : {}
+ code_elements :
+  type_code : 71
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FI_SansNom1
+resources :
+ string_res :
+  identifier : 0x1a22b97d023aa5c3
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

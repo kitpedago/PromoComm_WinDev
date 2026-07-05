@@ -1,0 +1,77 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Test_Etat
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Test_Etat
+ identifier : 0x2e1ee46b013694bf
+ internal_properties : IQAAACAAAAAStU4rlNMOGC1wKNgvyBbGNTONbOGlfIwHKrs0Pjah8CQr9nldikKuBlB6fxQ8w4auuFS+4VHOrrkgaUDTL3VyhdneDKNZvB/gtfuKe9JaMIOBylhvAPYy5dHs2l5LtxfwhpgJoLWMd1vonP9H30ZsA0A7w6bDy11nN/czx5tv9Vy8dO8iKCAFy1WfJJjiyE4s+xSO3a/pWpuvUUmZPwLmvTUzcFZ7bH0tvpamKi6UiQIf33/3jV29A5ttX744T3GKrdxisYQMgdrkNb2rFc8Zag2lipZX/QPsytBSe33DEB1linKSIriRkbnBIz9FqxhCi1ZF9cAT1TjwiAlDpmQQ6tn3kHqJzewo6JBm8gxYtU2pgYeWQu16Hi8A90+ssnHj73MD3rfdNdQlLXUdee8jOxqtzyaireR+6Art6CvFozXFoAnnIIJnW96AUM/IapyDnQfki2k2IkVUcAZTs9kj/TdqT6VxaTOScN0evGKTRqHCT9xzYyaveSM8J6X4pdTYjR8SPuCLPCoIbTI4tE/dDm2d7gqUQZYjwpxdyo0v5dQn7iXTvLQg7ZTzDdZEqji5UoKLE8TTL8xoIbJcPIctzI02rEHzaPjX0d628Jg6FMHVTr3JK8/LG9AvXjDMkIzFChIQMY1maatJki/rZ9XUuB9vAlcNNsc83NxEUKTR8UOvcPRPoxRnlkOd19DgPyVA6Db9DdjSKT8FTm6/qzKZ0b4cUz3xQir2N7MeF8g9Zi4leqOBo4EZTiv4Aa+o/bxRot3KZsGDsCnPfMa0KkjfCIi3pLTi+8qGqu7PGncMQKO0B+A=
+ properties :
+  width : 1280
+  height : 1024
+  widthClient : 1278
+  heightClient : 992
+ controls :
+  -
+    name : BTN_SansNom1
+    identifier : 0x2e1ee49101852a77
+    internal_properties : IQAAACAAAADntOWV0yG2I+Rg4weVz/iPdiz8sLTkw3+qfVhRTHropoIphY8ojUYljJdYMdMmPImnuCBcqNWKTPtlBUHMPVDztgfb1bqUKxDAbCwH6OpbvVHV9cIn8nGGDJ8TtKL3NEAcVc9P2IqdgbY5Z7LVcE7qlbj1nU8hcZZlVLPBFZO7bkjESvR+AaLwD7Bzji73DTSLueyAlyByNy1WgyGhtUpOt4SAt0kRS4Kwu06LkCBwva4tbM5NJJmCf/HskNKtlZUgNVaeUA1bmamvsGH3CQmZOyWOCcjanwtwq6laiRxeee87JVg1MSEarXRV/nggUd7vqmAzSiT9092SvyPQh+sCR5c6qSHSUi94Ef5or58X1D7CK/611GiKmi1CKQOZStslBWRXkO6Lc0PZYZgg0i04WhJ2k8aOrRScznsI/w4qZILja3Jvb0VcphD5rto7t6ik8pX447Z99XRDDyzo5TEbd71EHKvnXDHfbKnvrAuFnOCdyyYXmgABAkdEMlnLR8RNANKjAlpaU7ZOwyroNnecXP9GZXf/JfsAl5kExILWBkm7AKmRjg+0AUoT+K1RbYJrozqRdeg772wKbxKgdBHreVx0LxUBYMgwYw2oyMgmX+nF22Tkx4MOcYaExeLkpFBQ8gspVrGMgan3mEDEBdREahhxsZ0ucRxXNjZZ4q1fSThn1kF3BjmKL//BxyXLKE3QX9j0iaJmP2iuVRF71SMpvoHq+vAZXbloovPFIzn+Yz+l9tjSMhKetzoM8t2o9C2sKXfU2Ab18ZJX91qP4+EF7jZZttDUKxne3RaJdmL5Zyae/7Em9IPoF4sMaKxTdhtDopwJb5OC88aRl37Hci48ctbI+BFDUR6tkU5dINi02iK96p0=
+    properties :
+     x : 190
+     y : 112
+     width : 80
+     height : 24
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         iAperçu(ipvZoomDefault)
+         ETAT_Operation.Print()
+        type : 18
+      -
+        type : 161
+        enabled : false
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1+
+      PROCEDURE MaFenêtre()
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAADUbOjaFI/uPavIq9M4QKVvp5VfqhBfcwGMgSm/SLme8RSF2krzI07VUk25eBzMa6ddSs8jfhbXj2ZtIUK/wm88WsidAtKedG50SoICNFjgkNNCHSgf1Y66ZveIEw==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x1e1ee461001c6d90
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

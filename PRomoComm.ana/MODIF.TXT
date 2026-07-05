@@ -1,0 +1,3 @@
+//MO497-498.TXT ANA00497 TO ANA00498
+FraisFinancierPub		TAR	568	nouvelle taille enregistrement : 568
+FraisFinancierPub	UsageFrais	RUB+		UsageFrais est une nouvelle rubrique

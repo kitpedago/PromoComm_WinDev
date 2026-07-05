@@ -1,0 +1,272 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_Tranche
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x1c65889601247a01
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes :
+   -
+     code : |1-
+      
+     type : 720898
+  procedures :
+   -
+     name : UpdateAlerteTranche
+     procedure_id : 2046191908109543718
+     type_code : 15
+     code : |1-
+      Procédure UpdateAlerteTranche(local nIDTranche is int on 8 bytes=0)
+      sRetour is string
+      
+      if nIDTranche>0 then
+      	REQ_Tranche_AlerteStadeTexte.ParamIDTranche=nIDTranche
+      end
+      REQ_Tranche_AlerteStadeTexte.ExecuteQuery(hModifyFile)
+      
+      FOR EACH REQ_Tranche_AlerteStadeTexte 
+      	sRetour=GetAlerteStade(REQ_Tranche_AlerteStadeTexte.IDTranche)
+      	if sRetour="" then
+      		REQ_Tranche_AlerteStadeTexte.AlerteStadeAvancement_Texte..Null=True
+      	else
+      		REQ_Tranche_AlerteStadeTexte.AlerteStadeAvancement_Texte=sRetour
+      	end
+      	REQ_Tranche_AlerteStadeTexte.Save()
+      END
+     type : 458752
+   -
+     name : GetAlerteStade
+     procedure_id : 2046192728449012745
+     type_code : 15
+     code : |1+
+      Procédure GetAlerteStade(local nIDTranche is int on 8 bytes)
+      eTypeDate1 is ETypeDate
+      nIDStade1 is int on 8 bytes
+      eEtatStadeAlerte1 is EEtatStadeAlerte
+      eTypeDate2 is ETypeDate
+      nIDStade2 is int on 8 bytes
+      eEtatStadeAlerte2 is EEtatStadeAlerte
+      sChampDate1 is string
+      sChampDate2 is string
+      dDate1 is date=DATE_NULL
+      dDate2 is date=DATE_NULL
+      sSQLCompl is string=" AND IDTranche=" + nIDTranche
+      bIsAlerte is boolean
+      tabTxtAlerte is array of string
+      
+      //if nIDTranche=375 then STOP
+      
+      for EACH RegleAlerteStadeAvancement  
+      	bIsAlerte=false
+      	eTypeDate1=EnumerationFromValue(ETypeDate,RegleAlerteStadeAvancement.IDTypeDate1)
+      	nIDStade1=RegleAlerteStadeAvancement.IDStadeAvancement1
+      	eEtatStadeAlerte1= EnumerationFromValue(EEtatStadeAlerte, RegleAlerteStadeAvancement.IDEtatStadeAlerte1)
+      	eTypeDate2=EnumerationFromValue(ETypeDate,RegleAlerteStadeAvancement.IDTypeDate2)
+      	nIDStade2=RegleAlerteStadeAvancement.IDStadeAvancement2
+      	eEtatStadeAlerte2=EnumerationFromValue(EEtatStadeAlerte, RegleAlerteStadeAvancement.IDEtatStadeAlerte2)
+      	if eTypeDate1=DatePrevi then
+      		sChampDate1="DatePrevMAJPromo"
+      	else
+      		sChampDate1="DateReelle"
+      	END
+      	if eTypeDate2=DatePrevi then
+      		sChampDate2="DatePrevMAJPromo"
+      	else
+      		sChampDate2="DateReelle"
+      	END
+      	
+      	dDate1=DLookup(sChampDate1, "StadeAvancement", "IDListeAvancement=" + nIDStade1 + sSQLCompl)
+      	dDate2=DLookup(sChampDate2, "StadeAvancement", "IDListeAvancement=" + nIDStade2 + sSQLCompl)
+      	
+      	switch eEtatStadeAlerte1
+      		case EEtatStadeAlerte.Vide
+      			switch eEtatStadeAlerte2
+      				case EEtatStadeAlerte.Vide
+      					if dDate1=DATE_NULL_COURT and dDate2=DATE_NULL_COURT then bIsAlerte=True
+      				case EEtatStadeAlerte.NonVide
+      					if dDate1=DATE_NULL_COURT and dDate2<>DATE_NULL_COURT then bIsAlerte=True
+      				case EEtatStadeAlerte.SoixanteJoursEtMoins
+      					if dDate2<>DATE_NULL_COURT then
+      						if DateDifference(DateSys(),dDate2)<60 and dDate1=DATE_NULL_COURT then bIsAlerte=True
+      					end
+      				case EEtatStadeAlerte.DouzeMoisEtPlus
+      					if dDate2<>DATE_NULL_COURT then
+      						if DateDifference(dDate2, DateSys())>365 and dDate1=DATE_NULL_COURT then bIsAlerte=True
+      					end
+      			END
+      		case EEtatStadeAlerte.NonVide
+      			switch eEtatStadeAlerte2
+      				case EEtatStadeAlerte.Vide
+      					if dDate1<>DATE_NULL_COURT and dDate2=DATE_NULL_COURT then bIsAlerte=True
+      				case EEtatStadeAlerte.NonVide
+      					if dDate1<>DATE_NULL_COURT and dDate2<>DATE_NULL_COURT then bIsAlerte=True
+      				case EEtatStadeAlerte.SoixanteJoursEtMoins
+      					if dDate2<>DATE_NULL_COURT then
+      						if DateDifference(DateSys(),dDate2)<60 and dDate1=DATE_NULL_COURT then bIsAlerte=True
+      					end
+      				case EEtatStadeAlerte.DouzeMoisEtPlus
+      					if dDate2<>DATE_NULL_COURT then
+      						if DateDifference(DateSys(),dDate2)>365 and dDate1=DATE_NULL_COURT then bIsAlerte=True
+      					end
+      			end
+      			
+      		case EEtatStadeAlerte.SoixanteJoursEtMoins
+      			switch eEtatStadeAlerte2
+      				case EEtatStadeAlerte.Vide
+      					
+      				case EEtatStadeAlerte.NonVide
+      					
+      				case EEtatStadeAlerte.SoixanteJoursEtMoins
+      					
+      				case EEtatStadeAlerte.DouzeMoisEtPlus
+      					
+      			end
+      			
+      	END
+      	if bIsAlerte then
+      		tabTxtAlerte.Add(RegleAlerteStadeAvancement.TxtSiALerte)
+      	end
+      	
+      END
+      
+      result tabTxtAlerte.ToString(CR)
+      
+     type : 458752
+   -
+     name : UpdateAlerteOperation
+     procedure_id : 2046223574939560665
+     type_code : 15
+     code : |1+
+      Procédure UpdateAlerteOperation()
+      REQ_Operation_AvecAlerte.ExecuteQuery()
+      
+      FOR EACH REQ_Operation_AvecAlerte
+      	operation.ReadSeekFirst(IDOperation,REQ_Operation_AvecAlerte.IDOperation)
+      	Operation.AvecAlerte=(REQ_Operation_AvecAlerte.Nb>0)
+      	operation.Save()
+      END
+     type : 458752
+   -
+     name : UpdateDatePreviPromoAuto
+     procedure_id : 1301435851612688037
+     type_code : 15
+     code : |1-
+      
+      procedure UpdateDatePreviPromoAuto(local nIDTranche is 8-bytes int)
+      nIDOperation	is 8-bytes int	= DLookup("IDOperation","Tranche", "IDTranche=" + nIDTranche)
+      bAvecSynchro	is byte			= DLookup(Operation.SynchroniserDatesEntreTranche..Name,"Operation", "IDOperation=" + nIDOperation)
+      
+      ToastDisplay("Mise à jour des stades d'avancement.",toastShort,vaMiddle,haCenter,DarkGreen)
+      UpdateDatePreviPromoAutoRecurse(nIDTranche)
+      UpdateDatePreviPromoAutoRecurse(nIDTranche)
+      UpdateDatePreviPromoAutoRecurse(nIDTranche)
+      reqTranche is SQL query = 
+      [
+      	select IDTranche from tranche where IDOperation={paramIDOperation} and  IDTranche<>{paramIDTranche}<§cs:6§>
+      	<§cs:6§>
+      ]
+      reqTranche.paramIDTranche=nIDTranche
+      reqTranche.paramIDOperation=nIDOperation
+      reqTranche.ExecuteQuery()
+      
+      if bAvecSynchro then
+      	FOR EACH reqTranche
+      		UpdateDatePreviPromoAutoRecurse(reqTranche.IDTranche)
+      		UpdateDatePreviPromoAutoRecurse(reqTranche.IDTranche)
+      		UpdateDatePreviPromoAutoRecurse(reqTranche.IDTranche)
+      	end
+      end
+      ToastDeleteAll()
+     type : 458752
+   -
+     name : UpdateDatePreviPromoAutoRecurse
+     procedure_id : 1301439592529287562
+     type_code : 15
+     code : |1+
+      procedure UpdateDatePreviPromoAutoRecurse(local nIDTranche is 8-bytes int) <zombie>
+      taDate is ASSOCIATIVE ARRAY of date
+      
+      REQ_AvancementAuto_DatePrevi.paramIDTranche=nIDTranche
+      REQ_AvancementAuto_DatePrevi.ExecuteQuery()
+      FOR EACH REQ_AvancementAuto_DatePrevi 
+      	dMyDate is date=DATE_NULL_COURT
+      	if not taDate[REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_IDListeAvancement]..Exist then
+      		REQ_AvancementAuto_DatePrevi_Internal.paramIDListeAvancement	= REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_IDListeAvancement
+      		REQ_AvancementAuto_DatePrevi_Internal.paramIDTranche			= Tranche.IDTranche
+      		REQ_AvancementAuto_DatePrevi_Internal.ExecuteQuery()
+      		REQ_AvancementAuto_DatePrevi_Internal.ReadFirst()
+      		dMyDate = REQ_AvancementAuto_DatePrevi_Internal.DatePrevMAJPromo
+      		taDate[REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_IDListeAvancement]	= dMyDate
+      	else
+      		dMyDate=taDate[REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_IDListeAvancement]
+      	end
+      	if dMyDate<>DATE_NULL_COURT then
+      		if REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_IDDecalageUniteTemps=1 then //jour
+      			dMyDate..Day+=REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_QteDecalage
+      		else
+      			dMyDate..Month+=REQ_AvancementAuto_DatePrevi.DatePreviPromoAuto_QteDecalage
+      		end
+      		sCriteria		is string	= "IDStadeAvancement=" + REQ_AvancementAuto_DatePrevi.IDStadeAvancement
+      		dDateActuelle	is date		= DLookup(StadeAvancement.DatePrevMAJPromo.Name, StadeAvancement.Name,sCriteria)
+      		if dDateActuelle<>dMyDate then
+      			DModify(StadeAvancement.Name, StadeAvancement.DatePrevMAJPromo.Name + "=" + dMyDate, sCriteria)
+      		end
+      	end
+      end
+      
+      REQ_AvancementAuto_DatePreviObjectif.paramIDTranche=nIDTranche
+      REQ_AvancementAuto_DatePreviObjectif.ExecuteQuery()
+      for EACH REQ_AvancementAuto_DatePreviObjectif 
+      	dMyDate is date=DATE_NULL_COURT
+      	dMyDate=REQ_AvancementAuto_DatePreviObjectif.DatePrevMAJPromo
+      	if dMyDate<>DATE_NULL_COURT THEN
+      		dMyDate..Month+=REQ_AvancementAuto_DatePreviObjectif.DatePreviObjectifAuto_DecalageMoisPreviPromo
+      		sCriteria		is string	= "IDStadeAvancement=" + REQ_AvancementAuto_DatePreviObjectif.IDStadeAvancement
+      		//GD 20/11/2023
+      		//dDateActuelle	is Date		= DLookup(StadeAvancement.DatePreviObjectif.Name, StadeAvancement.Name,sCriteria)
+      		//IF dDateActuelle<>dMyDate THEN
+      		//	DModify(StadeAvancement.Name, StadeAvancement.DatePreviObjectif.Name + "=" + dMyDate, sCriteria)
+      		//END
+      	END
+      END
+     type : 458752
+   -
+     name : DeleteCommercialisationSelonTranche
+     procedure_id : 1559323319533941395
+     type_code : 15
+     code : |1-
+      procedure DeleteCommercialisationSelonTranche(local nIDTranche is 8-byte int)
+      
+      REQ_Commercialisation_selon_Tranche.paramIDTranche=nIDTranche
+      REQ_Commercialisation_selon_Tranche.ExecuteQuery()
+      
+      for EACH REQ_Commercialisation_selon_Tranche 
+      	reqDelete is SQL query = 
+      	[
+      	delete from<§cs:6§>
+      		commercialisation<§cs:6§>
+      	where<§cs:6§>
+      		Commercialisation.IDCommercialisation={paramIDCommercialisation}<§cs:6§>
+      	]
+      	reqDelete.paramIDCommercialisation=REQ_Commercialisation_selon_Tranche.IDCommercialisation
+      	reqDelete.ExecuteQuery()
+      END
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x1c65889101226800
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

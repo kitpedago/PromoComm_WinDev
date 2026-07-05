@@ -1,0 +1,100 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : ETAT_Operation
+ major_version : 31
+ minor_version : 0
+ type : 3
+ description : Operation (partagé)
+ subtype : 0
+report :
+ identifier : 0x5e1e456303cdd372
+ internal_properties : IQAAACAAAABPhN+w6jiQScBZpQLZpVcEselHiNMcLuZIua3ZHjwTQM9IpOQfPjeHzNywjn38Ncbmczf1TP315FKMey35z8A5sbe2o/OvKck+FdBmJH6DNtzfzTjXCRsYNFIx9I6C4Ui4PjmlJv+S526mUYJNFXU78uoBfHQ414j+ip3nqEdVVNenLOGI3gLMNHOO6y59jLEx7R28dZL+RPMVilo59chyTarT2W16L93oK2kA/BBhyCYVDr9b2S9gtdwqAZAilRSejGWXD8HP3YjgQsfVw1epNn2RJ6gw+Lrm3g1bjGV0dkCP/EpernYt/xOw3rPbQe2bw3VroN7au4bbby6OH5XWAF/rZYR0TwW+ugEHrx3e42Lm65Wc36jBmVKz7RopZmUi3bb9CGjVcq5kN/TnyI8txCh4BYvSndG89demfcgFfPGZydswotPE6Z0uWF7lu4TUqszFDrIt3rK1Bn5XE9bskDJw1NgbyO0a6WGRbI2DofmGniLrCQdyPrdzYaudmjc6P9IFDwsfUQvJjlwQfHma/Xds5mN5fYQVi5YjzfpaCw2gn42TVrWpMygmxqzajrqXHdul0qInJExb9OLXWqa6SoE6k8DsnOdiGooyUnrtPDXQmke3/VvXjIe/VnnedsSxJMbNPj6FaSW7zrLM0REYscNy9219Fagm/bxsBWwUbmVY1HbkQZ2kgpGppuwatQhwYeBjsr5sCQrdG8WMP4me34mrkoCzkIKY7NM9MOeL6pIOdKMw3czdOQakvyWZb3lRX6ayA5rYp+gnQp1eBPFJumVA/etS2Spw/T1vIcZfZMlDoPZmS7xV4Kn3qE6qHGE9L07qN2LAdsBA+ws41B+fUXg5ZdAgD9B6cr++PpimU/fWVUnqljkT5sHiji181PJuKguXDGBGxw==
+ languages :
+  - fr-FR
+ blocks :
+  -
+    name : DEBUT_DOCUMENT
+    identifier : 0x5e1e456303ced372
+    internal_properties : IQAAACAAAAB4uPRDKF3n8q+N2DUTApLhjLtJK23npCY1b2ai/kX4/WOWc0IfnEED62uonaN9vuEw73n4tA4Q4YJGSdBE9bqFgX5jI5az9F8xwQ51dBz7HGusn/hPMO1YcB73IJc0jJzLkvfX3fOMzHdsGUmpkLE0qdTni4HFaVFeZZKWvlIRBzsM2fF3AyMkZYOimFSWV3UpDhxNlmCOXtfLJohrmd81iQPB3vMglbV9S+uv6twjr2gPma1lnmtLc03FOLvIpbW5IcB0qiONuf6Hiaf7vA==
+    properties :
+     width : 170.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : HAUT_DE_PAGE
+    identifier : 0x5e1e456303cfd372
+    internal_properties : IQAAACAAAACf3ws1gt1ye2ZRtIBw1YN4BTLgwHgfP9F/Y3v7d27tH+Z5U7wDo5O0hDEl+kwOdGwIBKZRubA08PfGNYcdEhQu0Jt+Fc6/GxCsyzOlEtq/d6nWpr1H+lbjrfqaxiYPRekHb0Vj77l8VNliroGe2yKtN2hAT0JUA/A4xVL33V8rf6rw5ngUp+jjRy2/jDHpl+w3YmH2iPS4LGH5Q22T3rKBt+5sWRQGGTUTBXXdgEm8aoT5n97C3jBBKI6IQQeWdAfeavhq7YGkd7usR0w=
+    properties :
+     y : 10.
+     width : 170.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : CORPS
+    identifier : 0x5e1e456303d0d372
+    internal_properties : IQAAACAAAADThw1mTV2FuurdLFZ1Vav0a9nAn5yEpsCUioE2iWJK9oagaWHqTKl49evDHTw6FZI2tqhLKPVMtllO38D0MEcRFaV7z4pdCz+1EsCdO+bhH8Ot0EMyxAEAu+n4VwN7pfz7BsiZUVg8sJb1adePa9W6RcDiQZ6MWR542WWEahVKDgEJKjm8aEyhCcrxxNSmGT+qt2y8oTJJ9PJlUVDPHh5e8iiG/+T49QXY4+9vRIt6REKlVqeuayznvza6OACn
+    controls :
+     -
+       name : TEXTE1
+       identifier : 0x5e1e456303d1d372
+       internal_properties : IQAAACAAAAB71DeiokZdcp+C/TIeopsdZsKBJb4XIeY68muRx4deybQZ/aAJfJFT8xq01KZBzljupGhS0/VBuSZCrXM1BiwnAJ/PndxgpbGmn7dn/6vBaczM1U8HDoxLWetSTE/kxYeBUuPjWTRh/M7awEkRcH7+gbbKRdw4BT5GT7ZlSyK7JzRRydOjKn7EtoOkQGtgSfnV5r1LQpWK+Dj9PIr3uA01WplxSvvCRHAZCqQVlopBMe7RILmJKeVAdI8Bl4/sKi2l9Lko643w6ULgm21cs88yfzVifSJ6FkK/hB/iRGwUliQlmxI/DlDq7oiVld00IkYDTPZiUE1PXlhdLYi8PfCrztFTWXOHn7TKBUDZDP5eX4MrcEJj/AeZ1EGjD9VcrATMsBRfKXgEw9glb2E3twwV5Ik4/iusohGEyuxuBGvK1nQABkLgEfmvE/6Wi52Easzp7Ulf3ET3hhEmv7CDnt6Yu4rwQ5FXDiA0hA6R7t2dnKriMmn+sbIYZYTz1wb3hdMWDU2pryStSS9+popTrSFFklF4xPIVogGbbAqFXMr2PhORGFwAYmXAqOWOr+jP
+       properties :
+        x : 9.422
+        width : 32.015
+        height : 6.085
+       code_elements :
+        type_code : 29
+        p_codes : []
+    properties :
+     y : 20.
+     width : 170.
+     height : 8.996
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : BAS_DE_PAGE
+    identifier : 0x5e1e456303d2d372
+    internal_properties : IQAAACAAAADEIJbkM1DbPqDXaNJNVvDN54dftZtIu43Tv144QK8i+I4g2aOuZgfvQjdb3nGehiUAtgmVF81YjQInu3PBOfynIR7lDTSjSP9Szojl3drUiEv/m0r5Uj0gnKY/E7/vlyV4NCW1YRAgbMZ4W3ON9QvWo0/zVpEXMGJKOjhslKmRitL+YHkuZICRmtkKjGyyrzbZh1hGmq72DiwiB5DsGfr3SBOtx3blXjRXKduWtlnvhZSPY6H2w69sbVDthimtn3m2muKdEdwRTQMt
+    properties :
+     y : 28.996
+     width : 170.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : FIN_DOCUMENT
+    identifier : 0x5e1e456303d3d372
+    internal_properties : IQAAACAAAACX5zMNaoWKQx75TPh47YvwzSqwSIDnx3lny5MzT1Z15w5RG1U5hwCREUjhZIoN0ztaCvIeWMP7N0xTJKOSw0M+qHHqSu+o1YxCZSbUL09S0uwDDXj+7Skmtud3afKzk/ddlYub1YNxS8KTU9r19BFeNief6NPD5NNHDDHgxkYyCNWPH7XTODjMfRuX5LEIzQMCtka2nYRSdiFSXa48pTMdjNx2bcoAm7eT1ZXN0InsGmSpL67y7vCR+PYgqa9+DF/2wsASldn8z8OkT0Q=
+    properties :
+     y : 38.996
+     width : 170.
+     height : 10.
+    code_elements :
+     type_code : 30
+     p_codes : []
+ controls : []
+ code_elements :
+  type_code : 13
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE ETAT_Operation()
+      
+      MyReport..ReturnedValue=True
+     type : 327680
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : ETAT_SansNom4
+resources :
+ string_res :
+  identifier : 0x1e1e44e80018f27d
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==

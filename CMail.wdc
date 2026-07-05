@@ -1,0 +1,215 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : CMail
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1c458838011b3edb
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      CMail is a Class
+      	m_nIDModeleMail is int on 8 bytes
+      	m_sSujet is string
+      	m_sCorps is string
+      	m_sDestinataire is string
+      	m_tabPJ is array of cpj
+      	m_tabDestinataire is array of string
+      	m_tabDestinataireCC is array of string
+      	m_tabDestinataireCCI is array of string
+      	m_tabValeurCorps is associative array of string
+      	m_tabValeurSujet is associative array of string
+      	m_tabValeurDestinataire is associative array of string
+      	m_Mail is email
+      	m_sWindowsUser is string
+      	m_nIDReserveEntreprise is int on 8 bytes
+      	m_sListReserveUpdate is string
+      	m_sFullNameSauvegardeMail is string
+      	m_sFullNameSauvegardeMailComplet is string
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 2037184180573191899
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 2037184180573257435
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+     type : 655360
+   -
+     name : PrepareMail
+     procedure_id : 2037204332611556944
+     type_code : 12
+     code : |1-
+      procedure PrepareMail(bEcho is boolean=false)
+      ModeleMail.ReadSeekFirst(IDModeleMail,m_nIDModeleMail)
+      MyDoc is Document
+      MyDoc=ModeleMail.Corps
+      m_sSujet=ModeleMail.Sujet
+      m_sDestinataire=ModeleMail.Destinataire
+      
+      
+      for each sValeur,sClé of m_tabValeurCorps
+      	MyDoc.Replace(BALISE_OUVRE + sClé + BALISE_FERME,sValeur)
+      end
+      //m_sCorps=HTMLToRTF(m_sCorps)
+      
+      for each sValeur,sClé of m_tabValeurSujet
+      	m_sSujet=m_sSujet.Replace(BALISE_OUVRE + sClé + BALISE_FERME,sValeur)
+      end
+      
+      FOR EACH sValeur,sClé of m_tabValeurDestinataire
+      	 m_sDestinataire=m_sDestinataire.Replace(BALISE_OUVRE + sClé + BALISE_FERME,sValeur)
+      end
+      
+      if m_sDestinataire.Right(1)=";" then
+      	m_sDestinataire=m_sDestinataire.Left(m_sDestinataire.Length()-1)
+      END
+      
+      m_sWindowsUser=NetworkUser()
+      
+      PrepareMail.Reset()
+      preparemail.IDModeleMail=m_nIDModeleMail
+      PrepareMail.Corps=MyDoc
+      PrepareMail.CorpsHTML=m_sCorps
+      PrepareMail.Sujet=m_sSujet
+      PrepareMail.Destinataire=m_sDestinataire
+      PrepareMail.WindowsUser=m_sWindowsUser
+      //PrepareMail.WindowsUser=m_sWindowsUser
+      PrepareMail.ListReserveUpdate=m_sListReserveUpdate
+      PrepareMail.FullNameSauvegardeMail=m_sFullNameSauvegardeMail
+      PrepareMail.FullNameSauvegardeMailComplet=m_sFullNameSauvegardeMailComplet
+      PrepareMail.Save()
+      
+      for each e of m_tabPJ
+      	PreparePJ.Reset()
+      	PreparePJ.Chemin=e.m_sFullName
+      	PreparePJ.IDPrepareMail=PrepareMail.IDPrepareMail
+      	PreparePJ.IDModelePJ=e.m_nIDModelePJ
+      	PreparePJ.Save()
+      end
+      
+      if ModeleMail.ModeBrouillon=0 then
+      	PrepareSend(PrepareMail.IDPrepareMail)
+      	if bEcho then Info(MSG_MAIL_ENVOYE)
+      else
+      	if bEcho then Info(MSG_MAIL_PREPARE)
+      END
+     type : 458752
+   -
+     name : PrepareSend
+     procedure_id : 2037255219452092835
+     type_code : 12
+     code : |1+
+      Procédure PrepareSend(local nIDPrepareMail is int on 8 bytes=0, local bSupprPDF is boolean=False, local bConserverMailDansPDF is boolean=false, local bDebug is boolean=false)
+      bWithOutlook			is boolean	= gclUserParam:m_nSend_with_outlook
+      sSendFrom				is string	= gclUserParam:m_sSend_mail_from
+      sDebugSendTo			is string	= gclUserParam:m_sDebug_send_to
+      nSendMAPIAccount		is int		= gclUserParam:m_nSend_MAPI_account
+      bSaveDraft				is boolean	= gclUserParam:m_nSend_save_draft
+      sSendMethod				is string	= gclUserParam:m_sMail_Send_Method
+      
+      monAttache				is an emailAttach
+      tabListReserveUpdate	is array of string
+      MyDoc					is document
+      tabPDF					is array of string
+      
+      
+      
+      if nIDPrepareMail>0 then
+      	REQ_PrepareMail_A_Envoyer.paramIDPrepareMail=nIDPrepareMail
+      END
+      REQ_PrepareMail_A_Envoyer.paramWindowsUser=NetworkUser()
+      REQ_PrepareMail_A_Envoyer.ExecuteQuery(hModifyFile)
+      
+      FOR EACH REQ_PrepareMail_A_Envoyer// with "DateEnvoi IS NULL"// + DATE_NULL
+      	MyDoc=REQ_PrepareMail_A_Envoyer.Corps
+      	m_Mail is Email
+      	m_Mail.HTML		= MyDoc.ToHTML().UTF8ToAnsi()
+      	m_Mail.Subject	= REQ_PrepareMail_A_Envoyer.Sujet
+      	m_sDestinataire	= REQ_PrepareMail_A_Envoyer.Destinataire
+      	m_sDestinataire.ToArray(m_tabDestinataire,";")
+      	FOR EACH e of m_tabDestinataire
+      		if sDebugSendTo<>"" then
+      			m_Mail..Recipient.Add(sDebugSendTo)
+      		else
+      			m_Mail..Recipient.Add(e)
+      		end
+      	end
+      	tabPDF.DeleteAll()	
+      	FOR EACH PreparePJ with "IDPrepareMail=" + REQ_PrepareMail_A_Envoyer.IDPrepareMail
+      		monAttache..Content				= fLoadText(PreparePJ.Chemin)
+      		monAttache..Name				= PreparePJ.Chemin
+      		monAttache..ContentType			= "application/pdf"
+      		monAttache..ContentDescription	= "Fichier PDF"
+      		Add(m_Mail..Attach,monAttache)
+      		tabPDF.Add(PreparePJ.Chemin)
+      	end
+      	if EnvoyerMail(m_Mail,bWithOutlook,nSendMAPIAccount,sSendFrom,bSaveDraft,bDebug,sSendMethod) then	
+      		REQ_PrepareMail_A_Envoyer.DateEnvoi			= DateSys() + TimeSys()
+      		REQ_PrepareMail_A_Envoyer.SendMailFrom		= bWithOutlook
+      		REQ_PrepareMail_A_Envoyer.SendWithOutlook	= sSendFrom
+      		REQ_PrepareMail_A_Envoyer.Save()
+      		if REQ_PrepareMail_A_Envoyer.ListReserveUpdate<>"" then
+      			StringToArray(REQ_PrepareMail_A_Envoyer.ListReserveUpdate,tabListReserveUpdate,";")
+      			FOR EACH e of tabListReserveUpdate
+      				Reserve.ReadSeekFirst(IDReserve,e)
+      				reserve.EnvoyerMailDate	= datesys()
+      				Reserve.EnvoyerMail		= 0
+      				Reserve.Save()
+      			end
+      		END
+      		if bConserverMailDansPDF and REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMail<>"" then
+      			iDestination(iPDF, REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMail)
+      			ETAT_Envoi.Print(REQ_PrepareMail_A_Envoyer.IDPrepareMail)
+      			tabPDF.Add(REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMail)
+      			if tabPDF..Count=1 then
+      				fRename(REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMail,REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMailComplet)
+      			else
+      				PDFMerge(REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMailComplet,tabPDF)		
+      			END
+      			fDelete(REQ_PrepareMail_A_Envoyer.FullNameSauvegardeMail)
+      			
+      			FOR EACH PreparePJ with "IDPrepareMail=" + REQ_PrepareMail_A_Envoyer.IDPrepareMail
+      				fDelete(PreparePJ.Chemin)
+      				PreparePJ.Delete()
+      			end		
+      		end
+      		if bSupprPDF and not bConserverMailDansPDF then
+      			FOR EACH PreparePJ with "IDPrepareMail=" + REQ_PrepareMail_A_Envoyer.IDPrepareMail
+      				fDelete(PreparePJ.Chemin)
+      				PreparePJ.Delete()
+      			END
+      		END
+      	else
+      		return
+      	end
+      END
+      
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1c45882a011509b2
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

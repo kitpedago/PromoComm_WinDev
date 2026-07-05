@@ -1,0 +1,1811 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : CExcel
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x3adbf68d2169fc84
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  internal_properties : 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
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      CExcel est une Classe
+      	m_pautExcel is object OLE dynamic	// Pointeur sur objet actif
+      	m_nVersion is int  		// Version de Excel installée sur le poste
+      	m_sClasseurEnCours is string	// nom du classeur en cours
+      	m_pautListObject is object OLE dynamic
+      	m_pautListObjectColumn is object OLE dynamic
+      	m_pautListObjectRow is object OLE dynamic
+      Fin
+      
+      CONSTANT
+      	CST_GAUCHE = 1
+      	CST_CENTRE = 2
+      	CST_DROITE = 3
+      fin
+      
+     type : 131072
+   -
+     code : |1-
+      
+     type : 131074
+  procedures :
+   -
+     name : Constructeur
+     internal_properties : IQAAACAAAAAEvUMaJbizly3E6dhS6SDblACoAM65kU//KuBAnZWt3ncDE/zF5SdJAjj1b2cWmKfucdMkF2A/EO3cvT1W6RrGj/qnif223DW3xoNlrtdugY9WJgcW8JcLeGMCJv+pEC3aWQgsv0IhWVmUdhexh4qU2ge4iL4F9MV8nDujpOk5oSmgZSuyVo627UjW4NBtd9nIvthOSR4uJscWfzA8acg9aQNH9G30YYi/a2kVmdwRPCghveXsSSXzGK1QPOtZPTKr+m+frOdha6pBOagVa8Bupie3WKcojw==
+     procedure_id : 4241254560529448078
+     type_code : 27
+     code : |1-
+      Procédure Constructeur(bRecycle=faux)
+      // si bRecycle=Vrai, on réutilise le Excel qui est déjà ouvert
+      
+      // on teste la présence de Excel et on récupère sa version
+      nVersion EST UN entier
+      nVersion = :nVersionOffice("Excel")
+      SI nVersion = 0 ALORS
+      	finprogramme(<§$0000§>)
+      	RETOUR
+      FIN
+      SI nVersion < 8 ALORS
+      	finprogramme(<§$0001§>)
+      	RETOUR	
+      FIN
+      
+      // version de Excel
+      :m_nVersion = nVersion
+      
+      // si Excel n'est pas déja alloué
+      si :m_pautExcel = NULL alors
+      	// si l'utilisateur veut réutiliser le Excel déjà ouvert
+      	si bRecycle alors
+      		:m_pautExcel = objetactif("Excel.Application")
+      		si :m_pautExcel = NULL alors
+      			// il n'y avait aucun Excel déjà ouvert, on en alloue un 
+      			:m_pautExcel = allouer un objet ole "Excel.Application"
+      		FIN
+      	sinon
+      		// on en alloue un nouveau
+      		:m_pautExcel = new object OLE "Excel.Application"
+      	fin
+      FIN
+      
+      // Rendre visible
+      :m_pautExcel>>visible=Vrai
+     type : 589824
+   -
+     name : Destructeur
+     procedure_id : 4241254559840140430
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructeur()
+      
+      SI :m_pautExcel<>Null ALORS
+      	//:Quitter()
+      	Multitache(-10)
+      	
+      	// on libère le pointeur
+      	libérer :m_pautExcel
+      fin
+     type : 655360
+   -
+     name : AjouterFeuille
+     procedure_id : 4241254560110935202
+     type_code : 12
+     code : |1+
+      // Résumé : Ajoute une feuille dans le classeur
+      // Syntaxe :
+      // AjouterFeuille ( [<sNomFeuille>])
+      //
+      // Paramètres :
+      // 	sNomFeuille : Nom à donner à la nouvelle feuille
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure AjouterFeuille(sNomFeuille="")
+      
+      QUAND EXCEPTION dans
+      	//Ajouter une feuille dans le classeur
+      	:m_pautExcel>>Sheets>>Add()
+      faire
+      	:msgerreur(<§$0002§>,ExceptionInfo())
+      	RETOUR
+      FIN
+      
+      // Renommage si nécessaire
+      si sNomFeuille<>"" alors
+      	:RenommerFeuille(sNomFeuille)
+      FIN
+      
+     type : 458752
+   -
+     name : AjouterGraphe
+     procedure_id : 4241254560616283328
+     type_code : 12
+     code : |1+
+      // Résumé : Permet de créer un graphe
+      // Syntaxe :
+      // AjouterGraphe ( [<sPlage> [, <sType> [, <sTitre> [, <bLegende>]]]])
+      //
+      // Paramètres :
+      // 	sPlage : Plage de cellule à sélectionner (peut être vide si des cellules sont déjà sélectionnées)
+      // 	sType (valeur par défaut="HISTO") : Type de graphe : HISTO, COURBE, SECTEUR
+      // 	sTitre : Nom du graphe (facultatif)
+      // 	bLegende (valeur par défaut=0) : à vrai si on veut la légende (les données sont récupérer dans la plage de cellules)
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure AjouterGraphe(sPlage="", sType="HISTO", sTitre="", bLegende=faux)
+      
+      
+      si sPlage<>"" alors
+      	// Sélection de la plage de cellules
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      quand exception dans
+      	// ajout d'un graphe
+      	:m_pautExcel>>Charts>>Add()
+      	
+      	// type histogramme
+      	:m_pautExcel>>ActiveChart>>ChartType = :nTypeGraphe(sType)
+      	
+      faire
+      	:msgerreur(<§$0003§>, ExceptionInfo())
+      	retour
+      fin
+      
+      QUAND Exception dans	
+      	// graphe dans nouvelle feuille (1er paramètre : xlLocationAsObject = 2)
+      	:m_pautExcel>>ActiveChart>>Location(2, :m_pautExcel>>ActiveSheet>>Name) 
+      FAIRE
+      	// Erreur non fatale
+      fIN
+      
+      quand exception dans	
+      	// si un titre est précisé
+      	si sTitre<>"" alors
+      		:m_pautExcel>>ActiveChart>>HasTitle = vrai
+      		:m_pautExcel>>ActiveChart>>ChartTitle>>Characters>>Text = sTitre
+      	sinon
+      		:m_pautExcel>>ActiveChart>>HasTitle = faux
+      	fin
+      	
+      	// pas de légende
+      	si bLegende alors
+      		:m_pautExcel>>ActiveChart>>HasLegend = vrai
+      	sinon
+      		:m_pautExcel>>ActiveChart>>HasLegend = faux
+      	FIN
+      
+      faire
+      	:msgerreur(<§$0003§>, ExceptionInfo())
+      	retour
+      fin
+      
+     type : 458752
+   -
+     name : Aligner
+     procedure_id : 4241254572736710861
+     type_code : 12
+     code : |1-
+      // Résumé : Applique un alignement horizontal à la cellule sélectionnée ou à une plage de cellules
+      // Syntaxe :
+      //Aligner (<nAlignement> [, <sPlage>])
+      //
+      // Paramètres :
+      //	nAlignement : Alignement souhaité 
+      //	sPlage (valeur par défaut="") : Plage de cellules à sélectionner (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      procédure Aligner(nAlignement, sPlage="")
+      
+      // on sélectionne la plage demandée
+      si sPlage<>"" alors
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      nAlignConstante est un entier 
+      selon nAlignement
+      	cas CST_GAUCHE
+      		nAlignConstante = -4131 //xlLeft
+      	cas cst_centre
+      		nAlignConstante = -4108 //xlCenter
+      	cas cst_droite
+      		nAlignConstante = -4152 //xlRight
+      	autre cas 
+      		nAlignConstante = -4131 //xlLeft
+      fin					
+      	
+      quand exception dans 
+      	// on réalise l'alignement demandé	
+      	:m_pautExcel>>Selection>>HorizontalAlignment = nAlignConstante	
+      FAIRE
+      	:msgerreur(<§$0005§>, ExceptionInfo())
+      	rETOUR
+      FIN
+     type : 458752
+   -
+     name : Coller
+     procedure_id : 4241254572618549523
+     type_code : 12
+     code : |1+
+      // Résumé : Coller dans une cellule ou un ensemble de cellules
+      // Syntaxe :
+      // Coller ( [<sCellule>])
+      //
+      // Paramètres :
+      // 	sCellule : Cellule en haut à gauche de la zone de destination (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Coller(sCellule="")
+      
+      // sélection de la cellule
+      si sCellule<>"" alors
+      	:SelectionnerCellules(sCellule)
+      fin
+      
+      quand exception dans 
+      	// coller dans la zone
+      	:m_pautExcel>>ActiveSheet>>Paste()
+      FAIRE
+      		RETOUR
+      FIN
+      
+      
+     type : 458752
+   -
+     name : Copier
+     procedure_id : 4241254573159549323
+     type_code : 12
+     code : |1-
+      // Résumé : Copie d'une cellule ou d'un ensemble de cellules
+      // Syntaxe :
+      // Copier ( [<sPlage>])
+      //
+      // Paramètres :
+      // 	sPlage : Zone à copier (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Copier(sPlage="")
+      
+      // sélection de la plage de cellules
+      si sPlage<>"" alors
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      quand exception dans
+      	// copier de la zone
+      	:m_pautExcel>>Selection>>Copy()
+      faire
+      	RETOUR
+      fin
+     type : 458752
+   -
+     name : Couleur
+     procedure_id : 4241254573865961897
+     type_code : 12
+     code : |1+
+      // Résumé : Applique une couleur de texte et/ou de fond à une cellule ou un ensemble de cellules
+      // Syntaxe :
+      //Couleur ( [<sCouleurTexte> [, <sCouleurFond> [, <sPlage>]]])
+      //
+      // Paramètres :
+      //	sCouleurTexte (valeur par défaut="") : Couleur désirée pour le texte (facultatif) : AUCUN, NOIR, ROUGE, VERT, BLEU, JAUNE
+      //	sCouleurFond (valeur par défaut="") : Couleur désirée pour le fond de cellule (facultatif) : AUCUN, NOIR, ROUGE, VERT, BLEU, JAUNE
+      //	sPlage (valeur par défaut="") : Plage de cellules à sélectionner (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Couleur(nCouleurTexte = -1, nCouleurFond = -1, sPlage="")
+      
+      // Sélection de la cellule
+      si sPlage<>"" alors
+      	:Selectionnercellules(sPlage)
+      FIN
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// couleur de police
+      	SI nCouleurTexte<>-1 ALORS
+      		:m_pautExcel>>Selection>>Font>>Color = nCouleurTexte
+      	FIN
+      	
+      	// couleur de fond
+      	SI nCouleurFond<> -1 ALORS
+      		:m_pautExcel>>Selection>>Interior>>Color = nCouleurFond
+      	FIN
+      	
+      	
+      faire
+      	:msgerreur(<§$0006§>,ExceptionInfo())
+      	RETOUR
+      fin
+      
+     type : 458752
+   -
+     name : Couper
+     procedure_id : 4241254574345685467
+     type_code : 12
+     code : |1+
+      // Résumé : Effectue un "Couper" sur une cellule ou un ensemble de cellules
+      // Syntaxe :
+      // Couper ( [<sPlage>])
+      //
+      // Paramètres :
+      // 	sPlage : Zone à copier(facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Couper(sPlage="")
+      
+      // sélection de la plage de cellules
+      si sPlage<>"" alors
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      quand exception dans 
+      	// couper de la zone
+      	:m_pautExcel>>Selection>>Cut()
+      FAIRE
+      	retour
+      FIN
+     type : 458752
+   -
+     name : DeplacerFeuille
+     procedure_id : 4241254573929400825
+     type_code : 12
+     code : |1-
+      // Résumé : Déplace une feuille donnée à la position souhaitée
+      // Syntaxe :
+      // DeplacerFeuille (<sFeuille>, <nPosition>)
+      //
+      // Paramètres :
+      // 	sFeuille : Nom de la feuille à déplacer
+      // 	nPosition : Position de destination
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure DeplacerFeuille(sFeuille, nPosition)
+      
+      QUAND EXCEPTION dans
+      	// on déplace la feuille demandée après l'onglet <nPosition>
+      	:m_pautExcel>>Sheets(sFeuille)>>Move(:m_pautExcel>>Sheets(nPosition))
+      faire
+      	:msgerreur(<§$0007§>,ExceptionInfo())
+      	RETOUR
+      FIN
+     type : 458752
+   -
+     name : EcrireValeur
+     procedure_id : 4241254572494359063
+     type_code : 12
+     code : |1+
+      // Résumé : Permet d'écrire une valeur dans une cellule
+      // Syntaxe :
+      //EcrireValeur (<sCellule>, <sValeur>)
+      //
+      // Paramètres :
+      //	sCellule : Cellule dans laquelle on veut écrire
+      //	sValeur : Valeur à écrire
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure EcrireValeur(local sCellule, local sValeur)
+      
+      
+      QUAND EXCEPTION dans
+      	:m_pautExcel>>Range(sCellule)>>Value = sValeur
+      faire
+      	:msgerreur(<§$0008§>,ExceptionInfo())
+      	RETOUR
+      FIN
+     type : 458752
+   -
+     name : EcrireValeurXY
+     procedure_id : 1916681679010347644
+     type_code : 12
+     code : |1+
+      Procédure EcrireValeurXY(local nLigne is int, local nColonne is int, local sValeur is string)
+      
+      
+      when exception in
+      	:m_pautExcel>>Cells(nLigne,nColonne)>>Formula = sValeur
+      do
+      	:MsgErreur(<§$0008§>,ExceptionInfo())
+      	return
+      end
+     type : 458752
+   -
+     name : AppliquerFormatXY
+     procedure_id : 1917366429956437213
+     type_code : 12
+     code : |1+
+      Procédure AppliquerFormatXY(local nLigne is int, local  nColonne is int, local sValeur)
+      
+      
+      when exception in
+      	:m_pautExcel>>Cells(nLigne,nColonne)>>NumberFormat = sValeur
+      do
+      	:MsgErreur(<§$0008§>,ExceptionInfo())
+      	return
+      end
+     type : 458752
+   -
+     name : Enregistrer
+     internal_properties : IQAAACAAAADR2rk+4woOciklC+kPvWGiWAn1+oZxUSgKJdPQ+pO7tkWWxLVBDsj88g7fJ51+LDsxHoKSUlzRacMxzN8V2Pt3lFvj4r4WgYIWVjD3T8Zdylat/n4Q0YQ6mteHS+vu9TiI6QGm8PGQ37PfJoCith64CKc8y4TfaWTC6l0+ug==
+     procedure_id : 4241254574033340971
+     type_code : 12
+     code : |1+
+      // Résumé : Enregistre le classeur en cours
+      // Syntaxe :
+      // Enregistrer ( [<sNomClasseur>])
+      //
+      // Paramètres :
+      // 	sNomClasseur : Nom désiré pour le classeur (facultatif)
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Enregistrer(sNomClasseur="")
+      
+      // si on n'a pas de document en cours
+      si (:m_sClasseurEnCours~="" et sNomClasseur="") alors
+      	:EnregistrerSous()
+      sinon
+      	quand exception dans
+      		// on sauve le document
+      		si sNomClasseur<>"" alors
+      			// 2ème paramètre xlNormal = -4143 (format Excel classique)
+      			:m_pautExcel>>ActiveWorkbook>>SaveAs(sNomClasseur,-4143)
+      			:m_sClasseurEnCours=sNomClasseur
+      		sinon
+      			// 2ème paramètre xlNormal = -4143 (format Excel classique)
+      			:m_pautExcel>>ActiveWorkbook>>SaveAs(:m_sClasseurEnCours,-4143) 
+      		fin
+      	faire
+      		// Cas où l'utilisateur n'est pas sorti de la saisie en cours
+      		si ChaîneOccurrence(ExceptionInfo(), "80010001")>0 ALORS
+      			info(<§$0009§>)
+      		sinon
+      			:msgerreur(<§$000a§>,ExceptionInfo())
+      		fin
+      		retour
+      	fin
+      fin
+      
+     type : 458752
+   -
+     name : EnregistrerSous
+     internal_properties : IQAAACAAAABXUDe4YYyElNY9k4/tybbJv8kFOpa9WeDS3VRsrPvHiKFU/F9JOGRk3twFb7VGhIHpWNL8nsrRZa//UkMhZEYykYj8I1mRBns/AXOwEsVMyVdef3cLZNkLq6bGBL4dVBcbRKkOmMkoO6+jEmRfyv2RO+onFsql6+ZAaNu4PA==
+     procedure_id : 4241254572588141209
+     type_code : 12
+     code : |1+
+      // Résumé : Enregistrer, avec sélecteur
+      // Syntaxe :
+      // EnregistrerSous ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure EnregistrerSous()
+      
+      sNomClasseur EST UNE CHAINE=""
+      
+      // Sélection ou création d'un fichier Excel
+      sNomClasseur=fSélecteur("","",<§$000b§>,...
+      						<§$000c§>+TAB+"*.XLS","XLS",...
+      						FSelCrée+FSelExiste)
+      
+      // Aucun fichier sélectionné
+      SI sNomClasseur="" ALORS RETOUR
+      
+      // On sauve le document
+      :Enregistrer(sNomClasseur)
+      
+     type : 458752
+   -
+     name : FermerClasseur
+     internal_properties : IQAAACAAAAAA8iN6nqTCOEXvg6icWosZJk3LLU8bY8KxL4WHw/6UhC1iZK71XRsAt2ZdRAoBjO5DXhc3Jn7XG+4wR3DBsXkS/GkWewtW+p4hKgZSRr56avGec1NiEkjdjMjWxbGXE4kBlMi1zTvbgRNF/Kc=
+     procedure_id : 4241254573124225739
+     type_code : 12
+     code : |1+
+      // Résumé : Ferme le document actif
+      // Syntaxe :
+      // FermerClasseur ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure FermerClasseur()
+      
+      // pour éviter que Excel se mette en erreur
+      QUAND EXCEPTION dans
+      	// on ferme le classeur actif
+      	:m_pautExcel>>ActiveWorkbook>>Close(faux)
+      	
+      	// il n'y a plus de classeur en cours
+      	:m_sClasseurEnCours=""
+      faire
+      	:msgerreur(<§$000d§>,ExceptionInfo())
+      	retour
+      FIN
+      
+     type : 458752
+   -
+     name : Format
+     internal_properties : IQAAACAAAAAU3t9W+gAetMFznytwtvWbRKthVVVhLzJTXT0d816+ppP4ziJzr2PgcaTNlnqRhtjRzMGToLikRtsNZDEgQtwvuwzrDE4Dkzmay6/HUZMln4QxMDwdX8lsHakbzhgAvo4FEEwxQY83XT8x6LM=
+     procedure_id : 4241254577578380009
+     type_code : 12
+     code : |1-
+      // Résumé : Permet d'appliquer un format de cellule à une cellule ou un ensemble de cellules
+      // Syntaxe :
+      // Format (<sFormatCellule> [, <sPlage>])
+      //
+      // Paramètres :
+      // 	sFormatCellule : Format à appliquer : NOMBRE, DATE, HEURE, monétaire, POURCENTAGE
+      // 	sPlage : Plage de cellules à sélectionner(facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Format(sFormatCellule, sPlage="")
+      
+      // sélection de la plage de cellule
+      si sPlage<>"" alors
+      	:SelectionnerCellules(sPlage)
+      FIN
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	// il n'y a plus de classeur en cours
+      	:m_sClasseurEnCours=""
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      sFormat est une chaine
+      selon majuscule(sFormatCellule)
+      	cas "NOMBRE"
+      		sFormat = "0,00"
+      	cas "DATE"
+      		sFormat = "j mmmm aaaa"
+      	cas "HEURE"
+      		sFormat = "h:mm:ss"
+      	cas "MONETAIRE"
+      		sFormat = "#,##00 €"
+      	cas "POURCENTAGE"
+      		sFormat = "0,00%"
+      	autre cas 
+      		sFormat = "@"
+      fin
+      
+      quand exception dans
+      	// on met au format voulu
+      	:m_pautExcel>>Selection>>NumberFormat = sFormat
+      FAIRE
+      	:msgerreur(<§$000e§>,ExceptionInfo())
+      	retour
+      FIN
+     type : 458752
+   -
+     name : FusionnerCellules
+     procedure_id : 4241254578143497018
+     type_code : 12
+     code : |1+
+      // Résumé : Fusionne les cellules sélectionnées
+      // Syntaxe :
+      // FusionnerCellules ( [<sPlage>])
+      //
+      // Paramètres :
+      // 	sPlage : Plage de cellules à fusionner (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure FusionnerCellules(sPlage="")
+      
+      si sPlage<>"" alors
+      	// sélection de la plage de cellules
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// Fusionne verticalement ou horizontalement les cellules sélectionnées
+      	:m_pautExcel>>Selection>>Merge()
+      faIRE
+      	:msgerreur(<§$000f§>,ExceptionInfo())
+      	retour
+      FIN
+      
+     type : 458752
+   -
+     name : Graisse
+     procedure_id : 4241254576833891160
+     type_code : 12
+     code : |1+
+      // Résumé : Définit les paramètres de police pour la sélection en cours
+      // Syntaxe :
+      // Graisse ( [<nGras> [, <nItalique> [, <nSouligne>]]])
+      //
+      // Paramètres :
+      // 	nGras : La graisse : "" -> ne fait rien, -1 -> permute d'un état à l'autre, 0 -> met l'état à faux, 1 -> met l'état à vrai
+      // 	nItalique : L'italique : "" -> ne fait rien, -1 -> permute d'un état à l'autre, 0 -> met l'état à faux, 1 -> met l'état à vrai
+      // 	nSouligne : Le souligné : "" -> ne fait rien, -1 -> permute d'un état à l'autre, 0 -> met l'état à faux, 1 -> met l'état à vrai
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Graisse(nGras="", nItalique="", nSouligne="")
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// gras
+      	selon nGras
+      	    cas 1
+      			:m_pautExcel>>Selection>>Font>>Bold = vrai
+      		cas 0
+      			:m_pautExcel>>Selection>>Font>>Bold = faux
+      		cas -1
+      			// on permute
+      			si :m_pautExcel>>Selection>>Font>>Bold = vrai alors
+      				:m_pautExcel>>Selection>>Font>>Bold = faux
+      			sinon
+      				:m_pautExcel>>Selection>>Font>>Bold = vrai
+      			fin			
+      	fin
+      	
+      	// Italique
+      	selon nItalique
+      	    cas 1
+      			:m_pautExcel>>Selection>>Font>>Italic = vrai
+      		cas 0
+      			:m_pautExcel>>Selection>>Font>>Italic = faux
+      		cas -1
+      			// on permute
+      			si :m_pautExcel>>Selection>>Font>>Italic = vrai alors
+      				:m_pautExcel>>Selection>>Font>>Italic = faux
+      			sinon
+      				:m_pautExcel>>Selection>>Font>>Italic = vrai
+      			fin			
+      	fin
+      	
+      	// Soulignement
+      	selon nSouligne
+      	    cas 1
+      			:m_pautExcel>>Selection>>Font>>Underline = 2 // xlUnderlineStyleSingle
+      		cas 0
+      			:m_pautExcel>>Selection>>Font>>Underline = 1 // xlUnderlineStyleNone
+      		cas -1
+      			// on permute
+      			si :m_pautExcel>>Selection>>Font>>Underline = 2 alors
+      				:m_pautExcel>>Selection>>Font>>Underline = 1 // xlUnderlineStyleNone
+      			sinon
+      				:m_pautExcel>>Selection>>Font>>Underline = 2 // xlUnderlineStyleSingle
+      			fin			
+      	fin
+      
+      faire
+      	:msgerreur(<§$0010§>,ExceptionInfo())
+      	retour
+      fin
+     type : 458752
+   -
+     name : HauteurAuto
+     procedure_id : 4241254578727619556
+     type_code : 12
+     code : |1-
+      // Résumé : Ajuste la hauteur de la ligne
+      // Syntaxe :
+      // HauteurAuto ( [<nLigne>])
+      //
+      // Paramètres :
+      // 	nLigne : Ligne à ajuster (facultatif). Si elle n'est pas précisée, c'est la sélection en cours.
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure HauteurAuto(nLigne="")
+      
+      si nLigne<>"" alors
+      	// on sélectionne la ligne passée en paramètre
+      	:SelectionnerCellules(nLigne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0011§>)
+      	retour
+      FIN
+      
+      quand exception dans 
+      	// Redimensionnement automatique de la hauteur des lignes
+      	:m_pautExcel>>Selection>>Rows>>AutoFit()
+      faIRE
+      	:msgerreur(<§$0012§>,exceptioninfo())
+      	retour
+      fIN
+     type : 458752
+   -
+     name : HauteurLigne
+     procedure_id : 4241254578563517452
+     type_code : 12
+     code : |1+
+      // Résumé : Change la hauteur de la ligne
+      // Syntaxe :
+      // HauteurLigne (<nTaille> [, <nLigne>])
+      //
+      // Paramètres :
+      // 	nTaille : Hauteur désirée
+      // 	nLigne : Ligne dont on veut changer la hauteur (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure HauteurLigne(nTaille, nLigne="")
+      
+      
+      si nLigne<>"" alors
+      	:SelectionnerCellules(nLigne)
+      FIN
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// on modifie la hauteur de la ligne passée en paramètre
+      	:m_pautExcel>>Selection>>RowHeight = nTaille
+      faire
+      	:msgerreur(<§$0012§>,ExceptionInfo())
+      	retour
+      fin
+      
+     type : 458752
+   -
+     name : Imprimer
+     internal_properties : IQAAACAAAABiVEHcdL70Gl+aU3a0Qo0TAFeh8X1tt06H+XGZB7LOZtf8njbDE4ssVRBhuv6djljteOH30NTWeAFbZhv2HIYVUfa9xqT9dTsAuVEpNy2XxWpLoqa7MQs+uxf9wK6KGLTi0fKb6yXB57WnXgU=
+     procedure_id : 4241254578227973162
+     type_code : 12
+     code : |1+
+      // Résumé : Imprime le document actif
+      // Syntaxe :
+      // Imprimer ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Imprimer()
+      
+      QUAND EXCEPTION dans
+      	// On appelle la fonction d'impression de Excel
+      	:m_pautExcel>>ActiveWindow>>SelectedSheets>>PrintOut(1)
+      faire
+      	:msgerreur(<§$0013§>,ExceptionInfo())
+      	RETOUR
+      FIN
+     type : 458752
+   -
+     name : InsérerUneColonne
+     procedure_id : 4241254578571643966
+     type_code : 12
+     code : |1+
+      // Résumé : Insérer une colonne
+      // Syntaxe :
+      // InsérerUneColonne ( [<sColonne>])
+      //
+      // Paramètres :
+      // 	sColonne : Colonne à sélectionner avant d'insérer (facultatif). Si elle n'est pas précisée, c'est la colonne déjà sélectionnée.
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure InsérerUneColonne(sColonne="")
+      
+      si sColonne<>"" alors
+      	// Sélection de la colonne
+      	:SelectionnerCellules(sColonne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0014§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// Insertion de la colonne
+      	:m_pautExcel>>Selection>>Insert(-4161) // xlToRight
+      fAIRE
+      	:msgerreur(<§$0015§>,ExceptionInfo())
+      	retour
+      FIN
+     type : 458752
+   -
+     name : InsererUneLigne
+     procedure_id : 4241254577158491228
+     type_code : 12
+     code : |1+
+      // Résumé : Insérer une ligne
+      // Syntaxe :
+      // InsererUneLigne ( [<sLigne>])
+      //
+      // Paramètres :
+      // 	sLigne : Ligne à sélectionner avant d'insérer (facultatif). Si elle n'est pas précisée, c'est la ligne déjà sélectionnée.
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure InsérerUneLigne(sLigne="")
+      
+      
+      si sLigne<>"" alors
+      	// sélection de la ligne
+      	:SelectionnerCellules(sLigne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0011§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// insertion de la ligne
+      	:m_pautExcel>>Selection>>Insert(-4121) // xlDown
+      FAIRE
+      	:msgerreur(<§$0016§>,ExceptionInfo())	
+      	retour
+      FIN
+      
+     type : 458752
+   -
+     name : LargeurAuto
+     procedure_id : 4241254577845701754
+     type_code : 12
+     code : |1+
+      // Résumé : Ajuste la largeur de la colonne
+      // Syntaxe :
+      // LargeurAuto ( [<sColonne>])
+      //
+      // Paramètres :
+      // 	sColonne : Colonne à sélectionner (facultatif). Si elle n'est pas précisée, c'est la colonne déjà sélectionnée.
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure LargeurAuto(sColonne="")
+      
+      si sColonne<>"" alors
+      	// on sélectionne la ligne passée en paramètre
+      	:SelectionnerCellules(sColonne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0014§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// Redimensionnement automatique de la largeur des colonnes
+      	:m_pautExcel>>Selection>>Columns>>AutoFit()
+      FAIRE
+      	:msgerreur(<§$0017§>,exceptioninfo())
+      	retour
+      FIN
+      
+     type : 458752
+   -
+     name : LargeurColonne
+     procedure_id : 4241254577988373666
+     type_code : 12
+     code : |1+
+      // Résumé : Change la largeur de la colonne
+      // Syntaxe :
+      // LargeurColonne (<nLargeur> [, <sColonne>])
+      //
+      // Paramètres :
+      // 	nLargeur : Largeur désirée
+      // 	sColonne : Colonne dont on veut changer la largeur (facultatif). Si elle n'est pas précisée, ce sera la sélection en cours
+      // Valeur de retour :
+      // 	Aucune
+      
+      procédure LargeurColonne(nLargeur, sColonne="")
+      
+      
+      si sColonne<>"" alors
+      	:SelectionnerCellules(sColonne)
+      FIN
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0014§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// on redimensionne la colonne
+      	:m_pautExcel>>Selection>>ColumnWidth = nLargeur
+      faire
+      	:msgerreur(<§$0017§>,exceptioninfo())
+      	retour
+      fin
+     type : 458752
+   -
+     name : MasquerColonne
+     procedure_id : 4241254578051484864
+     type_code : 12
+     code : |1+
+      // Résumé : Masque ou rend visible une colonne
+      // Syntaxe :
+      // MasquerColonne ( [<sColonne> [, <bEtat>]])
+      //
+      // Paramètres :
+      // 	sColonne : Colonne à masquer ou à rendre visible (facultatif). Si elle n'est pas précisée, c'est la sélection en cours.
+      // 	bEtat (valeur par défaut=1) : Etat désiré (masquer ou rendre visible) : Vrai pour masquer, Faux pour rendre visible
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure MasquerColonne(sColonne="", bEtat=vrai)
+      
+      si sColonne<>"" alors
+      	// on sélectionne la colonne voulue
+      	:SelectionnerCellules(sColonne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0014§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// on change son état
+      	si bEtat alors
+      		:m_pautExcel>>Selection>>EntireColumn>>Hidden = vrai
+      	sinon
+      		:m_pautExcel>>Selection>>EntireColumn>>Hidden = faux
+      	fin
+      faire
+      	:msgerreur(<§$0018§>,ExceptionInfo())
+      	retour
+      fin
+     type : 458752
+   -
+     name : MasquerLigne
+     procedure_id : 4241254577624976626
+     type_code : 12
+     code : |1+
+      // Résumé : Masque ou rend visible une ligne
+      // Syntaxe :
+      // MasquerLigne ( [<sLigne> [, <bEtat>]])
+      //
+      // Paramètres :
+      // 	sLigne : Ligne à masquer ou à rendre visible (facultatif). Si elle n'est pas précisée, c'est la sélection en cours.
+      // 	bEtat (valeur par défaut=1) :  Etat désiré (masquer ou rendre visible) : Vrai pour masquer, Faux pour rendre visible
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure MasquerLigne(sLigne="", bEtat=vrai)
+      
+      
+      si sLigne<>"" alors
+      	// on sélectionne la colonne voulue
+      	:SelectionnerCellules(sLigne)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0011§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// on change son état
+      	si bEtat alors
+      		:m_pautExcel>>Selection>>EntireRow>>Hidden = vrai
+      	sinon
+      		:m_pautExcel>>Selection>>EntireRow>>Hidden = faux
+      	fin
+      faire
+      	:msgerreur(<§$0019§>,exceptioninfo())
+      	retour
+      fin
+     type : 458752
+   -
+     name : NouveauDoc
+     procedure_id : 4241254578629512534
+     type_code : 12
+     code : |1+
+      // Résumé : Crée un nouveau document
+      // Syntaxe :
+      //NouveauDoc ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure NouveauDoc()
+      
+      quand exception dans
+      	//Ajouter un classeur
+      	:m_pautExcel>>Workbooks>>Add()
+      FAIRE
+      	:msgerreur(<§$001a§>,exceptioninfo())
+      	return
+      FIN
+      
+      // il n'y a pas de classeur en cours
+      :m_sClasseurEnCours=:m_pautExcel>>ActiveWorkbook>>Name
+     type : 458752
+   -
+     name : nTypeGraphe
+     internal_properties : IQAAACAAAADSpJHsBK7ECk+E19rI9kWbJAtxZZVBv7LDvf19oy7e9sOIDiID/6OQUZSdJtox1jiRjFFjIFg8jhPlXCm4KoRXUzTjJGbr66EyY4c/ybsNhxy5yPR1RwEU9aFzphCoBp40x+Kr2zXR94X3LnU=
+     procedure_id : 4241254578735877482
+     type_code : 12
+     code : |1+
+      // Résumé : Renvoie la constante correspondant au type de graphe désiré
+      // Syntaxe :
+      // [ <Résultat> = ] nTypeGraphe (<sType>)
+      //
+      // Paramètres :
+      // 	sType : type de graphe dont on veut la constante
+      // Valeur de retour :
+      // 	entier : Constante Excel correspondant à un type de graphe
+      
+      Procédure nTypeGraphe(sType)
+      
+      
+      nConstGraphe est un entier
+      
+      selon sType
+      	cas "HISTO"
+      		nConstGraphe = 51 // xlColumnClustered		
+      	cas "COURBE"
+      		nConstGraphe = 65 // xlLineMarkers
+      	CAS "SECTEUR"
+      		nConstGraphe = 5 // xlPie
+      fin
+      
+      renvoyer nConstGraphe
+      
+     type : 458752
+   -
+     name : nVersionOffice
+     internal_properties : IQAAACAAAACLxqsbE6wwEy80G0EUx7w6xP4dl6NS8wxoF+fLln8xOZSUKuJ6zlbpWmJBfDWmOMV6zDibIXzNLqbI3DE8SbI9WJydgKOlDo+HMscVbosigki01pZBCp9fa0W622RR/OypNga5QmX8WWqhWaS9dXNcQs7x+Ztz4UQr5n4=
+     procedure_id : 4241254577499999634
+     type_code : 12
+     code : |1+
+      // Résumé : Teste la présence d'un logiciel Office (Word, Excel ...),  et recherche sa version la plus récente
+      // Syntaxe :
+      // [ <Résultat> = ] nVersionOffice (<sProgramme>)
+      //
+      // Paramètres :
+      // 	sProgramme : <indiquez ici le rôle de sProgramme>
+      // Valeur de retour :
+      // 	entier : 0 si le logiciel n'est pas trouvé, son numéro de version s'il est trouvé
+      
+      Procédure nVersionOffice(sProgramme)
+      
+      sCle, sSousCle SONT DES CHAINES
+      nVersion EST UN entier = 0
+      
+      // on teste la présence d'Office
+      sCle = RegistrePremièreSousClé("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\")
+      
+      // si Office n'est pas présent sur la machine, Word ne peut pas être présent
+      SI sCle~="" ALORS RENVOYER 0
+      
+      // si Office est présent sur la machine, on teste la présence du programme
+      TANTQUE sCle<>""
+      	// Première sous clé du programme
+      	sSousCle = RegistrePremièreSousClé(sCle+"\"+sProgramme+"\")
+      	// si le programme est trouvé, on récupère sa version
+      	SI sSousCle<>"" ALORS
+      		// on ne conserve que la version la plus récente
+      		nVersion = Max(val(sCle.ExtractString(1,"\",DepuisFin)),nVersion)		
+      	FIN
+      	// Clé suivante
+      	sCle = RegistreCléSuivante(sCle)
+      FIN
+      
+      RENVOYER nVersion
+      
+     type : 458752
+   -
+     name : OuvrirClasseur
+     internal_properties : IQAAACAAAAAVmounKGZWfST1L9NlPNJS7YxTmHZZX0IwZNDxgVKe+IegWFtgBPs7k+vV60lPHUfFh2MamvjYfsM40ugZrbXElZ+wp+3J0DjvBM38q0KyyqjtJxLSw04eNng9qmlKK2QFkxi6cxsLoXBFRVNUE27Jnrn7yWVQIvx7BFRG/xcr/3l/NM57apw4dBrTKa4Z
+     procedure_id : 4241254578823106039
+     type_code : 12
+     code : |1+
+      // Résumé : Ouvre un classeur Excel
+      // Syntaxe :
+      // OuvrirClasseur ( [<sClasseur>])
+      //
+      // Paramètres :
+      // 	sClasseur : Classeur à ouvrir (facultatif). S'il n'est pas précisé, un sélecteur s'ouvre
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure OuvrirClasseur(sClasseur="")
+      
+      si sClasseur="" alors
+      	// Sélection ou création d'un fichier Word
+      	sClasseur=fSélecteur("","",<§$001b§>,...
+      							<§$000c§>+TAB+"*.XLS","XLS",...
+      							FSelouvre)
+      
+      	// Aucun fichier sélectionné
+      	SI sClasseur="" ALORS RETOUR
+      fin
+      
+      quand exception dans
+      	// on ouvre le classeur demandé
+      	:m_pautExcel>>Workbooks>>Open(sClasseur)
+      FAIRE
+      	:msgerreur(<§$001c§>,exceptioninfo())
+      	retour
+      FIN
+      
+      // ce document devient le document en cours
+      :m_sClasseurEnCours = sClasseur
+      
+     type : 458752
+   -
+     name : Police
+     procedure_id : 4241254577010839091
+     type_code : 12
+     code : |1+
+      // Résumé : Modifie la police
+      // Syntaxe :
+      //Police ( [<sPlage> [, <sPolice> [, <nTaille> [, <bGras> [, <bItalique> [, <bSouligne> [, <sCouleurTexte> [, <sCouleurFond>]]]]]]]])
+      //
+      // Paramètres :
+      //	sPlage (valeur par défaut="") : plage de cellules dont on veut modifier la police (facultatif). Si elle n'es pas précisée, c'est la sélection courante
+      //	sPolice (valeur par défaut="") : Police désirée (facultatif)
+      //	nTaille (valeur par défaut=0) : Taille de police désirée (facultatif)
+      //	bGras (valeur par défaut="") : Définit la graisse de la police (facultatif)
+      //	bItalique (valeur par défaut="") : Définit l'italique de la police (facultatif)
+      //	bSouligne (valeur par défaut="") : Définit le souligné de la police (facultatif)
+      //	sCouleurTexte (valeur par défaut=0) : Couleur du texte (facultatif)
+      //	sCouleurFond (valeur par défaut="") : Couleur de fond (facultatif)
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure Police(sPlage="", sPolice="", nTaille=0 ,bGras="", bItalique="", bSouligne="", nCouleurTexte=-1, nCouleurFond=-1)
+      
+      
+      si sPlage<>"" alors
+      	// on sélectionne la plage de cellules désirée
+      	:SelectionnerCellules(sPlage)
+      fin
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0004§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// Police désirée
+      	si sPolice<>"" alors
+      		:m_pautExcel>>Selection>>Font>>Name = sPolice
+      	fin
+      	
+      	// Taille de la police désirée
+      	si nTaille>0 alors
+      		:m_pautExcel>>Selection>>Font>>Size = nTaille
+      	fin
+      faire
+      	:msgerreur(<§$001d§>,exceptioninfo())
+      	retour
+      fin
+      
+      // graisse
+      :Graisse(bGras, bItalique, bSouligne)
+      
+      
+      
+      // couleurs de fond et de texte
+      :Couleur(nCouleurTexte, nCouleurFond, sPlage)
+      
+     type : 458752
+   -
+     name : Quitter
+     internal_properties : IQAAACAAAADNAmOPcN66X36V3/81pl3+JtTPpQJdHkdO9eLg0Eii5YePjpWiPtHbobLuK1l3Fb/ND4PaCngQLnOAWoBBTcWkxV84X1VRcMyDuAmQ/y5OVtSJG3ZWH5riutyZvk1GVwCh7zxzyfkXcTzh3TurWlrLrEYJITwhPkem5z7kYSKY+WUbhD77NHgQHHK7AUZx
+     procedure_id : 4241254577007431299
+     type_code : 12
+     code : |1+
+      // Résumé : Quitte Excel
+      // Syntaxe :
+      // Quitter ()
+      //
+      // Paramètres :
+      //	Aucun
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure quitter()
+      
+      // pour éviter que Excel se mette en erreur
+      QUAND EXCEPTION dans
+      	// on quitte Excel
+      	:m_pautExcel>>Quit()
+      faire
+      	:msgerreur(<§$001e§>,exceptioninfo())
+      	retour
+      FIN
+     type : 458752
+   -
+     name : RenommerFeuille
+     internal_properties : IQAAACAAAACJ90VHsAZvlT0OVtzHcgrkJUMIYDSlsU7U7U5MNDgTwodfsKpx2tMIlxyxM0DVviAPXZhjp2sXjnKunNNlzjdADOgPHskfhAcPbuWnGImOKms/jpCSSdAo0P6vausMzxH0Ios9qL/CQzTQeA==
+     procedure_id : 4241254578434739863
+     type_code : 12
+     code : |1+
+      // Résumé : Renomme une feuille Excel
+      // Syntaxe :
+      // RenommerFeuille (<sNouveauNom> [, <sAncienNom>])
+      //
+      // Paramètres :
+      // 	sNouveauNom : Nouveau nom de la feuille
+      // 	sAncienNom : Ancien nom de la feuille (facultatif -> feuille en cours)
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure RenommerFeuille(sNouveauNom, sAncienNom="")
+      
+      quand exception dans
+      	si sAncienNom<>"" alors
+      		// Renomme la feuille de calcul <sAncienNom> en <sNouveauNom>
+      		:m_pautExcel>>Sheets(sAncienNom)>>Name=sNouveauNom
+      	sinon
+      		// Renomme la feuille de calcul active en <sNouveauNom>
+      		:m_pautExcel>>ActiveSheet>>Name=sNouveauNom
+      	fin
+      FAIRE
+      	:msgerreur(<§$001f§>,exceptioninfo())	
+      	retour
+      FIN
+     type : 458752
+   -
+     name : SelectionnerCellules
+     procedure_id : 4241254577031024319
+     type_code : 12
+     code : |1-
+      // Résumé : Sélectionne une cellule ou une plage de cellules
+      // Syntaxe :
+      // SelectionnerCellules (<sCellules>)
+      //
+      // Paramètres :
+      // 	sCellules : Plage de cellules à sélectionner
+      // ex: A1 pour une seule cellule
+      // ex: A1:B2  pour une plage de cellules
+      // ex: A pour une colonne
+      // ex: A:C pour une plage de colonnes
+      // ex: 2 pour une ligne
+      // ex: 2:5 pour une plage de lignes
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure SelectionnerCellules(sCellules)
+      
+      sCellule, sLigne1, sLigne2, sColonne1, sColonne2, sCh sont des chaines
+      i est un entier
+      
+      sPlage  est une chaine = sCellules
+      
+      // si on reçoit A1, on le formate en A1:A1
+      si sPlage.Position(":")=0 alors
+      	sPlage = sPlage+":"+sPlage
+      FIN
+      
+      // première cellule
+      sCellule = sPlage.ExtractString(1,":")
+      pour i=1 _à_ sCellule.Length()
+      	sCh = sCellule[[i]] 
+      	si numeriqueverschaine(val(sCh))~=sCh alors
+      		sLigne1 += sCh
+      	sinon
+      		sColonne1 += sCh
+      	fin
+      FIN
+      
+      // deuxième cellule
+      sCellule = sPlage.ExtractString(2,":")
+      pour i=1 _à_ sCellule.Length()
+      	sCh = sCellule[[i]] 
+      	si numeriqueverschaine(val(sCh))~=sCh alors
+      		sLigne2 += sCh
+      	sinon         
+      		sColonne2 += sCh
+      	fin
+      FIN
+      
+      // Sélection de la plage
+      QUAND EXCEPTION dans
+      	// si c'est une plage de lignes
+      	si (sColonne1~="" et sColonne2~="") alors
+      	    :m_pautExcel>>Rows(sLigne1+":"+sLigne2)>>Select()
+      		retour
+      	FIN
+      	
+      	// si c'est une plage de colonnes
+      	si (sLigne1~="" et sLigne2~="") alors
+      		:m_pautExcel>>Columns(sColonne1+":"+sColonne2)>>Select()
+      		retour
+      	FIN
+      	
+      	// si c'est une plage de cellules
+      	si (sLigne1<>"" et sLigne2<>"" et sColonne1<>"" et sColonne2<>"") alors
+      		:m_pautExcel>>Range(sColonne1+sLigne1+":"+sColonne2+sLigne2)>>Select()
+      	sinon
+      		info(<§$0020§>)	
+      	fin
+      
+      faire
+      	:msgerreur(<§$0021§>,exceptionInfo())
+      	RETOUR
+      fin
+     type : 458752
+   -
+     name : SelectionnerFeuille
+     internal_properties : IQAAACAAAACJ90VHsAZvlT0OllxHcopkpcOI4DQlMc5UbU5MNLgTwodfsKrx2tMIlxwxs8DVPqCP3RjjpyvXTjLuXBMlDneAzKhPXonfRMfPrqXn2MnOaiv/ztBSCZDokD5vqqtMD1H0Ios9qL/CQzTQeA==
+     procedure_id : 4241254582357987257
+     type_code : 12
+     code : |1+
+      // Résumé : Sélectionne une feuille Excel
+      // Syntaxe :
+      // SelectionnerFeuille (<sFeuille>)
+      //
+      // Paramètres :
+      // 	sFeuille : Nom de la feuille à sélectionner
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure SelectionnerFeuille(sFeuille)
+      
+      quand exception dans
+      	//on sélectionne la feuille demandée
+      	:m_pautExcel>>Sheets(sFeuille)>>Select()
+      fAIRE
+      	:msgerreur(<§$0022§>,exceptioninfo())
+      	retour
+      FIN
+     type : 458752
+   -
+     name : sLireValeur
+     procedure_id : 4241254582095974349
+     type_code : 12
+     code : |1+
+      // Résumé : Renvoie le contenu de la cellule 
+      // Syntaxe :
+      // [ <Résultat> = ] sLireValeur (<sCellule>)
+      //
+      // Paramètres :
+      // 	sCellule : Cellule dont on veut lire le contenu
+      // Valeur de retour :
+      // 	Type indéterminé : Contenu de la cellule
+      
+      Procédure sLireValeur(sCellule)
+      
+      
+      quand exception dans
+      	renvoyer :m_pautExcel>>Range(sCellule)>>Value
+      faire
+      	:msgerreur(<§$0023§>,ExceptionInfo())
+      	renvoyer ""
+      FIN
+      
+     type : 458752
+   -
+     name : SupprimerFeuille
+     internal_properties : IQAAACAAAABpF6WnEKYPdR3uxnzHEsrkRYPIoFRFkU5UzU5s9JgTwuffcCrRejOIFzxxk4B1fqDvXZhjh/vHvsJ+zINV/scwvHj/DtnvNDcfvpUXiDkeGpvPfgAimUAYYA6fGts8H8FUgmvdCB8iI9Qw2A==
+     procedure_id : 4241254582679506923
+     type_code : 12
+     code : |1+
+      // Résumé : Supprime une feuille Excel
+      // Syntaxe :
+      // SupprimerFeuille ( [<sNomFeuille>])
+      //
+      // Paramètres :
+      // 	sNomFeuille : Nom de la feuille à supprimer (facultatif-> feuille en cours)
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure SupprimerFeuille(sNomFeuille="")
+      
+      // On sélectionne la feuille désirée
+      si sNomFeuille<>"" alors
+      	:SelectionnerFeuille(sNomFeuille)
+      FIN
+      
+      quand exception dans
+      	// Suppression de la feuille en cours du classeur
+      	:m_pautExcel>>ActiveWindow>>SelectedSheets>>Delete()
+      faire
+      	:msgerreur(<§$0024§>,ExceptionInfo())
+      	retour
+      fin
+      
+     type : 458752
+   -
+     name : TrierColonne
+     internal_properties : IQAAACAAAADkzs9G6hAORJFD7xMIlhW75AsBtZUhz/JT3V29U34eRnOYLsLzr8NgcSTtNhqx5rixLGHz4Dg09otdNAGQ8qw/S/y73J7z46kK27+XgUP17xShAMytD9lcjTmrHshwzob1YBzhkX8nTS8h2IM=
+     procedure_id : 4241254589924251332
+     type_code : 12
+     code : |1+
+      // Résumé : Trie une colonne
+      // Syntaxe :
+      // TrierColonne ( [<sColonne> [, <sOrdre>]])
+      //
+      // Paramètres :
+      // 	sColonne : Nom de la colonne à trier ex : B
+      // 	sOrdre (valeur par défaut="ASC") : Ordre de tri : ASC ou DESC
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure TrierColonne(sColonne="", sOrdre="ASC")
+      
+      // on sélectionne la colonne
+      si sColonne<>"" alors
+      	:SelectionnerCellules(sColonne)
+      fin
+      
+      // constante de Excel pour ordre
+      nOrdre est un entier
+      si sOrdre~="DESC" alors
+      	nOrdre=2
+      sinon
+      	nOrdre=1
+      FIN
+      
+      // on vérifie la sélection
+      quand exception dans
+      	:m_pautExcel>>Selection
+      FAIRE
+      	info(<§$0014§>)
+      	retour
+      FIN
+      
+      quand exception dans
+      	// tri
+      	:m_pautExcel>>Selection>>Sort(:m_pautExcel>>Selection, nOrdre)
+      FAIRE
+      	:msgerreur(<§$0025§>,exceptioninfo())
+      	retour	
+      FIN
+      
+     type : 458752
+   -
+     name : EstVisible
+     internal_properties : IQAAACAAAAB5tXUQ3syA8htijHsZqE0SsweQSL5oHKY2eqVya0WmieV/kDeWhitOBSG8xTqAziJKiYeomM9FrRhxrdyOloiA7EfUeHVFFAebLdfETNmyD4BROUXFKjp9FKEl7IwvV0OfMchaFrARhvL8t2OYg8r22vg9kCnWGjAOqlDgBNVwBs3XanFlY16wubWiIlY=
+     procedure_id : 4241254590129313536
+     type_code : 12
+     code : |1-
+      // Résumé : Définit l'état visible ou invisible de Excel 
+      // Syntaxe :
+      //EstVisible ( [<bEtat>])
+      //
+      // Paramètres :
+      //	bEtat (valeur par défaut=1) : Vrai : il sera visible, faux, il sera invisible
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure EstVisible(bEtat=Vrai)
+      
+      quand exception dans
+      	si bEtat alors
+      		// Excel est visible
+      		:m_pautExcel>>visible=vrai
+      	sinon
+      		// Excel n'est pas visible
+      		:m_pautExcel>>visible=faux
+      	fin
+      FAIRE
+      	:msgerreur(<§$0026§>,exceptioninfo())	
+      	retour
+      FIN
+     type : 458752
+   -
+     name : MsgErreur
+     procedure_id : 1749265485976300792
+     type_code : 12
+     code : |1+
+      // Résumé : Gestion des erreurs
+      // Syntaxe :
+      // MsgErreur ([...])
+      //
+      // Paramètres :
+      // 	<*> : Les lignes d'erreur
+      // Valeur de retour :
+      // 	Aucune
+      
+      Procédure msgerreur(*)
+      
+      si EnModeTest() alors
+      	WL.erreur(MesParamètres)
+      FIN
+     type : 458752
+   -
+     name : ListObjectAdd
+     procedure_id : 1868002171780201419
+     type_code : 12
+     type : 458752
+   -
+     name : ListObjectAdd
+     procedure_id : 1868002171780201419
+     type_code : 12
+     code : |1-
+      Procédure ListObjectAdd(sNomTableau="", sFromRange="A1", sMoveTo="")
+      pautVNewLo is object OLE dynamic
+      
+      if sNomTableau="" then
+      	pautVNewLo=:m_pautExcel>>ActiveSheet>>ListObjects>>Add(1, :m_pautExcel>>range(sFromRange)>>CurrentRegion)
+      else
+      	pautVNewLo=:m_pautExcel>>ActiveSheet>>ListObjects>>Add(1, :m_pautExcel>>range(sFromRange)>>CurrentRegion)
+      	pautVNewLo>>Name=sNomTableau
+      	if sMoveTo<>"" then
+      		:m_pautExcel>>ActiveSheet>>ListObjects(sNomTableau)>>Range>>Cut(:m_pautExcel>>ActiveSheet>>Range(sMoveTo))
+      	end
+      end
+      :m_pautListObject=pautVNewLo
+     type : 458753
+   -
+     name : ListObjectColumnAdd
+     procedure_id : 1916685136463692595
+     type_code : 12
+     code : |1-
+      Procédure ListObjectColumnAdd(sNameCol is string="", bOnlyRename is boolean=false)
+      pautVNewCOll is object ole dynamic
+      
+      if bOnlyRename then
+      	m_pautListObject>>ListColumns(1)>>Name=sNameCol
+      else
+      	pautVNewCOll=:m_pautListObject>>ListColumns>>Add()
+      	pautVNewCOll>>Name=sNameCol
+      END
+      
+      :m_pautListObjectColumn=pautVNewCOll
+     type : 458752
+   -
+     name : EcrireFormuleXY
+     procedure_id : 1916707070864224753
+     type_code : 12
+     code : |1-
+      Procédure EcrireFormuleXY(nLigne is int, nColonne is int, sValeur)
+      
+      
+      when exception in
+      	:m_pautExcel>>Cells(nLigne,nColonne)>>Formula = sValeur
+      do
+      	:MsgErreur(<§$0008§>,ExceptionInfo())
+      	return
+      end
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+resources :
+ string_res :
+  identifier : 0x3be2b4383c30ba0a
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+  strings :
+   -
+     text :
+      fr-FR : "Excel n'a pas été installé sur cette machine, vous ne pouvez pas utiliser cette classe !"
+     index : 0
+   -
+     text :
+      fr-FR : "Pour utiliser cette classe, vous devez avoir Excel 97 ou supérieur !"
+     index : 1
+   -
+     text :
+      fr-FR : Impossible d'ajouter une feuille au classeur.
+     index : 2
+   -
+     text :
+      fr-FR : Impossible d'ajouter le graphe.
+     index : 3
+   -
+     text :
+      fr-FR : Vous devez d'abord sélectionner une cellule.
+     index : 4
+   -
+     text :
+      fr-FR : Impossible d'appliquer l'alignement.
+     index : 5
+   -
+     text :
+      fr-FR : Impossible de modifier la couleur.
+     index : 6
+   -
+     text :
+      fr-FR : Impossible de déplacer la feuille.
+     index : 7
+   -
+     text :
+      fr-FR : Impossible d'appliquer le format.
+     index : 8
+   -
+     text :
+      fr-FR : Valider d'abord la saisie en cours avant d'enregistrer votre classeur.
+     index : 9
+   -
+     text :
+      fr-FR : Impossible de sauver le classeur.
+     index : 10
+   -
+     text :
+      fr-FR : Enregistrer sous...
+     index : 11
+   -
+     text :
+      fr-FR : Document Excel (*.XLS)
+     index : 12
+   -
+     text :
+      fr-FR : Impossible de fermer le classeur.
+     index : 13
+   -
+     text :
+      fr-FR : Impossible de modifier le format le format.
+     index : 14
+   -
+     text :
+      fr-FR : Impossible de fusionner les cellules.
+     index : 15
+   -
+     text :
+      fr-FR : Impossible d'appliquer le style.
+     index : 16
+   -
+     text :
+      fr-FR : Vous devez d'abord sélectionner une ligne.
+     index : 17
+   -
+     text :
+      fr-FR : Impossible de modifier la hauteur.
+     index : 18
+   -
+     text :
+      fr-FR : Impossible d'imprimer le classeur.
+     index : 19
+   -
+     text :
+      fr-FR : Vous devez d'abord sélectionner une colonne.
+     index : 20
+   -
+     text :
+      fr-FR : Impossible d'insérer une colonne.
+     index : 21
+   -
+     text :
+      fr-FR : Impossible d'insérer une ligne.
+     index : 22
+   -
+     text :
+      fr-FR : Impossible de modifier la largeur.
+     index : 23
+   -
+     text :
+      fr-FR : Impossible de masquer la colonne.
+     index : 24
+   -
+     text :
+      fr-FR : Impossible de masquer la ligne.
+     index : 25
+   -
+     text :
+      fr-FR : Impossible d'ajouter un classeur.
+     index : 26
+   -
+     text :
+      fr-FR : Sélectionnez un document...
+     index : 27
+   -
+     text :
+      fr-FR : Impossible d'ouvrir le classeur.
+     index : 28
+   -
+     text :
+      fr-FR : Impossible de modifier la police.
+     index : 29
+   -
+     text :
+      fr-FR : Impossible de fermer l'application.
+     index : 30
+   -
+     text :
+      fr-FR : Impossible de renommer la feuille.
+     index : 31
+   -
+     text :
+      fr-FR : La plage précisée est incorrecte.
+     index : 32
+   -
+     text :
+      fr-FR : Impossible de sélectionner la plage.
+     index : 33
+   -
+     text :
+      fr-FR : Impossible de sélectionner la feuille.
+     index : 34
+   -
+     text :
+      fr-FR : Impossible de lire la valeur.
+     index : 35
+   -
+     text :
+      fr-FR : Impossible de supprimer la feuille.
+     index : 36
+   -
+     text :
+      fr-FR : Impossible de trier la colonne.
+     index : 37
+   -
+     text :
+      fr-FR : Impossible de rendre l'application (in)visible.
+     index : 38
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

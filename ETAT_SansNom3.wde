@@ -1,0 +1,127 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : ETAT_SansNom3
+ major_version : 31
+ minor_version : 0
+ type : 3
+ description : ""
+ subtype : 0
+report :
+ identifier : 0x5d6ac286022cbd3c
+ internal_properties : IQAAACAAAADz01ERxi43uZOc8k5Cu+sgWIQX5GZj5aFkc2LGoecbRrTv6hUPsRgqAaL/OtZeet8leiB/olbn9J1h18T4bUV7CEpZtu907gGDxyL+n0ei2XpYw42n9OQkaYpa9DlvAT/pELzJyH9g/BcxP+YTBRhIO/9u7LRncuY62qNkQ+ldklTtcwY5/p68k8u2scVu09AQTxpBaQc+FnlwPYb23jiy9UXrU5+GVRR7wAvRZyAVWsflpu1kF9X8dgkq2/w762pEot8yZDC3EwQjhzVjdtVT0KNMmHFZeo02iOvq9+TP2Zlv3rCe9zorsq1biOYJbf08oKlIPY8YZeKqxEsYdOcPY/sXnL4s9Lmx//cN2abQHDZpX9XwRqPdSswR6fjttOZh9SRS59GFKV6B98neaSdAV+OwRx2CaL/MCnjuEhLKR4WL40Fa3juksP5XV0rWb0gUa6ihnkNgXyQ7g7Xc1wBkEH/KplWJBRIhAX0bUJlJ6lRuUnjGLjTv3ytdYgNCpWHjLUHPq5AKKq2G5t12tt7ScsXqo3ATAG4YF/0Qbl6PbW9G1SXiJvskofupZHSbwUaZUvQCTLK+tbdyypyu33TpRC91DKPlidrpFil9nqNz+m3JJcg2NeeRDSgTIC0PEOhcIU1wGaUDftRKVBlvpZKdR8dKlsUytw8qM+7BXWqKvmUHNg8zTxlAHEUjgNihPmmeIEtr+gi9Y404bVuhZxdKuDA79MP571BJL/T3rGCNg7FsEOCnIFbLawfghyeHcBGwspokX1UHpYcUi8hxDsN2gkHIw1sMkU8XhfrDL1EnxvR3RPcwhgPztGzNd0LR7Nv2+f39HICFKnVipq37wUWAwRtvWT7aKlrtVpRzwc8luWz8F4VoK7irMNJq
+ languages :
+  - fr-FR
+ blocks :
+  -
+    name : DEBUT_DOCUMENT
+    identifier : 0x5d6ac3060275b265
+    internal_properties : IQAAACAAAACMR+fT4+zsIYTJxVdSpJlEUufUuRFFNy9UPZDq8WK3wTRuU0jZMKtPsklg25o6ENhnK7ZK2eOzQEGoOWWKGPIn+wG8PowjqilYT9PAdmlzJjErsmCMVHSTc56g5Itc/u6XcxcfgJipEr/Ymh3prM7m6q28BNExoysFKWiWWmzZ3us/4tXhJGfZ4V3F3/mqJHcVlI/Rg/9QYETFJIp9vifTSd+xeM6SPZPLwF4vyqLmr9PsNR+bXzak9wf6MYaMialo4Q92xK/fwy4ex/DN4IFNiRU+/4/zoUWwDNztFQ==
+    controls :
+     -
+       name : CHAMP58
+       identifier : 0x5d6ac3060276b265
+       internal_properties : IQAAACAAAAAA4E+62y6TgPESiqXOWwwFehUFCdFkjOHbM2vkKdXYWBaZjH8HND6plyhJtRNlpxTS/NOWlnz9s8P6Y+Jx7YGdTet3Y5qwcqpqog7CiCmVTPniHMHAMUNBIOyUIZhzBLwApPMfsC0gCHDnTtFDz9RG7/z1cQJPfES61sC5xeG4O5pUFUhrDfrDKDzOTu4Onz6XaFn1RhRrnLvy43rzr2sbIhKMygkdRLBy4EzzO3axZKwltKEOpHcWMGLDMStc+yezZ0FMABZi8rmai07x7LysY9/8IZoNQ8xiad9W0SKTS/4u6w0buV4NmAPe6L+rlSSlvQxJeqT4qACWIN/V9wXFcoCAp+YSHGRPf0bYVDQVQPskeLNQC2MSgOCk94y7Ne13n1tDOylG+qSs47d9gw1zrwwvjxRWOsBBZpNrpRCzrigBXy/j1xlEWvyEMGhzp1YgGV3RbDpuj1VJzDrAmuQrlZE6HYsIWhpTPrDoB8rWXMdNeCxmXJs=
+       properties :
+        x : 368.28
+        width : 31.72
+        height : 6.76
+       code_elements :
+        type_code : 29
+        p_codes : []
+     -
+       name : TITREDOC
+       identifier : 0x5d6ac3060278b265
+       internal_properties : IQAAACAAAACmz1de8AIKbiMwsqTdgQQ1noEEvVpVilQW9v0Gxom1tmYM3WCmkvxhCp20zuSoOixnzq8bLRY0ePiPGe59BAqZIy/FZ9qpOr7FjLxK2FI17Hbb7fz2cj1C3jVEecajMyJNUtMepIJ/4N3x4XFjsjvrB3YwJEVI9eH8tphtuxGfps+1S0hnQJPgN+j4fwkKCqmpaec20MchwKNkRQuijG2IEaEKvkvLS4oTn+89L+fmPYBwhvxv6gnAupqOnYYCjtXU2tZgDMROTW7Hl4lA/zAvk2HEdvEWlCxTWYBsbMK1vViqF7yZekCKFXYz0N7xfiXrJyaRhGTjQn9iBo4IOxG7gYbZ2bEG6+1Tlcf7L1YjGJtXw8xPQ6j27UbutsoyE8NjwIkMW8Xi1y1gao0BMG3ojkuGQ9q/5yQcvTMdKM3J+jMrlqQJ0XjqFtKHly2tFAgieGYOv7vZVuOjL4XspzyVyXtvANLIHOaNpvxJaVLz9+E4Ht7hxuCegiQ3UKUu+vN7NHXHn0rWVKIvhO6aVdKViUmF
+       properties :
+        x : 191.
+        y : 1.78
+        width : 18.
+        height : 9.822
+       code_elements :
+        type_code : 29
+        p_codes : []
+     -
+       name : IMG_Logo
+       identifier : 0x5d6ac306027ab265
+       internal_properties : IQAAACAAAAByAW2MONMJMZHsjaJa4XgaFXjO0BZEgBfJeWzLUKm76izaxFnSHnofjX9C4uEg6mbuv6Meb8zSoSMtqBNmmgPPpqtdD3CmI0BvmKKU1O7EmH1LlstKqKuV+XKONBHO5h0vhUMsD3BQsukRFnV6GKA6DeXweBrIWf6BCpUHdwOQjJfTHonjqbPFp5E26D4eH/XH7OfYsaShcu5GpGQzThBoheDkh/1Vf9g9tbAm0baqkbQI44NfCWKMRD2786ZdjrAQrbMyHBngmytERXkY9wLHv0HFS1jBlanDdossAtkQy8QqpIhFxh/QB+Fc5T0pCbEtS+xeiori83MjVev+HR/bgY8whq1Obj3QfeBFFrkSGcoYbLQk1uWbPimDVU9sMO0ioRYjO60RoNMIpiaiIi2z9P9Xi7fGa0Bc33q/Wc3G1jJoJjlG9LQFGps68jKNdSajwiMLPTHagJCoOUJRQmNyQm5qmjeDqo6m4XI0psnvBJuimmo/MrMzU8qpj/eivThazZPGZVrnb/HD/++yXU4sywFxdnz/LWpoIag4QMVVD1rvSKVSqb+hHcxjZ6x+pBQUtGrah0kGJiRPSqcYraRyMoUaO5trXDg+SZSi1psSzrVujK7UUSI+u27tsLBmbG4mYVuYixQ=
+       properties :
+        width : 34.769
+        height : 20.217
+       code_elements :
+        type_code : 29
+        p_codes : []
+    properties :
+     width : 400.
+     height : 20.217
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : ENTETE
+    identifier : 0x5d6ac3060285b265
+    internal_properties : IQAAACAAAACJfCee4Pfn8myYHP1fhPWG7eKGyKYKkmxoJc3UKh/oH0cGwGfT6I1wEnb4CZ+gXNlcIjlft7Slh/fCWyLXjZSNw+zBtR68ZafLgBpL11En0jKCvKozgZV0ExOvT+VVMbRbC/1yIeTT9FJoH0Qqr6N8B6JM6pA9JBdwYsmYW3PWrBYWfw+mB+RNtWiq74UeaAxWbjHzNE0f1czgRhD42wgLKq9TLlviqst+pnXkU2f1QwB8ngcoeapGNjVgh/9pAGOVZ3U4tSw5QSAze6nEl7wcDQ==
+    properties :
+     y : 20.217
+     width : 400.
+     height : 15.
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : CORPS_PLANNING
+    identifier : 0x5d6ac3060291b265
+    internal_properties : IQAAACAAAACG5HFf70WIyNbWGilEjLAvCFUZDfNAk3K1okgLhukL0U2TbafwBpAsY5BFC9BIWlZIn77eCd2VtUoEtU7MSWZkGS4OZZVpFQQ1Jr4O8TcyMT4kS5cxXjZZ755TrV9sYdfPDRfT1EYqR2L5arfyzQzV5IrIIbU82U1Wy4aoSxr8WleNS51tMbMepMiQBleF9z2S4mXk7apePLfbRDGGhPLIl1826OfE00at0KWJp8CAbw6oQm5hhS3Vn0YA3RPn0Xn96h5fEGrr98p53LYG3NtsIpD5ttUbCHF/rDPPLafZeg==
+    controls :
+     -
+       name : PLN_SansNom
+       identifier : 0x5d6ac28a0231ce43
+       internal_properties : IQAAACAAAAAKIPoATv+PBC/vNrvMJWRhtIOKj1tqSzwSM3HhU8Dcmegw+6SCYobE1yViasxgj9GSmrj6KaUsWss5eYMs9oG5/IyPns8jP77v6tXP+I/JChwLh7sWDYhBJrle8GIdx/WghgrY5RxTpPcT0m4d2G/WEXZ0EpTcsXYZqt7TkCQAuilZgZZUFGZ1Tnz9omEhl4FOon0rznF5pbHj2ki/5m1GkDyfPRoHB9LohUv8+DvMP1SzCH1x0i7YjwQjgfEDPz6QX3btocqtKsx2KdDeQvNHjwdKK0S4WDBBKGMmE3vGGGrQLRoHE6Dd/YJfaEkQbyyUotAG2+0edAtSghUAhJLqDeOIz/ZMRF3RYfzOV3bdPcYpKNK9xZYY4QCTnO8/ZHB8s7Z0sr/G7Wl48feG+bfuf3zgxmTWb4Ylp5ffvbzZ/+y4L1ybAXvJ9Gz318mzD2FU2PtCzSPb7dQ8/l94u/oL7ejWSkzAMgh027p+3mq+aI9PpsH5jAa/7V79GdGPiqpgDJYiiRmn7iMmUMkXn/FeoHJ+wqJo/BqWalAdlg3V7aKP0rTWa63tacPkYKgOsBMboLC6P66M9Ibq9XhZp0KP7TWk1uLaWN70uehUWhcxn3uU6M7d15Wbge3BEMVF82oJ9VyeEAHzpZeb+CkBJOdZ55+ahCsHGxCRfNYcdpzvQxT4ZocPFyrFjVpRa1dkyb+8TYRtv5c62BzZgOBltWvuDeto6ladyLyT5VdOmB4XSxreXETiEWER6StcLI75EMoEJ8aLhK591/1+lblidFkozfC+HLsIO8OFzPWhIznJpZFhF+E2F5G9rRlAG5HzkDTOQ4itYktHGLT+3Dq/+yjeLD64CQFqXyXXejf9QBPYUgiwlAmL9QsMyOSButeJ4dAxRNXN187moiwdmDpfDudSESHJBwZXOv+6WCWA0diyH/Y2nneaMG6m/6p5IiYffcMHEw==
+       properties :
+        width : 400.
+        height : 15.
+       code_elements :
+        type_code : 156
+        p_codes : []
+    properties :
+     y : 35.217
+     width : 400.
+     height : 15.
+    code_elements :
+     type_code : 30
+     p_codes : []
+  -
+    name : BAS_DE_PAGE
+    identifier : 0x5d6ac30602a3b265
+    internal_properties : IQAAACAAAAAW22F0SDaMYLPlLgOmaBj0TOnQLSGDvgko60U4rYfw3si1gngGE60Umzv1nmV7v+FE+kBi7n/28mOAyaRGsIL47/Kcy10LMfl+ha78N2njAfDPXY5oF0sKl6QBTLPmJt9AVMUPoMCaeGALC7WQ+Wnq513zPpwQIx4pvIdHZ0oWln5ERvbj6jwvmOhhA4+fBTHldoz34o6EtGeTxx049S+SBRiJFblqFSkCYrEBMVm0EhsuDtgM0WMevKOJA6unJ1Qf3gjt9uNPpi+DFLU1Vu4Mg8sIBOHq
+    controls :
+     -
+       name : NUMNBPAGES
+       identifier : 0x5d6ac30602a6b265
+       internal_properties : IQAAACAAAAAsWUyQEhpgdx02zMNUaj45ponHVsr5vCkpMhGEuWdgbTPBZ/Ltt6MD1itIva+8Avl4AvWsZU4IBkEAIGM3ARmlLgtW1siqrK9E8G1nqq9YlHQDN0x3E5y4xniklhGt13DE9hG4UxXKpzStNi5UgAcWtkFEdzSwcREBBeNGMrMnUOcg2O0SxAL0lXV6LP10zhCB3foe3cftXRDSeLYmnTvSSmg8V7MrHnHIL5HNqrHU/4hpkXiG7cykY99aYpw6HHTjxjCPkSsBlMkKq8L+1yJk3sU/1hQSxv8Wuxvl/YFb98fGaSc3FipnpYcFgRsGxP/zaxO4ju0qSFqGPBZpmNmEQSe9PtYS7qEmKLrdpiGb1goFkd8AH8ULWHYoGZxcbmzN1CsLK+S8YV/MDssguZEgp5Cz50JLcSx9AD+QLleP9exVeIyPGsrP04UsrSyLwCc+0IhXknfdYAwyD05qCGtNal7NdE/KC3E70p3KjmoBWYmO0ax0bGyiX2bCCYT0bjpSHIKn6jUPzuQ=
+       properties :
+        x : 355.873
+        width : 44.127
+        height : 6.615
+       code_elements :
+        type_code : 29
+        p_codes : []
+    properties :
+     y : 50.217
+     width : 400.
+     height : 15.875
+    code_elements :
+     type_code : 30
+     p_codes : []
+ controls : []
+ code_elements :
+  type_code : 13
+  p_codes : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+resources :
+ string_res :
+  identifier : 0x1d6ac3060343b255
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==

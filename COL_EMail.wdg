@@ -1,0 +1,244 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_EMail
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x1a2c579e05e49e75
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes : []
+  procedures :
+   -
+     name : EnvoyerMail
+     internal_properties : IQAAACAAAAB9+/cS06vEaTP2HJMPZx2QW4x22xHVyr9u94vIzWD7bLRxVTuAb84uYO4JBmSF8vulJeONa7cXRKJLFe1L/6LhuwhRo/CguYpR4oEFyOQGeVvry6EwKeejAIl8+W86Mn4XYJGfl/9s338vKwn8oy6/xA5xJf4m6yxG9Xn2yd9blknhcn2b9SVsfukGvO6+tdNuhosdc/oIpUqvDu/1w1YJckyVetxAOJJSDQc7ViTGXskXIlC9kaEDPOin1f/aQqxFFJgaFG1bXlmRXzDg1RKkCbxuBQ==
+     procedure_id : 1885978701651620989
+     type_code : 15
+     code : |1+
+      procedure EnvoyerMail(LeMail is Email, bWithOutlook is boolean=False, local nMAPIAccount is int=1, local sSendFrom is string="", local bSendDraft is boolean=False, local bDebug is boolean=False, local sSendMethod is string="") : boolean
+      
+      //if bDebug then result true
+      
+      if bWithOutlook then
+      	//	if gNIdSession=0 then
+      	//		gNIdSession = OutlookStartSession("")
+      	//	end
+      	//	if gNIdSession = 0 then
+      	//		erreur(<§@1a2c579a05e291a40000§>,<§@1a2c579a05e291a40000§>,<§@1a2c579a05e291a40001§>)
+      	//		result false
+      	//	end
+      	//	
+      	//	if sSendFrom<>"" then
+      	//		LeMail..Sender			= sSendFrom
+      	//		LeMail..SenderAddress	= sSendFrom
+      	//	end
+      	//	EmailSendMessage(gNIdSession,LeMail)
+      	//else
+      	ST_EMAIL_NEW is Structure
+      		MAILTO	is string
+      		CC		is string
+      		BCC		is string
+      		MESS	is string
+      		Sujet	is string
+      		CONFl	is boolean
+      		CONFd	is boolean
+      	end
+      	
+      	
+      	oOutlook	is object OLE dynamic 
+      	MonMessage	is object Automation dynamic
+      	MonCompte	is object OLE dynamic
+      	
+      	cle_mail	is ST_EMAIL_NEW
+      	
+      	//remplir ici la structure cle_mail
+      	
+      	
+      	cle_mail:MESS	= LeMail.HTML
+      	cle_mail:Sujet	= LeMail.Subject
+      	
+      	
+      	oOutlook		= GetActiveObject("outlook.application")
+      	if oOutlook = Null then	
+      		DDEStart("outlook.exe",DDEIconize,False)
+      		Multitask(-500)
+      		oOutlook = GetActiveObject("outlook.application")
+      	end
+      	
+      	
+      	if oOutlook = Null then	
+      		when exception in 
+      			oOutlook = new object Automation "outlook.application"	
+      		do
+      			Error("Impossible d'envoyer l'email !")
+      			result false
+      		end
+      	end
+      	
+      	MonMessage = oOutlook>>CreateItem(0)
+      	if sSendMethod="" then
+      		if sSendFrom<>"" then
+      			nMAPIAccount=MatchMAPIAccount(oOutlook, sSendFrom)
+      			if nMAPIAccount=0 then
+      				Warning("Aucun compte de messagerie trouvé dans l'Outlook de ce PC avec le mail [%sSendFrom%] dans le nom du compte (Account > DisplayName) avec les comptes " + ListMAPIAccount(oOutlook))
+      				result false
+      			END
+      		else
+      			nMAPIAccount=1
+      		end
+      		MonCompte = oOutlook>>Session>>Accounts>>Item(nMAPIAccount)
+      	end
+      	
+      	
+      	MonMessage>>Subject		= cle_mail:Sujet
+      	MonMessage>>BCC			= cle_mail:BCC
+      	MonMessage>>CC			= cle_mail:CC
+      	//MonMessage>>To = cle_mail:MAILTO
+      	MonMessage>>BodyFormat	= 2
+      	MonMessage>>HTMLBody	= cle_mail:MESS
+      	FOR EACH e of LeMail..Recipient
+      		//MonMessage>>Recipients>>Add(e)
+      		MonMessage>>To= e
+      	end
+      	//MonMessage>>SentOnBehalfOfName = "servicetechnique.sav@habitation-familiale.coop"
+      	//MonMessage = oOutlook>>Session>>Accounts>>Item(1)
+      	if sSendMethod<>"" then
+      		MonMessage>>SentOnBehalfOfName=sSendFrom//cle_mail:CONFd
+      	else
+      		if sSendFrom<>"" then
+      			//MonMessage>>OriginatorDeliveryReportRequested=sSendFrom//cle_mail:CONFd
+      			MonMessage>>SentOnBehalfOfName=sSendFrom//cle_mail:CONFd
+      			//Trace(MonMessage>>SentUsingAccount)		
+      			MonMessage>>SendUsingAccount(MonCompte)//cle_mail:CONFd
+      		END
+      	end
+      	//MonMessage>>ReadReceiptRequested=cle_mail:CONFl
+      	FOR EACH e of LeMail..Attach
+      		if not fFileExist(e..Name) then
+      			warning("Le fichier '" + e..Name + " n'a pas été trouvé. Préparation du mail interrompu")
+      			result false
+      		END
+      		MonMessage>>Attachments>>Add(e..name)
+      	end		
+      	QUAND EXCEPTION DANS
+      		if bSendDraft then
+      			MonMessage>>Save
+      		else
+      			MonMessage>>Send
+      		end
+      	FAIRE
+      		Warning("Erreur lors de l'envoi : " + ErrorInfo(errInfo))		
+      		result false
+      	FIN
+      	
+      	Delete oOutlook
+      	Delete MonMessage	
+      else //SMTP
+      	sSMTPServer		is string	= gclUserParam:m_sSmtp_server
+      	sSMTPUserName	is string	= gclUserParam:m_sSmtp_username
+      	sSMTPPassword	is string	= gclUserParam:m_sSmtp_password
+      	sSMTPPort		is string	= gclUserParam:m_sSmtp_port
+      	sSMTPSecure		is string	= gclUserParam:m_sSmtp_secure
+      	sSMTPSender		is string	= gclUserParam:m_sSmtp_sender
+      	
+      	if sSMTPServer="" or sSMTPUserName="" or sSMTPPassword="" then
+      		warning("Au moins 1 des paramètres SMTP est vide, aller dans Paramètres > Système > Valeur des paramètres")
+      		return false
+      	END
+      	
+      	if sSMTPPort="" then sSMTPPort="25"
+      	
+      	MaSession is emailSMTPSession
+      	MaSession.ServerAddress	= sSMTPServer
+      	MaSession.Password		= sSMTPPassword
+      	MaSession.Name			= sSMTPUserName
+      	MaSession.Port			= sSMTPPort
+      	if LeMail.Sender="" then
+      		if sSMTPSender<>"" then
+      			LeMail.Sender=sSMTPSender
+      		else
+      			LeMail.Sender=sSMTPUserName
+      		END
+      	END
+      	
+      	switch sSMTPSecure
+      		case "SSL"
+      			MaSession.Option=optionSSL
+      		case "TLS"
+      			MaSession.Option=emailOptionSecuredTLS
+      		OTHER CASE
+      			MaSession.Option=emailOptionDefault
+      	END
+      
+      	if not MaSession.StartSession()
+      	//(sSMTPUserName,sSMTPPassword,sSMTPServer,sSMTPPort) then
+      		warning("Ouverture SMTP impossible : ", + ErrorInfo(errInfo))
+      		return false
+      	END
+      	
+      	if MaSession.SendMessage(LeMail) = False then
+      		Error()
+      	end
+      	MaSession.CloseSession()	
+      end
+      
+      result true
+     type : 458752
+   -
+     name : MatchMAPIAccount
+     procedure_id : 2037920574243209769
+     type_code : 15
+     code : |1+
+      Procédure MatchMAPIAccount(SessionOutlook is object OLE dynamic, local EMailFrom is string ) : int
+      compteOutlook is object ole dynamic
+      
+      for i=1 _to_ SessionOutlook>>Session>>Accounts>>Count
+      	compteOutlook=SessionOutlook>>Session>>Accounts>>Item(i)
+      	if Position(compteOutlook>>DisplayName,EMailFrom)>0 then
+      		result i
+      	end
+      end
+      
+      result 0
+     type : 458752
+   -
+     name : ListMAPIAccount
+     procedure_id : 2037933137113687072
+     type_code : 15
+     code : |1-
+      Procédure ListMAPIAccount(SessionOutlook is object OLE dynamic)
+      tabList is array of string
+      compteOutlook is object OLE dynamic
+      
+      for i=1 _to_ SessionOutlook>>Session>>Accounts>>Count
+      	compteOutlook=SessionOutlook>>Session>>Accounts>>Item(i)
+      	tabList.Add("DisplayName=" + compteOutlook>>DisplayName + " UserName=" + compteOutlook>>UserName)
+      END
+      
+      result tabList.ToString(crlf)
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x1a2c579a05e291a4
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+  strings :
+   -
+     text :
+      fr-FR : L'ouverture de la session Outlook a échoué
+     index : 0
+   -
+     text :
+      fr-FR : La sélection de la messagerie par défaut se fait dans les options Internet du panneau de configuration Windows.
+     index : 1
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

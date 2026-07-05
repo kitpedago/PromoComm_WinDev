@@ -1,0 +1,85 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : clsCouleurTable
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x1949227900993d3d
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      ELesCouleurs is enumeration
+      	CouleurVerte
+      	CouleurRouge
+      	CouleurOrange
+      	CouleurBleu
+      END
+      clsCouleurTable is a Class
+      	LesCouleurs is ELesCouleurs
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 1822025427344571709
+     type_code : 27
+     code : |1+
+      PROCEDURE Constructor()
+      
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 1822025427344637245
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+      
+      
+     type : 655360
+   -
+     name : ApplyColor
+     procedure_id : 1822025775237069533
+     type_code : 12
+     code : |1+
+      
+      PROCEDURE GLOBAL ApplyColor(LaColonne is Control, LaLigne is int, eCoul is ELesCouleurs)
+      CoulFond is color
+      CoulFont is color
+      
+      switch eCoul
+      	CASE CouleurVerte
+      		CoulFond=darkgreen
+      		CoulFont=white
+      	CASE CouleurRouge
+      		CoulFond=darkred
+      		CoulFont=White
+      	CASE CouleurOrange
+      		CoulFond=darkorange
+      		CoulFont=White
+      	CASE CouleurBleu
+      		CoulFond=DarkBlue
+      		CoulFont=White
+      END
+      
+      LaColonne..TitleHeader[LaLigne]..BrushColor=CoulFond
+      LaColonne..TitleHeader[LaLigne]..Color=CoulFont
+      
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x1949226e0096114b
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

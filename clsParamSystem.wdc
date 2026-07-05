@@ -1,0 +1,396 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : clsParamSystem
+ major_version : 31
+ minor_version : 0
+ type : 4
+ description : ""
+ subtype : 0
+class :
+ identifier : 0x188cf8dc06ebfff1
+ internal_properties : IQAAACAAAABKsxthc0YewCHsxvkcfERUUToabWJ9Bnj6bStOP0zWiFsuqlQ1rg==
+ code_elements :
+  type_code : 10
+  p_codes :
+   -
+     code : |1+
+      clsParamSystem is a Class
+      	m_sCODE_APPLICATION					is string	= "PromoComm"
+      	m_sFileParamConnexion				is string
+      	m_sFileDebug						is string
+      	m_sIniDirectory						is string
+      	m_sGPWUser							is string
+      	m_sGPWName							is string
+      	m_sGPWGroup							is string
+      	m_sIniFile							is string
+      	m_bSectionExits						is boolean
+      	m_sListeSections					is string
+      	m_sParamDataBaseSection				is string
+      	m_bIsModeCS							is boolean
+      	m_bIsForceCS						is boolean
+      	m_bForceReindex						is boolean
+      	m_sAccessServer						is string
+      	m_sAccessMaintenance				is string
+      	m_sAccessServerDroit				is string
+      	m_sAccessServerStructureData		is string
+      	m_sHFSQLServeur						is string
+      	m_sGWPUServeur						is string
+      	m_cxMaConnexionAccess				is connection
+      	m_cxMaConnexionHFSQL				is connection
+      	m_cnMaConnexionODBC					is connection
+      	m_bResultConnection					is boolean
+      	m_sDebugSectionGeneral				is string
+      	m_nTauxCommVendeur					is real
+      	m_sBaseGroupWare					is string
+      	m_sAccessMail						is string
+      	m_tabCheminRechercheParamConnexion	is array of string
+      	m_sPathParamConnexion				is string
+      	m_sSourceODBC_Server					is string
+      	m_sSourceODBC_User					is string
+      	m_sSourceODBC_Password				is string
+      	m_sSourceODBC_Database				is string
+      END
+     type : 131072
+  procedures :
+   -
+     name : Constructor
+     procedure_id : 1769062377542451185
+     type_code : 27
+     code : |1-
+      PROCEDURE Constructor()
+      //m_sGPWUser=gpwGetUserInfo(gpwInfoLogin)
+      //m_sGPWGroup=gpwGetUserInfo(gpwInfoGroup)
+      //m_sGPWName=gpwGetUserInfo(gpwInfoFirstName) + " " + gpwGetUserInfo(gpwInfoName)
+      m_sIniDirectory			= SysDir(srCommonAppData) + "\" + m_sCODE_APPLICATION
+      m_sIniFile				= m_sIniDirectory + "\Param_" + m_sGPWUser + ".ini"
+      //m_sFileParamConnexion	= fExeDir() + ["\"] + FICHIER_INI
+      m_sFileDebug			= fExeDir() + ["\"] + "debug.ini"
+      m_sParamDataBaseSection	= "Master"
+      m_sDebugSectionGeneral	= "General"
+      m_sPathParamConnexion			= SysDir(srLocalAppData) + ["\"] + CODE_APPLICATION +  ["\"] 
+      m_tabCheminRechercheParamConnexion.Add("W:\Clients\HabitationFamiliale\PromoComm\_data\")
+      m_tabCheminRechercheParamConnexion.Add(SysDir(srMyDocuments) + fSep())
+      m_tabCheminRechercheParamConnexion.Add(SysDir(srMyDocuments) + fSep() + CODE_APPLICATION + fSep())
+      m_tabCheminRechercheParamConnexion.Add(m_sPathParamConnexion)
+      m_tabCheminRechercheParamConnexion.Add(fExeDir() + fSep())
+     type : 589824
+   -
+     name : Destructor
+     procedure_id : 1769062377542516721
+     type_code : 28
+     code : |1+
+      PROCEDURE Destructor()
+      
+     type : 655360
+   -
+     name : RechercheFichierParamConnexion
+     procedure_id : 1256583813164132073
+     type_code : 12
+     code : |1-
+      procedure private RechercheFichierParamConnexion() : string
+      
+      FOR EACH sChemin in m_tabCheminRechercheParamConnexion
+      	if fFileExist(sChemin + FICHIER_INI) then
+      		result sChemin + FICHIER_INI
+      	end
+      end
+      result ""
+     type : 458752
+   -
+     name : ParamPath
+     procedure_id : 1769062472031818483
+     type_code : 12
+     code : |1+
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //ParamPath ( [<sUserLocal> est chaîne])
+      //
+      // Paramètres :
+      // 	sUserLocal (chaîne ANSI - valeur par défaut="") : <indiquez ici le rôle de sUserLocal>
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      PROCEDURE ParamPath(sUserLocal is string="")
+      sUser is string
+      
+      if sUserLocal<>"" then
+      	sUser=sUserLocal
+      else
+      	sUser=m_sGPWUser
+      END
+      
+      IF NOT(fDirectoryExist(m_sIniDirectory)) THEN
+      	fMakeDir(m_sIniDirectory)
+      END
+      
+      IF fFileExist(m_sIniFile) THEN
+      	IF fSize(m_sIniDirectory + "\Param_" + m_sGPWUser + ".ini")=0 THEN
+      		fDelete("Param_" + m_sGPWUser + ".ini")
+      	END
+      END
+      
+      InitParameter(paramXML, SysDir(srCommonAppData) + "\" + m_sCODE_APPLICATION + "\Param_" + sUser + ".xml")
+      
+     type : 458752
+   -
+     name : ConnectDatabase
+     procedure_id : 1769067729071898769
+     type_code : 12
+     code : |1+
+      // Résumé : <indiquez ici ce que fait la procédure>
+      // Syntaxe :
+      //[ <Résultat> = ] ConnectDatabase ( [<bModeTest> est booléen])
+      //
+      // Paramètres :
+      // 	bModeTest (booléen - valeur par défaut=0) : <indiquez ici le rôle de bModeTest>
+      // Valeur de retour :
+      // 	booléen : <indiquez ici le rôle de la valeur de retour>
+      //
+      // Exemple :
+      // Indiquez ici un exemple d'utilisation.
+      //
+      procedure ConnectDatabase(bModeTest is boolean=false) : boolean
+      
+      
+      m_sFileParamConnexion=RechercheFichierParamConnexion()
+      
+      //IF NOT fFileExist(m_sFileParamConnexion) THEN
+      //	Warning("Impossible de trouver le fichier '" + m_sFileParamConnexion+ "'. Démarrage impossible.")
+      //	EndProgram()
+      //END
+      if m_sFileParamConnexion="" then
+      	//if not fFileExist(m_sFileParamConnexion) then
+      	Warning("Impossible de trouver le fichier [%FICHIER_INI%] dans aucun des dossiers :" + CR + m_tabCheminRechercheParamConnexion.ToString(CR) + CR + "Démarrage impossible.")
+      	EndProgram()
+      end
+      
+      //Vérification de la section dans Param connection
+      m_sListeSections	= INIRead("","", "", m_sFileParamConnexion)
+      m_bSectionExits		= False
+      FOR EACH string gsSection of m_sListeSections SEPARATED BY CR
+      	IF gsSection=m_sParamDataBaseSection THEN
+      		m_bSectionExits=True
+      	END
+      END
+      IF m_bSectionExits=False THEN
+      	Warning("La section '" + m_sParamDataBaseSection + "' du fichier " + m_sFileParamConnexion + " n'existe pas. Créez la section ou supprimez le fichier")
+      	EndProgram()
+      END
+      
+      //Lecture param de la section
+      m_bIsModeCS								= INIRead(m_sParamDataBaseSection,"ModeCS", "1", m_sFileParamConnexion)
+      m_bIsForceCS							= INIRead(m_sParamDataBaseSection,"ForceCS", "1", m_sFileParamConnexion)
+      m_bForceReindex							= INIRead(m_sParamDataBaseSection,"ForceReindex", "0", m_sFileParamConnexion)
+      m_sAccessServer							= INIRead(m_sParamDataBaseSection,"ServerAccess", "", m_sFileParamConnexion)
+      m_sAccessServerDroit					= INIRead(m_sParamDataBaseSection,"ServerAccessDroit", "", m_sFileParamConnexion)
+      m_sAccessServerStructureData			= INIRead(m_sParamDataBaseSection,"ServerAccessStructureData", "", m_sFileParamConnexion)
+      m_sHFSQLServeur							= INIRead(m_sParamDataBaseSection,"ServerHFSQL", "", m_sFileParamConnexion)
+      m_sGWPUServeur							= INIRead(m_sParamDataBaseSection,"ServeurGPWU", "", m_sFileParamConnexion)
+      m_sSourceODBC_User						= INIRead(m_sParamDataBaseSection,"SourceODBC_User", "", m_sFileParamConnexion)
+      m_sSourceODBC_Server					= INIRead(m_sParamDataBaseSection,"SourceODBC_Server", "", m_sFileParamConnexion)
+      m_sSourceODBC_Password					= INIRead(m_sParamDataBaseSection,"SourceODBC_Password", "", m_sFileParamConnexion)
+      m_sSourceODBC_Database					= INIRead(m_sParamDataBaseSection,"SourceODBC_Database", "", m_sFileParamConnexion)
+      if bModeTest THEN
+      	m_sSourceODBC_Database += "_test"
+      END
+      m_sBaseGroupWare						= fExtractPath(m_sAccessServer,fDirectory+fDrive) + [fsep()] + BASE_GROUPWARE
+      m_sAccessMail							= fExtractPath(m_sAccessServer,fDirectory+fDrive) + [fSep()] + BASE_MAIL
+      
+      
+      //<block "Mise à jour chemin">
+      //	HDescribeConnection("MaConnexion", "", "",gclMyParam.m_sPathToData, "",hAccessHF7, hOReadWrite)
+      //	gbResultConnection = HChangeConnection("*", "MaConnexion")
+      //	sListeFichier is string=HListFile("","",hLstSorted)
+      //<end>
+      
+      if m_sSourceODBC_Server<>"" THEN
+      	if m_sSourceODBC_Server="" then
+      		Warning("Impossible de lire le paramètre SourceODBC_Server dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	end	
+      	if m_sSourceODBC_Database="" then
+      		Warning("Impossible de lire le paramètre SourceODBC_Database dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	end	
+      	if m_sSourceODBC_User="" then
+      		Warning("Impossible de lire le paramètre SourceODBC_User dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	end	
+      	if m_sSourceODBC_Password="" then
+      		Warning("Impossible de lire le paramètre SourceODBC_Password dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	end	
+      	cnxMyCOnnexionODBC is connection
+      	cnxMyCOnnexionODBC.Server	= m_sSourceODBC_Server
+      	cnxMyCOnnexionODBC.Provider	= hOledbSQLServer
+      	cnxMyCOnnexionODBC.User		= m_sSourceODBC_User
+      	cnxMyCOnnexionODBC.Password	= m_sSourceODBC_Password
+      	cnxMyCOnnexionODBC.Database	= m_sSourceODBC_Database
+      	//if not m_cnMaConnexionODBC.OpenConnection(m_sSourceODBC_User, m_sSourceODBC_Password, m_sSourceODBC_Name, m_sSourceODBC_Database,hODBC) then
+      	if not cnxMyCOnnexionODBC.OpenConnection() then
+      		Error(m_sFileParamConnexion + cr + HErrorInfo())
+      		result False	
+      	end
+      	//Connexion locale
+      	m_cxMaConnexionHFSQL..Provider	= hAccessHF7
+      	m_cxMaConnexionHFSQL.OpenConnection()
+      //	m_bResultConnection = ChampImportLot.ChangeConnection(m_cxMaConnexionHFSQL)
+      	
+      	sListeFichier is string = HListFile("","",hLstSorted)
+      	
+      	FOR EACH string sTable in sListeFichier SEPARATED by CR
+      		switch {sTable}..Type
+      			case hFileOLEDB
+      				HChangeConnection(sTable, cnxMyCOnnexionODBC)
+      			case hFileNormal
+      				hChangeConnection(sTable, m_cxMaConnexionHFSQL)
+      				HChangeLocation(sTable,hWDL)
+      		END
+      	END
+      	
+      //	if not HChangeConnection("*", cnxMyCOnnexionODBC)
+      //		Error(HErrorInfo())
+      //		result False
+      //	end
+      
+      	m_bResultConnection				= Droit.ChangeConnection(cnxMyCOnnexionODBC)
+      	m_bResultConnection				= TypeDroit.ChangeConnection(cnxMyCOnnexionODBC)
+      	m_bResultConnection				= Service.ChangeConnection(cnxMyCOnnexionODBC)	
+      	
+      	
+      else
+      	if m_sAccessServer="" then
+      		Warning("Impossible de lire le paramètre ServerAccess dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	END
+      	if m_sAccessServerDroit="" then
+      		Warning("Impossible de lire le paramètre ServerAccessDroit dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	END
+      	if m_sAccessServerStructureData="" then
+      		Warning("Impossible de lire le paramètre ServerAccessStructureData dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	END
+      	
+      	m_sAccessMaintenance=fExtractPath(m_sAccessServer,fDirectory+fDrive+fFileName) + "_maintenance" + fExtractPath(m_sAccessServer,fExtension)
+      	
+      	if fFileExist(m_sAccessMaintenance) then
+      		Warning("L'application est en cours de maintenance. Relancez plus tard l'application.")
+      		EndProgram()
+      	END
+      	
+      	if gbIsDataTest then
+      		m_sAccessServer			= fExtractPath(m_sAccessServer,fDirectory+fDrive+fFileName) + "_test" + fExtractPath(m_sAccessServer,fExtension)
+      		m_sAccessServerDroit	= fExtractPath(m_sAccessServerDroit,fDirectory+fDrive+fFileName) + "_test" + fExtractPath(m_sAccessServerDroit,fExtension)
+      	END
+      	
+      	if not fFileExist(m_sAccessServer) then
+      		Warning("Impossible de trouver le fichier '"+ m_sAccessServer + "'. Démarrage impossible")
+      		EndProgram()
+      	END
+      	
+      	if not fFileExist(m_sAccessServerDroit) then
+      		Warning("Impossible de trouver le fichier '"+ m_sAccessServerDroit + "'. Démarrage impossible")
+      		EndProgram()
+      	END
+      	
+      	if not fFileExist(m_sAccessServerStructureData) then
+      		Warning("Impossible de trouver le fichier '"+ m_sAccessServerStructureData + "'. Démarrage impossible")
+      		EndProgram()
+      	END
+      	//
+      	//if not fFileExist(m_sAccessMail) then
+      	//	Warning("Impossible de trouver le fichier '"+ m_sAccessMail + "'. Démarrage impossible")
+      	//	EndProgram()
+      	//END
+      	//
+      	//if not fFileExist(m_sBaseGroupWare) then
+      	//	Warning("Impossible de trouver le fichier '"+ m_sBaseGroupWare + "'. Démarrage impossible")
+      	//	EndProgram()
+      	//END
+      	
+      	if m_sHFSQLServeur="" and m_bIsModeCS then
+      		Warning("Impossible de lire le paramètre HFSQLServeur dans la section " + m_sParamDataBaseSection + " du fichier " + m_sFileParamConnexion)
+      		EndProgram()
+      	END
+      	
+      	cnxAccess			is connexion
+      	cnxAccessDroit		is connexion
+      	//cnxAccessStructure	is connexion
+      	
+      	////////////////// MS Access
+      	
+      	HDescribeConnection(PromoComm_data_SQLServer, "", "",m_sAccessServer, "","Microsoft.ACE.OLEDB.12.0", hOReadWrite)
+      	
+      	if HDescribeConnection(cnxAccess, "", "",m_sAccessServer, "","Microsoft.ACE.OLEDB.12.0", hOReadWrite) then
+      		if cnxAccess.OpenConnection() then
+      			m_bResultConnection	= HChangeConnection("*", cnxAccess)
+      			m_bResultConnection	= HChangeConnection("*", PromoComm_data_SQLServer)
+      		else
+      			Error(HErrorInfo())
+      			result False
+      		end
+      	END	
+      	
+      	if HDescribeConnection(cnxAccessDroit, "", "",m_sAccessServerDroit, "","Microsoft.ACE.OLEDB.12.0", hOReadWrite) then
+      		if cnxAccessDroit.OpenConnection() then
+      			m_bResultConnection	= droit.ChangeConnection(cnxAccessDroit)
+      			m_bResultConnection	= TypeDroit.ChangeConnection(cnxAccessDroit)
+      			m_bResultConnection	= Service.ChangeConnection(cnxAccessDroit)
+      		else
+      			Error(HErrorInfo())
+      			result False
+      		end
+      	END
+      	
+      	//	if HDescribeConnection(cnxAccessStructure, "", "",m_sAccessServerStructureData, "","Microsoft.ACE.OLEDB.12.0", hOReadWrite) then
+      	//		if cnxAccessStructure.OpenConnection() then
+      	//			m_bResultConnection = HChangeConnection(StructureData, cnxAccessStructure)
+      	//		else
+      	//			Error(HErrorInfo())
+      	//			result false
+      	//		end
+      	//	END
+      	//
+      	//if HDescribeConnection(cnxAccessMail, "", "",m_sAccessMail, "","Microsoft.ACE.OLEDB.12.0", hOReadWrite) then
+      END
+      //	if HOpenConnection(cnxAccessMail) then
+      //		m_bResultConnection = HChangeConnection(Mail, cnxAccessMail)
+      //	else
+      //		Error(HErrorInfo())
+      //	end
+      //END
+      
+      
+      
+      ////////////////// HFSQL
+      //m_bResultConnection	= HDescribeConnection("PromoComm_HFSQL", "", "",m_sHFSQLServeur, "",hAccessHF7, hOReadWrite)
+      //m_bResultConnection	= param.ChangeConnection("PromoComm_HFSQL")
+      //m_bResultConnection	= HChangeConnection(Mails, "PromoComm_HFSQL")
+      //HModifyStructure(Mails)
+      
+      	internal procedure SetConnexion(sDataFile is string, cnx is connection)
+      		
+      		HChangeConnection(sDataFile, cnx)
+      		
+      	end
+      
+      result true
+      
+      
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : Classe1
+resources :
+ string_res :
+  identifier : 0x188cf8ba06e879c9
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

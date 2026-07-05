@@ -1,0 +1,399 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Fiche_PrepareMail
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Fiche_PrepareMail
+ identifier : 0x2c45c1cf86fd3417
+ internal_properties : IQAAACAAAABEKXhTHb/eDCvYOaoiqexPV6008NUOvm+szLvI7JO2w9iU5rTyrNtaak0lvfkhTU/Zp33hgqMlORou4ZkZiKsQd9G7tIFMNudmdvhZNG/N8Q7kLH72R3rFm86dUuNUk8PGAkmgz32FsxFR8KeiyATQsO+nZ5wCdhPUAzsqLkFSpHueaYk4HdmVnhbD9YTN+KOFrw3jfd9k88a3gXzjQIvgugGNlvxOW84wvMFg08PNhq50XtYRtJ7SCMaP/5uYVBlgwFQYoAlAU3zTvczfWACHyuL6kgps2/ns5ajTKg1gMDrrhQiWL4p0Jbpw1z7YKMGApWZ0r/7KiTqmxvbnhHUPUcMuV0LlW36d5VMtynhSNOLlwVYXJHwqWlUdlnKh4AxOPcz4fExNECZvT2ADk67hHn6Ca6CqZ8wpTOPIy4Df72KC2g8msIaG5fvusa8l8sjsitHOParFjZVrq5evCPj+GV3CD3b6MLsv4UFg+XAAkGB3mLmhPzn4X7r1P2hVaKy4IeQObTqmSbpVIPqd8Mv7vRp9R20hrfApheYyPcjVQGirJS9DOX5tNA5f4WjHgzbC5uOZWpeC4Yk+3Sr6S2au7j4BCWzHg8ZlWShH6maZjXpkVAX/vfEyVEDXEEA+v6dODD5r5KRs15LSyPpB6OmnxZNd6k+Ut58d1YYd1Razlp1LCTpGZJ6SsCM/l7orSZRhnRXU2/OnPhMOgftk8cOxPLkqUxghzg8zou4WzIrcxd7ZAu6oRrV8kUGR+Cs4h5m4
+ properties :
+  width : 1161
+  height : 578
+  widthClient : 1159
+  heightClient : 546
+ controls :
+  -
+    name : BTN_Valider
+    identifier : 0x2c45c1cf86fe3417
+    internal_properties : IQAAACAAAADPIHsoR24YHBA6UwuS1OYD6754sbdhr28yHtripTzsB7AmtlhUWcBhX+myGZEciV26CZJGXx2yu+pwfsR1ziFcdVFE5QowwH0+KbHf7Xuw2HTC6pikWtuo/QDWjLWYnqKkVxC0LwxphRQzlbaXG8phhEwNNjPFOlF7/aTcLfYlwOS6s/6pG7/SCqRIf7PtDqYmwl1ScR8qz54mep8Ds/+i93/MNaO98t5b6Et+oa8r8mKENj+WqSZSR/nOT3SP0FDE0+p37lASccl+OJC6pCSEP7aF7JmBfPCpnqZTtFTEQRAcaHiPEpYHkgpolNYUVoLKs9bW/jpWIV47s5WqGSfZKceMK/ethcjY+gXtDSgi2AIp873o4NLFpiU6E8jTZicjSRYQBej6i/vNQD//kGjFh5tj3EDzVuzbtthzkxPS/sJwkGbIweGGindkOns1LOepnfdgO6bziWcJxC/MHAw5x/gAo5mRgHYbrS059g9h4x3fJUeTXz8k/nNmF0gs2/4gYzHZT/zWp9NxCL9wUo/7TpIs34DRgHcYV8U0+6KLcRMWPqvi/uAuC5CpTtCNOv2nmMTbaEL+4YZ4JswDWQLe0DLi/J59lajaxBCYn/Jm34qWt21EeMIx41QFm5Wq7SXTtq/HFPQn5IKewn/RIO8htoxkKRzO6UKmC6LrlitQqteBxFdpWzbFRotrLpk2a/U3PD+geW9e6n1Hi+Jzb3uDSSSFbmPAjYEoPIOfjGdtG0i9DSdt2Ivw+ZMzeLvwHyXFyXk+NfaC1BGWEgA99stDNHdipWKwn9fMBviouDedylGkhlRtuAXCeKiznpmIL4wgaH4xrlHXd3e8wo4GKK381To5NyVj1Pu5PSrYlgNLffF4b1rslslJQ2+YgZ7OlgZaGIBnk5RsaZa4PE6der566wPbOSI6L7QVdkyW+bJMpf6xXtaZ9N6Y1cZO
+    properties :
+     x : 1073
+     y : 6
+     width : 80
+     height : 24
+     anchor : 4
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAADHcnM5DzcwzTInTFPVnGVrZZ2owaxs87zCtYSD6wIqhT2qFIkybmsOPXtZY2P18PwDwngP5VNMjpJ5fA0mqkjq8xfuCWX0Mqm99x7wSuIi/66U8o6FgV6c+gmbAA==
+        code : |1+
+         PrepareMail.Corps=TT_Doc
+         ecranversfichier()
+         
+         // Ajoute / Modifie l'enregistrement
+         PrepareMail.Save()
+         
+         // Ferme la fenêtre
+         Ferme("",Vrai)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : BTN_Annuler
+    identifier : 0x2c45c1cf86ff3417
+    internal_properties : IQAAACAAAABg/sbEA+JImvZrGLGs+f466pNNUyxEsV86Svc7JcjMs8jGAkhwLrtSRtFgq+w1kDgEBq22NkpO2lfY+rxSl/nUkKjgYE8sz9Ee0/Wn/jiJkq/Jp9Xd+duPJNn29IJ9WP0CQED80ARKPUsxr1D4hYHSyFgTBpTApBrTy5TDq5+sWnHUQok1Qy7PA8gm3BLmdTibfiVxjWxY13OE8FB90h9ROfM+MKBKx6H9FUt35sP2w1T9A/DjzPFeIiC6r82ZSJhHjr3CDLoN5fZ/SGuSyMNGoIHOEus04tM7tq3uuceNpiWdysjWnk2cSthsZuAHk5t4cvc2uisR3Urs60cNhFjiCLEsCug75mCZgWou+wdh0io4ikuX7GF4NDekKlbfQ1ml25FV86RI+kaM5vK4K+f7PC5F6Pjde0Brxb1A9l20FAKwjeipbN9/cjyH1eUzzGjZ5dPHGKGJ8aDOIX/V80h1AC73nsQVa6dC6vXTDkSjRLdo/asDwqdMLOqcrBQLrVWUnTT2HmeNR9fbmaMu545Gof5xOGtpeQnj3A1/o0ZGJElj8UEj3+0Bw+mFAAKIKCP7CIRkvYfaBCK7k0wocGpX1Z09lomyeKSP92i8b6X5Q51rXlCJef9p5lniUiI/g578VbRhri3xE3vJkv5DvqTozKc+5MvtNfyyCCAb/jp4r3l1k/HAwP6iAQnUtsF8mV/EtwVuXoN9a6VSZ8nkIB3fUeWJ2KZENDeT1L3uX0+0VJn/faYPTfoPDO0vRKiIf075Z8Bvy+XScxmRtVTPt1EZ4UIKfiXmFkg+hi0DQPx3Vev8rrUqDlmHvY/u/9i/lqE4fhdly7vt7h/pvymYFIUVY05/f4TJYq7FEMg3q9hz4tE4H8TrdNglGvCKdptc0c+QPrcuV8ENzl7DIRSCJv189YU30rBOouq7pFnB3+lxIFwE0TaR6/HNDhL7V4u13Xld6Q==
+    properties :
+     x : 1073
+     y : 38
+     width : 80
+     height : 24
+     anchor : 4
+     take_focus : 0
+     accelerator_key : 65535
+     tab_order : 1
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1+
+         // Ferme la fenêtre
+         Ferme()
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : SC_Fiche
+    identifier : 0x2c45c1cf87003417
+    internal_properties : IQAAACAAAABNSmtNVpBtaa/qBAr9KXGOKQ+NFv99KKv7n5e8K6vRHmjSEi859Lg7xUKnVxvu9HsZBHOWbkbOAJOsjAQXQTuZjhQcs1cA8sPZag6fVWAU2WV7xMa5IKYXN25r8fGnXNd2/n0DtBmxOxmIxq56MLiiSREstg4R2+6CoTi9KqstjUcsEwYFIhW8EDy9VVfF534SCBa9Lgr6730CfW9H2hThCaTel5XRiXNSChmc9AnCzDzB37dYYJziYbeDlvOII9S5XIatasnjRfPA7NdJgigVFqt6zO+CkH1h1w6sMZ676xC4G0DaGSMeEI0Yqv1OcsU0WuQ0OOxgd4Harns61rzwTeuzm4V5zay2v+trwnxu7dolrJ4WNv5mML2UV0FP4PRBWlcvz/UqUub8rxpXs97qosUn1ZaEvB1rFDxkA3792acaQ9u7tlzY4FTAcZi07rXM/LfafehxUQO1zu3ZQ7prvDZ3XfjEezXPdroqkq4FWcEqwgxqg/hcmaAMO0+Z7qPpYAxou0zfJZbws0pNg8mg7NykqEVEnp+D3HHG6XlHPdO0uxgg6+/1WCcSDnPQ9KacdHWun6AS8Jy+Wxq9R+MHnPw2gDx8mzcpRzrzgJjKd99cJJ69z4g8xYfqT70NSvj2kn1QKIDVbNgN4GMb91mqNFCSsagEqAMSUqug2WBdLyXnoUMGwNcFFh5hC527NF20RQgYQMPz+cO1lBphs+39xvY4KKqiaHqhH1Re/93FDjH6nRpT0sAjp4Xt2lBbkPtXJK7aEFgXtKtD6BWMmPKdQKQuQBO0dVCzCJC0fkM+hmuEagKauC8sa3rmkaKJem4OD1pXBMhpVKl+I2+ibuPz2YQKryYoIT1WjlUfl7zOyrf3FGnSWYW4lsmx6g==
+    properties :
+     x : 6
+     y : 6
+     width : 1061
+     height : 534
+     anchor : 10
+     tab_order : 2
+    controls :
+     -
+       name : SAI_IDPrepareMail
+       identifier : 0x2c45c1cf87363456
+       internal_properties : IQAAACAAAADJO6o8iDXl09HiyhUNtE+DxZTswCR8a2ukKaUEJIL+UGy474NYAixcqT3Fw1RwQhkd/odRo2S0GRJuGgATkqtWT5OciXaAVc6gmpBUXzGS7GKaVU19y1/9CBJezZR7nJ8YYxdzMphVV4GY4M9xilj26Zi3zDXbWWFa1kHdg1vhmgCC21DxjTJ86nT0tKh2uu3TSsiCai8glBZjbbc0Tgi0jyAJLJtiluplFgkvArYB4vDGEFha+zAXD1KVrYmAB8pTvP4qlhgWQdLiXZO0nejpJ8slBN4gq5Yh6QBJyJV8+UkshdfO4uzIWzho3MM97li1E8QFVvNEJuMTA7pd7X0ZqBRuKiHhMXEq4phlicehvHOMEZRPY+oUPnk8L8VtfEFY0ZVSRHQoKnG4c6SlRDekYYYLv0HeSXNo10AdeGoio5rKlqG7/kxS6XX4KoSOk4yx4rQX8ZrSPp/GSMx8gjKoAQTZTfLWFy+Sk+LBzeGXlNIXxbdW7a1AvZvzPrrwc9zkIkDsYB28g8lPU+e6Hr0mIMGZTleB23AOrAC50PMnPulp8LCBFQF9zCkAKzok79AuS8udVda+tMGQV7cppgoKyCY2iCKNyHdrDN+YsFnUyY8KeI4vx94niPKZcLIBTrAcKYlKbXzhQ0XB59Dis7o0AH9JOzaR/fnp4/oXqEmd2//2JiSvCmwBWBx01/lSdq9iYv838Asq/KScTEm0T2+X6lqg3u0JuCYUcrZ4OBGfvr4x1/MWVg4BCadhocsvxNT7z478IIXnQzHQBLvrgYESRa0Vw4isYzfL5zzU4v+znqbjR7O1fLPZc4Hdvhs3iiYGJPz6Y4dqqcj6qh1QAHn+7juf3hfo8rBwIPoNOjWioKRv5YtVg5hyfMzdcfKC9YELhGdwPISf9PoqqDdwF5b7+mnfEf/0yNZQYO8eCAQ82imuTg4pxetBSoPd0TN3o8F5agKu42zxAMs0EY/4KtIT7B6vvZWtHEyaZqaCMhmXaAfv2bR6C8KuURbOSak3nnjZ/QDh4ottvLW5dNZSIWKihIcniz2xXeC4xExhOG5R36Qzeeo1Q47JJcCH9LI6la0zwURmYiUs9YopJ0pxlXdez/JTkwgkuAXgMG5CpH4A7aHn1oLtYmOD59z8wjgR7KLwQhxAjibTaMZDKlgWJVp8ZQOd30wk9fROqQg8mNwPATak8XyrWno0YuGmVYdKeNesQFQGfpN03vSoisVCQpZl/SCSWLmXvQfqQQsYeiVACEbAneNlFExEofcvZe3QJZj7lV9Vv5dtW2aBow8OlrYHNgoAbWrgIbYnXWANo7JDRSDxEWQJZUod4jzHwOAjYCt7jfl52WBGQBA7TxU4LW9ZQ+9kzaIGBOnUf0n+V3Pef1QnwpeCEFEVs9QHTkdqym+EP181wXsEssoh/SHFXX7DSRMGO78hzJrcpAcKuE1hlMzJsoEn7joTUNJQttI=
+       properties :
+        width : 858
+        height : 23
+        visible : 0
+        state : 1
+        caption :
+         fr-FR : IDPrepareMail
+        anchor : 8
+        data_binding : PrepareMail.IDPrepareMail
+        accelerator_key : 65535
+        tab_order : 0
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : COMBO_IDModeleMail
+       identifier : 0x2c45c1cf875b3465
+       internal_properties : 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
+       properties :
+        y : 29
+        width : 897
+        height : 23
+        state : 4
+        caption :
+         fr-FR : Modèle
+        anchor : 8
+        data_binding : PrepareMail.IDModeleMail
+        accelerator_key : 65535
+        tab_order : 1
+       dropdown :
+        internal_properties : IQAAACAAAACbq3R7bNEIxCBzqMx5b3/jq5OF8v37ydeNXDh06l/UbLXOQI+yX3oPfjjTUcEuQIHmDq7mpjVvXkT2ff+JmlRGTR5vTPN+493mEhTBba2TF8m1bIQ3EFhx/ephH1RQ/lu/Ps2tXoOB0js+sUxIbt7Rc9wzNfCmYF+7WCay1ZpHAi9yDwXHiDcAFCqopxvzEbHYfl5Iy+ZN45tyXVjcXsSzwRqAhFItyAfE3AY+2I6jQxuOWxKb/GXCsUCIW1tTudrq5Zqmfh3JpIaEP8uGwdhl5TBcm9NOJ0IXKVz+BWfvtzraX4VJTTxPqOrs3YFmGlueuLC3mParov9If9/mc11C1e1P3FKZ64dB7iwsc4VUEFKL8J0TptjS6I7bEl+BMtjp2JnwtJTvs3Qf96rjZxswnBKURfJpHW+QcUL0LGgzpJN6xMcyq2hXeaF4rup6N3LmFXgwR6kh//wQ3nlozQVKqLjX3gnSkmBjuYxeIwn4vGzl4DEDRJ7uMpOKemWMCyBtaNK4/4yhl3tjTHle/FvqFwMSpn1MstHxxx7ZTcw9vH5MTFXgDOTZL51Dajdt6PqyrgdCAvV6GM7F+JsDUICmibADI2ohE1lwWErfbuT2sQ78oesvbOk+bJz2O1J3l/2+htO3f764C5otGEaUP++GENc3ncQPm98sEqy+h+hLIvAGmILtDTRfNEspOrNAsntcl4RNWGBGog3UugzI8EVHRsLb67qRzffeDA9cUPCGCc+qCSD99yancbi/puQE9Qz6RrUD7vzWt/7zwvGDdyLbwbFAwhKp4jEq57oz81ixrV1ZTbMoRAmIo3sJdtj/nxqUI4NCJW+feaRJTh9kWqeu+8qqV+1F/aS6GGxLAnaQzf53LdKT1bPZsw==
+        properties : {}
+        style :
+         scrollbar : {}
+        type : 7
+       type : 14
+       code_elements :
+        type_code : 23
+        p_codes :
+         -
+           type : 17
+           enabled : false
+     -
+       name : SAI_Sujet
+       identifier : 0x2c45c1cf87723475
+       internal_properties : IQAAACAAAADiMlLsijGI16IGiAx/KlhWlvtYMk/cDnI/16LwoXNqqLrRjfZpZ+ZKDnX2P7y8AA7cRY5Ow29kxVRPYRGDq48xtkxaTk+a6I/ldQ+TEieglMvaisFmZQ4Wea3/gqLl7r4p3LPwe20/UD4GzhjP99pAWsir+5NiYjrawPs+JDMmSOHNBABwHqyg1aCft6oHzhmH78Tn3w4L1KYkrYyIOx7iUlQnHSw+G3zSYmx6kG3b+EyobrfHB/zsjfCuDSIBP0gjssAL5oO3vtWCK5CiRc2AFx/ReQRveoELfqmf7iQFmBRPD1EWmSZbh2muepRkKYyXZm4fwU+fWgVYGtcOzM+K3fF0nCocDSq2M4asvfuXncCjJ5RyP6k5nRgzyEsphwFseRA9FKaFcZr2jaUgGWP9jii3iDSr0LPzVSZEBTIRLj0cOJYubzckf9JXJ7A37//wUpnJJOKIAzUF7o5h98wyvfl29C1FdmRaDCE0+pXfvUuYZ8LxFcNA6RFivvXb2Z2QIgn9nXH21n2Q7fKx+wnNJlaO1iKgHL4EyPOq1SxXGXhsGK6Ts7sLIyQ/Ul8/QrhLRE+2CQdI8y3e4qfD4aMBivNgCfhs04n3OqWE3LtlEMQFFYpNReJloNs8ELoCZD5TD45ansfIgE9X2Z8nlQJ4hYqhiZXWUsiwWUD7AbbjlTaO7sPxiLFgrTwFguV0zBdEV8tWJ8FDeTYsC+/Yn3q+0nAsvnmDMaVejZcXJd1NYTFiMIWv7IO5g0jlES7P9Cl/WTRjPsa/j12sfkQ0bGRsv/jL1WqkQ1JYgCoVy8RftooUeLNwtuIs29hNxd2jncGJnNBir2Um0La3CJsBVYA7qLt/CFrJ4LkQhDfw8gDdPwn/d1b1A1eFU2CHBATjK1XndDYJNUu+supbyNtey3UH+wc7MPGAqR2MSciOgXntl8nh8evXTIbRD2oGQcdrtMtyIUZLmnpHhHF6Th+TsGmqD8+TWoWjbPfPyF6q76yYVLJ0Q1Up5kW7+QvDriCRxMI0et3x/rK3yXD2pyL2q4W7Z6R4iIGA2RiPWCGLC1UgfW5ujdJJvDrLsZnd/H3zqwvgnEUtkiZPpqcL3lb65OnTkJZJnoMmyOlEA14RaVQJ+f6dfj6SxiOSpO6/uLVGWS8TTCe1N3bst2G6Cr/PDpCXpwUD0AbF3uTG8HVjHH3rehnAr07EUd1hsWpgBdhJzWABaba94nw7Wd9kNs3T1Ykkpo7K528IROVxqWExSrAz4LYcdMFxwH9Tf73i/GKti8KpVDzEHIU=
+       properties :
+        y : 58
+        width : 1061
+        height : 23
+        caption :
+         fr-FR : Objet
+        anchor : 8
+        data_binding : PrepareMail.Sujet
+        accelerator_key : 65535
+        tab_order : 2
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Destinataires
+       identifier : 0x2c45c1cf87743475
+       internal_properties : IQAAACAAAAAq/+4q4nNyTp2wjAbgODrzfi5SeQJOoclhWvpn99fmvSMJWhhOlVlEGpcHiIQbSmU+WoNbnr5HjRFx1CY9PC60SJbWi2S9OCukulQPq+dpC8x3DvubVEGMGNLURZLmyfR0BgEaYbg8hUZyZU7oC398wkTMdx6NpV4lUNtAJ/xkikHzAR6pjEAFN/GFAabNyvs98wSLwKg5xgJ/qwOcRU4/O1T/EGixJcK1fWH3hPcSPzAWSz3ayw1/oFNcMZJMlEayz7yYDNBlnY1/SzNHpTWTKYXfVcr0Yp/kmAch0a5PA96frbUGxIjflQ1FNl/mViREOHpxQJtRwmsrFGNH+lJ3AtYxvCKglmOmNzJ0ggt4tRkompnvUsGSqsd3lLPDa+/Q4dDuMdmFjGsYkx7o8TunKrczlU16/DZvp/StAbBqwUzlwLRQNqdz00BO6Q8mCX+DetEQ1dFHM1Ispp04ec2RvBms7g0qSBxS6QSa9uPWUYr+hJP0xvaO8Wyogz3lcU6Pf7amZ/nZ8FqvalDu8IEpE1q9W9yH2oJj1XwSNoR/zJ4bBeTB8bwXtKChE1y0kW1MKaY8GTDa+VxqIb9CUxnwOMj2Vqc2L9fhp682dc6J8Ezpxa0j4MMMhCzb8P8Z+6WgsrbOVmoV9tauC+v7zWkMmVbRBoFxnN33GHIygzovrAu9tlt6de3t8PcBEL3cDWsexWKn3hYoTBo6wRRKV4vYRKImBNXguBbgsqM7blyg9lCHZZ2tOqGwGgijb3+XrQmUWxt/AaWkGQm6DLlSfUBVdHSFe8abIgUtlF6EJfu1ylOf9chvJkpgwGdMWAiv6mQb0mcMd5nEuEtIvftJncJ4cSwv485JRCpW6LUg6h5ibRWpQZoX4kt50hXr4GmdUelr9KQsNSOv5yNxkIhPcOMU0IHPjJGTUmi1yI5DXqTjIpNjxoQ3+g6SSU0ctPEMAo/skcJQWalPme3G7tCFi2QNf0RrVQwOx1VXlwrg0ONkdv5eOSnFMCoqDMYZW/CXq9i93+hmScJCPAA7XXiL6qVS7cjpk9wjHbmKljkgSfiCQxY6h53VBM6TiOk39GTqW9Lh/QVUg90Q38sP98k4W98Ktt4OfdstM7xKQZ8W41PdOlNV8bICWn8ppX2nubjXgWpSPpg7V+gIOPIV4GvNWB28tHk2mS1gcXQgKHMuwGur//7lJc+17yD1vx/iAKLpGmN1BJeAsJKbKzyQluTxvKnU5w5rt/+H7PzZFa1MJmDi+Hmm6vLZhP4F+pbQZARI9RY=
+       properties :
+        y : 87
+        width : 1061
+        height : 23
+        caption :
+         fr-FR : Destinataires
+        anchor : 8
+        data_binding : PrepareMail.Destinataire
+        accelerator_key : 65535
+        tab_order : 4
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Destinataires_CC
+       identifier : 0x2c45c1cf87763475
+       internal_properties : IQAAACAAAACBg3wilzoG3MaLGBi8ku3ZN8/geQAD1N7dEPyogQ0I5d1R+loHJAOk5BMo5aqWoOhH3RChsKkYsWW7Vyc9onFeSh3wMGXGGVIw2xyxKW2Tob0Y1Qn8Da/fJErww9u+t/Clw9Wv5uDV3pxYgHuaiQNrL+rdQoXDJsunR59IOcwcSIhwrcEaxjFgFsPhl4qAmupsoPGuR38KlggtOvHGwo2ZClRHmWw232nXSRk0FKf6s4BTLSVsz+rql6aCgMiynfKZfy7j0bdCNQ0ie1VDzJgu1fGAdqvIHfkIQopr9oJ9yrzHmiMC+NI2QO7OlSK0PMKY0IiEwYC2I61LkmTVMP+7NxOSThGMfblP6pniWqgxs0s4Gpfs76BI3JgCxUbgcVcpNmqPerPC4HKnj3wj/nN1O5JuOfbIwIxjc3THF75cR59cDqGy5N8kEMu3XZlayK9wgbp1yu8Ny+dRXJjv7MlySwvvu/di9IkwVXn4FEFHGQNJcO9kivuxEx5yyIh/scsmO9BA6wOqXAOHO2WgAiMFBPcTzjBkwWjfGqwdcOMUxAfWnZ4d03SJ3Ic8ehQK0sHtqv8k1xD3cYvOyezfReOYp63clCD2TSIdTx+M9Yz6PL6LVktd7Hbuee4hY/AV4tRsaOY6mxcDN+NULeVxoy6MXn7lLgRoWFxCDtioA+aiElaB/Dm7UrUAZQkVcCuq3ievAQh9WTkwbc/yTYRquwwsQdba/FLlaFUb6hm5/CopTnMj00vgbcNF6YBVgUU15NnPI7dP0Bgm0t5+CvfgI3k3h5KjyfcwEEBitq5oczkWto7Ti7aYh7wLA2OQUAgbaaq05i2aJM5U435ole/XS8d+Rj4rk0+usvv5HMkIFna7i+TddTLOoZ86ebOv0H213HOmCGiMBF73thY1LDg9/jo0r+eZVvb8HPvWeIxZBlCebAypopSGMXQn0Hd+1rfyz6Xlb9zq/qJ5pMakKOpzOVkLSh6RgzPtIySc+UZwLFtdul0oKU0meRZljYwRj7gz+g5gG+jC/Kk4A41N1ZTFRCCUdpAJB7vmVWaBBgU4K0JtdSFipwHiyYbIC+M1+pBaEmoAIwl8eoCAEup79/WKlfBw+dpa3bi+38WhfbsObV3ENJ7ZFfqLr7XuuN2fpaZFbnqrZmQbNBnyf3075FvXmkCupWkyIRTbwYcT7hNiuNcUx0mJnaOlrY5mS8Q2vwnKfBR9dX8I0H32wA0dfGQ35UBhVTIA/U7AIxyNk2/SIw0PuVXiVnyGmAnzftDBHSAgHrCUkA==
+       properties :
+        y : 116
+        width : 1061
+        height : 23
+        caption :
+         fr-FR : Destinataires CC
+        anchor : 8
+        data_binding : PrepareMail.DestinataireCC
+        accelerator_key : 65535
+        tab_order : 5
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Destinataires_CCI
+       identifier : 0x2c45c1cf87783485
+       internal_properties : IQAAACAAAABGwiHn1om1rZFK21N3XZ6OQOqdxrOut0tIe0eXWPw5lvLoI5Myh6ZBU84DfNHtKWHMZMmKY+TjqmCWvGYupXKbdzj9texFiJtz8ssosOQAOhpf5noH2PKohCgcL3WokwSVUXFzJHY30DDyEBsYBx9/iyS9euuB+JmjYVP0e2ZsQPiutUGUSOcuJqmZBzjeAhLQmvGGaXlYBEiLvjnscP2ZEopbPcp0Kd93r43sIr0eX3R94VGmYSBoCwAyGBbw2eateULnxy0843VQ9z2pwpxyVSeU+im2N+PUJJIz/NhlApwVVqd0svB4uOwiqby2sGb43tzAm9JcmWkNWlQTJtP3623WCu+yf3PTvOXq4N4l5y8yHjNe8YaKCBLqtTwG5WPx5LrfFC0wfqrN82Q5BFc5jwTSfcxmesavhQijUfgUn+teDlEoIiGGsNmjlTdwkAeA/xqNoH1Pvd9f9Ch1gjWG/50bR11g7uNwy7FgCifHsY9jxOMOZNnPYyzuwJ5d0cuiFaQEJSWQOiMdcyXm6FM9UJFjvsa683Lr1JTlDukMDKNQ+XK/vWLr9JUkajoY1r3BPIf8KcLlsysMEVCR50c0g8eY0A4Ud4glLbfkE+r6hA6hpmOXVqy8IYyNJzqn1vhQe7f5xHZUjjwXchi+Zu+DC4XCwYnrJWdDCRWjgGmbEZOAuXx4nVpHktiGj6wp42LUcP14biQ1aOCtQofXDrn/smGzE0vsEdzkRe404VX+SUgKyNZVMICI2tsy7OpgOfyQDgh+oVeXFfNFC74p6ipOdOkotCwDvat7afvT8GxvdQtiGMl9kjH2tP5lc2WOhvV9cb6JRe3lBjP/PgZYGnC1D3GsgmiN42I+2wrHx6UI9kVIzukHKCi1xmKoH950ob5fs9kLdW3Yvc9Q4QMi6Vfn8BJyDUfrve7PY9FkKyu/y5k4d0/bLPmi1XZHVUCZqMy2mi2ZV8nyOwdfvd2I9Kb+TzUe9rhoyJeJEG9HRSKKJWoHTri79Hvkbveu8qUmA61NOkVlWVQNPkKM7uuOm9EDM4d2Kpj54o1aKTrLMF1WdMq1cFiLaDdbuDKeSZFJN81dQo53b8ulZbuGhGC/QEmf1tl/OF3RTEBCsFCxekBRT3Pgcq3AagpBVSSonK8sA8VY1RnWiQwv+vq6S8QYeVvDYLy9ppFeTqruMd5XteoDOPAgxAwu0mlhdr8xhNYdoz0E/PaBaeRfqzjIlwGUuHca7Ekvzn+X/Hco/tqvwGCy3niNiUnLU842vZ8QzpHf2e1T1w==
+       properties :
+        y : 145
+        width : 1061
+        height : 23
+        caption :
+         fr-FR : Destinataires CCI
+        anchor : 8
+        data_binding : PrepareMail.DestinataireCCI
+        accelerator_key : 65535
+        tab_order : 6
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : SAI_Date_envoi
+       identifier : 0x2c45c1cf877a3485
+       internal_properties : IQAAACAAAABQW7gggfIIx0ZJVQh29AjENlwcZoRNla+Od/qICPamE+6+D46CoMW01qAQowMoNAT+wt6Fvh7v3KfXc9OLkg73QWW2PXsjWsnP+UrgVNkOJK4EDL7zKRQsIfrLrIaMriZRxzjOOBZKStzJGXdPmyRI7muj4eX8fxAZbIOLeJfdxQ8TLKQPWXo3D/FrntnoZzNubO34JK1qWGLdhlAwbrneamGjPYFnE7piWLePm+LOPxDYoPagwLzz13JFqb+URkRTr1GBLU2/X6ukYHcV+ja73j84oR/IuRQc7FPLIDAw1moXHZ08m02lVAV0I940z4p36ha36S1XXOiyHy7p+eiYfpj0dVWwOs24aDYo+Ffl7k4fmTMh3pirV1Y0Uuj4FA4hN6sMoJyvkRvyPRBm8oyQzJzrmNUG9hWu0wHVkimfNjQut4D6kyHVhAyrZ6X6lJaXnD0erckx4SH+L56yUwQKQS+EFDQp907MnL7AIcJ3ldZi2GGeGmWCxRkp8iJdVs3wV2FnGQRkxzw/YxoSRZ5HXYMe2OoL+GwRMBJiGJ9WKW/raj5/7l5H10RGCrL7njDdS5SGlB7GruqFHS38PH9jxSeCPZ2gm5ANpELQ6x3qVDCwFwJb7Tp92TfwfF3BQHtjobHz0Z6sePDxK+oaPbvNlf93wqTZASyXmgX3hTLj3NTSTHZ6oRIlh3sVUaO0Edva4DmH2S0O5dmD7aJZv24gE23xBkIFz+8vG8KBno9s6ESv7V9Os9BG8IeDrJpQmILnTdyd79Odx+QuD8TPm/bn0maM/duxAOYfKAAqP00OyySp0+rB9L4CvJ2UvtuW7HPcspqbc0s4YDEktq9s6t9DX2tSME/FCIdiL3DrqjSWwaFeOGkrHI+qV75UIW3lMtVxP58PsRBVH4w6yKa19r1aH445vsb3ejWs514E5q2WiL2vbGb/hcl9ZoHqhSA0HUBaawDQBjhmz02isyr9oJMdM3Y+DfrApBpFn50U0rpLsLjHBEbtLI9js2qOkEiIOUIiNEnv7956wIrLgnL/kqRLH3PCGZ/5d3goWX5RdqkIXvZuGqdWe2C34hvSKFsD947bh3yU9mw1vC1aGD3MKR0rYK9RPBqgLcSK7lngCYYTJhuQT2PJ9uk8oj7YbUUoqtfDdvJ431mEyFcUIl51yQq3/n7nYPbUWqYN6/bXDTQgGxma2ZJt4GFJ8X2g+4RQFrjqieWQ+DW1js6fchNSyAotk6OzbG8aBDxL6RmzncJDJ0O5kh4AJibB9hT6bYfeRHLEM77hE3ztqAdWMmqW1wtpbSZIFFpD2D39EFFo9c18nk59bCPEOWqoHYiMfamytimPJ3Rxa/w42zCOkhXB9PiZmYD7SzSGKp9wT/cN/ZVcehqO1Zl4RT+CSTeoOpwc0vjuDofDdw==
+       properties :
+        y : 174
+        width : 846
+        height : 23
+        state : 4
+        caption :
+         fr-FR : Date envoi
+        anchor : 8
+        data_binding : PrepareMail.DateEnvoi
+        accelerator_key : 65535
+        tab_order : 7
+       type : 2
+       code_elements :
+        type_code : 3
+        p_codes :
+         -
+           type : 276
+           enabled : false
+         -
+           type : 277
+           enabled : false
+         -
+           type : 278
+           enabled : false
+         -
+           type : 338
+           enabled : false
+         -
+           type : 339
+           enabled : false
+     -
+       name : TT_Doc
+       identifier : 0x2c6d5eed39130476
+       internal_properties : IQAAACAAAADPIbZz1znUhZmd1EcQrkdx7d+ax0wnAdVqP+bVSfxaos2gnyYxcNlgawbE8XTC/77ulG3yXxfMT6CXUVxDTgkOwpPaeFwXskoFhGTO/nxxb0E3fa3W/F4sXFJi33ZC8RcbskC9AxQz6PXr+VIT98fVBgbOlbKo8q80K3zuqk29qf8ySAUP6zmEDX6gSGe1fSuEPyITUiWV1CgHtVkuvvzi8pY7Fk8PEPIL85nBFfESwhKD/R0IE0w/lNhR/gRlm/jAJ3X67amJ05+noUTgMlPsR5oYZIhXArPWCYMPc9sn7YR6et3yM5/T9pE8G1c02SFjlJ23uxNUjClj5rZdnPpntbWekRf/yo6TxbhcpY6spXcOQTi/B7H0u4mDjOInh/7DhM+RUog4sjr5pqZfSl26p+lX/4x/zYV0rTXC5Yj2z5LhM9pHwC8nWnpKyrmaQAq8jNJnixumY1szz822He2mjgoqdjI7lFlUwba3naIJbG/EzHcPPQrJBbHy5OlUwnuCNoLPrBqXH4sXkGAPkNEZbdZjvKL6CCnq2ahW7x0awZvun5Pm6lvCXA43czaCRqutklJ98jCaCAlfpIo2234qYj43PcVGCYIYf1+nUL2fYqQI8ZqosB9I3yABM9L7BSDYNTGZliqk50evx9mBj3MY9s9bvuGhHImGofHdIImp0T2TkGWbaY1Kl6dfBJsK0mWuK7HWRENzDep2QL1QCIaGNS7FmutYBb4HKkBRtPIvbar7cSZvmC5pfkawjVC0HmuI3eh/Y1JCxHANa7cc6wnRKbSj8ol/yvqvuDVQk2S0WhTKzRvlYukA3zWn5d6plVXl40tpDOv3mTEVh7eS+u6Rw8bholF7zA==
+       properties :
+        x : 99
+        y : 212
+        width : 956
+        height : 322
+        cursor_id : 32513
+        caption :
+         fr-FR : Traitement de texte
+        anchor : 10
+        tab_order : 8
+       type : 120
+       code_elements :
+        type_code : 147
+        p_codes : []
+    type : 40
+    code_elements :
+     type_code : 34
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x273afca111f3c66a
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACRi5NZ/n7jVjxhe3/9PImsxthGXyjcYandL+cPxtK5rw5HZKojJa17/lm1sBvv04pHySUb1+JVyBUZJd85UXrHcLsufzl4+BysEiwl7zXK8bq4NOEokv/YGU+S6SzCQEjUcA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     internal_properties : IQAAACAAAACCOgxT9x0pSa2Y3QTBrNWiT0fZnpxS0QVj5IqFpyswcs6Vb4WXaUrf8ec4sFAWRPc7pI9DSYCrQ9/apg7ak2cvy83hyzENzIhQ105PPlWS+uN08fob1BUx/oyO4BC1
+     code : |1+
+      // Résumé : Fenêtre fiche de saisie ou de modification d'un PrepareMail
+      // Syntaxe :
+      //FEN_Fiche_PrepareMail ( [<bFreeze> est booléen])
+      //
+      // Paramètres :
+      // 	bFreeze (booléen - valeur par défaut=0) : <indiquez ici le rôle de bFreeze>
+      // Valeur de retour :
+      // 	Aucune
+      //
+      // Exemple :
+      // Ouvre(Fen_Fiche_PrepareMail)
+      // Traitement automatique des erreurs :   afficher l'erreur, puis quitter ou relancer l'application
+      //
+      
+      PROCEDURE FEN_Fiche_PrepareMail(bFreeze is boolean=false)
+   -
+     code : |1+
+      // Affichage des enregistrements
+      FichierVersEcran()
+      MyDoc is a Document
+      MyDoc=PrepareMail.Corps
+      TT_Doc=MyDoc
+      SC_Fiche..Grayed=bFreeze
+      
+      // Valeur de retour par défaut
+      MaFenêtre..ValeurRenvoyée = Faux
+     type : 34
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : FEN_Fenêtre1
+resources :
+ string_res :
+  identifier : 0x1c45c1b00547bb7c
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAABn1/U9DuhkN7cOdcLXTgqUdg+WBfpW1qbUvfUnzjX9oiFMR4DyU2VsjiLMqZw8zOylM75EJOpT6wchXWYTZTBs8m8nSqmBWkiXAqlmXRWAR9eqKesxiroopA1Lc6vjn0zRfOKzsy0XFZ5oYzsA8EVZOszpobRvaBB+0ZdOKVPP3spYzDGcFP9cn35wlHV/JSFM4Sq77K7j5VW3Aq5zRAU7MrHof5cC

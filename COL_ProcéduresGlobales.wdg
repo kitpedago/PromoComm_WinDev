@@ -1,0 +1,815 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : COL_ProcéduresGlobales
+ major_version : 31
+ minor_version : 0
+ type : 7
+ description : ""
+ subtype : 0
+procedure_set :
+ identifier : 0x18d96cf206ba8cbc
+ internal_properties : IQAAACAAAAA/sPJK6oMXQvHe/6UcoDxmu24UStT77XAZeESItN6U1+tormzY
+ code_elements :
+  type_code : 31
+  p_codes : []
+  procedures :
+   -
+     name : Nz
+     procedure_id : 1790582513039374965
+     type_code : 15
+     code : |1+
+      PROCEDURE Nz(sVal)
+      IF sVal=Null THEN
+      	RESULT Null
+      ELSE
+      	RESULT sVal
+      END
+     type : 458752
+   -
+     name : DModify
+     procedure_id : 1830122733475063448
+     type_code : 15
+     code : |1+
+      PROCEDURE DModify(sDomain is string,sNewValue is string,sCriteria is string="") <sans pas a pas>
+      s is string
+      sdReq is data source
+      
+      s="UPDATE " + sDomain + " SET " + sNewValue
+      //s="UPDATE IN SELECT * FROM " + sDomain + " SET " + sNewValue
+      IF sCriteria<>"" THEN
+      	s+=" WHERE " + sCriteria
+      END
+      sdReq.ExecuteSQLQuery(hWithFilter,s)
+     type : 458752
+   -
+     name : DModify
+     procedure_id : 1830122733475063448
+     type_code : 15
+     code : |1-
+      procédure DModify(sdDomain is data source, tabSTabValue is array of string,sCriteria is string="") <no step into>
+      s is string
+      sdReq is data source
+      
+      s="UPDATE " + sdDomain..Name + " SET " + tabSTabValue.ToString(", ")
+      
+      
+      //s="UPDATE IN SELECT * FROM " + sDomain + " SET " + sNewValue
+      IF sCriteria<>"" THEN
+      	s+=" WHERE " + sCriteria
+      END
+      
+      sdReq.ExecuteSQLQuery(hWithFilter,s)
+      IF HErrorInfo()<>"" THEN
+      	<COMPILE IF ConfigurationType=WindowsApplication>
+      		Warning("Error DModify " + CRLF + s + crlf + HErrorInfo())
+      	<END>
+      	
+      	//IF gnDebugLevel>0 THEN STOP
+      END
+     type : 458754
+   -
+     name : DModify
+     procedure_id : 1830122733475063448
+     type_code : 15
+     code : |1-
+      PROCEDURE DModify(sdDomain is data source,sNewValue is string,sCriteria is string="") <sans pas a pas>
+      s is string
+      sdReq is data source
+      
+      s="UPDATE " + sdDomain..Name + " SET " + sNewValue
+      //s="UPDATE IN SELECT * FROM " + sDomain + " SET " + sNewValue
+      IF sCriteria<>"" THEN
+      	s+=" WHERE " + sCriteria
+      END
+      
+      sdReq.ExecuteSQLQuery(hWithFilter,s)
+      IF HErrorInfo()<>"" THEN
+      	<COMPILE IF ConfigurationType=WindowsApplication>
+      		Warning("Error DModify " + CRLF + s + crlf + HErrorInfo())
+      	<END>
+      	
+      	//IF gnDebugLevel>0 THEN STOP
+      END
+     type : 458753
+   -
+     name : QueryToExcel
+     procedure_id : 1866890157510529375
+     type_code : 15
+     code : |1+
+      Procédure QueryToExcel(sdReq is data source,sXLFullPath is string)
+      
+      xlsExport is a xlsDocument
+      xlsExport.AddWorksheet("Feuil1")
+      xlsCurrentWorksheet(xlsExport,1)
+      
+      sRubriques is string = sdReq.ListItem()
+      for each string sRub,nPos,nColonne of sRubriques SEPARATED BY CR
+      	xlsExport[1,nColonne] = sRub
+      	//Trace(sRub + " " + {"sdReq."+sRub}..Type)
+      end
+      
+      nLigne is int = 2
+      vVal is variant
+      
+      FOR EACH sdReq
+      	for each string sRub,nPos,nColonne of sRubriques SEPARATED BY CR
+      		vVal= {"sdReq."+sRub}
+      		if sRub="PreviLivraisionRDVHeure" then
+      //			STOP
+      			//trace({"sdReq."+sRub}..Type) 		
+      		END
+      		switch  {"sdReq."+sRub}..Type
+      			case 24 // date
+      				if vVal<>"0000000000000000" then
+      					vVal= DateToString(vVal, "JJ/MM/AAAA")
+      				end
+      			case 11
+      				if vVal<>"0000" and vVal<>"" then
+      					vVal= TimeToString(vVal, "HH:MM")
+      				END
+      			OTHER CASE
+      				
+      		END
+      		xlsExport[nLigne,nColonne] = vVal
+      	end
+      	nLigne ++
+      end
+      
+      result xlsExport.Save(sXLFullPath)
+     type : 458752
+   -
+     name : XL_ArrayToListObject
+     procedure_id : 1868001441632969502
+     type_code : 15
+     code : |1+
+      Procédure XL_ArrayToListObject(sClasseurExcel is string)
+      // Classe de pilotage de Excel
+      gpclExcel is object dynamic cexcel
+      
+      
+      // Allocation de l'objet Excel
+      gpclExcel = new CExcel(True)
+      
+      gpclExcel:OuvrirClasseur(sClasseurExcel)
+      
+     type : 458752
+   -
+     name : DLookup
+     procedure_id : 1885891354864083671
+     type_code : 15
+     code : |1+
+      Procédure DLookup(local sExpr is string, local sDomain is string, local sCriteria is string="") <no step into>
+      s is string
+      sdReqLookup is data source
+      
+      s="SELECT " + sExpr +" As Valeur FROM " + sDomain
+      if sCriteria<>"" then
+      	s+=" WHERE " + sCriteria
+      end
+      sdReqLookup.ExecuteSQLQuery(s)
+      sdReqLookup.ReadFirst()
+      result sdReqLookup.Valeur
+      
+     type : 458752
+   -
+     name : DCount
+     procedure_id : 1885892123663277395
+     type_code : 15
+     code : |1+
+      Procédure DCount(sExpr is string, sDomain is string, sCriteria is string="")
+      s is string
+      sdReqCount is data source
+      
+      s="SELECT Count(" + sExpr + ") As Nb FROM " + sDomain
+      if sCriteria<>"" then
+      	s+=" WHERE " + sCriteria
+      end
+      sdReqCount.ExecuteSQLQuery(s)
+      sdReqCount.ReadFirst()
+      result sdReqCount.nb	
+     type : 458752
+   -
+     name : DSum
+     procedure_id : 1933820453962291722
+     type_code : 15
+     code : |1-
+      Procédure DSum(sExpr is string, sDomain is string, sCriteria is string="") <sans pas à pas>
+      s is string
+      sdReqSum is data source
+      
+      s="SELECT SUM(" + sExpr + ") As Valeur FROM " + sDomain
+      if sCriteria<>"" then
+      	s+=" WHERE " + sCriteria
+      end
+      sdReqSum.ExecuteSQLQuery(s)
+      sdReqSum.ReadFirst()
+      result sdReqSum.Valeur
+     type : 458752
+   -
+     name : LoadDataList
+     procedure_id : 1915521174553536488
+     type_code : 15
+     code : |1-
+      Procédure LoadDataList()
+      
+      gtabTypeBatimentStade.DeleteAll()
+      gtaReserveType.DeleteAll()
+      gtabBanqueActionType.DeleteAll()
+      gtabGarantieEmpruntActionType.DeleteAll()
+      gtaAvancement.DeleteAll()
+      gtabCiviliteCourt.DeleteAll()
+      gtabCivilite.DeleteAll()
+      gtabGestionnaireSCCV.DeleteAll()
+      gtabPartenariat.DeleteAll()
+      gtabPrestataireMission.DeleteAll()
+      gtabPrestataireOperation.DeleteAll()
+      gtabMoyenDePaiement.DeleteAll()
+      gtabCategorieFrais.DeleteAll()
+      gtabIndextaux.DeleteAll()
+      gtabListeFinPret.DeleteAll()
+      gtabBanque.DeleteAll()
+      gtabTypeFinancement.DeleteAll()
+      gtabActionAlerte.DeleteAll()
+      gtabOrganismeGarantieEmprunt.DeleteAll()
+      gtabMotifClauseParticuliereComm.DeleteAll()
+      gtabNatureAchat.DeleteAll()
+      gtabOrganismeAgrement.DeleteAll()
+      gtabBanqueCourtage.DeleteAll()
+      gtabUsageFrais.DeleteAll()
+      gtabDomaineStadeAvancement.DeleteAll()
+      gtabTypeMission.DeleteAll()
+      gtabPeriodeTauxGFA.DeleteAll()
+      gtabTabActionFinGFAType.DeleteAll()
+      gtabStatutApportPromoteurGFA.DeleteAll()
+      
+      gtabDecalageUniteTemps.DeleteAll()
+      gtabListeStatutPartSociale.DeleteAll()
+      
+      FOR EACH TypeBatimentStade
+      	gclMyTypeBatimentStade = new MTypeBatimentStade
+      	FileToMemory(gclMyTypeBatimentStade, TypeBatimentStade)
+      	gtabTypeBatimentStade[gclMyTypeBatimentStade.m_nIDTypeBatiment + ";" + gclMyTypeBatimentStade.m_nIDListeAvancement]=gclMyTypeBatimentStade
+      end
+      
+      FOR EACH ReserveType
+      	MyIDItem.nID								= ReserveType.IDReserveType
+      	MyIDItem.sLibelle							= ReserveType.Libelle
+      	gtaReserveType[ReserveType.IDReserveType]	= MyIDItem
+      end
+      
+      MyIDItem.nID		= Null
+      MyIDItem.sLibelle	= ""
+      gtabBanqueActionType.Add(MyIDItem)
+      FOR EACH BanqueActionType
+      	MyIDItem.nID		= BanqueActionType.IDBanqueActionType
+      	MyIDItem.sLibelle	= BanqueActionType.Libelle
+      	gtabBanqueActionType.Add(MyIDItem)
+      end
+      
+      MyIDItem.nID		= Null
+      MyIDItem.sLibelle	= ""
+      gtabGarantieEmpruntActionType.Add(MyIDItem)
+      FOR EACH GarantieEmpruntActionType
+      	MyIDItem.nID		= GarantieEmpruntActionType.IDGarantieEmpruntActionType
+      	MyIDItem.sLibelle	= GarantieEmpruntActionType.Libelle
+      	gtabGarantieEmpruntActionType.Add(MyIDItem)
+      end
+      //HCreationIfNotFound("*")
+      
+      FOR EACH Avancement
+      	FileToMemory(gclMyAvancement,Avancement)
+      	gtaAvancement[Avancement.Code]=gclMyAvancement
+      	gtabAvancement.Add(gclMyAvancement)
+      end
+      
+      FOR EACH DecalageUniteTemps
+      	MyIDItem.nID								= DecalageUniteTemps.IDDecalageUniteTemps
+      	MyIDItem.sLibelle							= DecalageUniteTemps.Libelle
+      	gtabDecalageUniteTemps.add(MyIDItem)
+      end
+      
+      FOR EACH Civilite
+      	MyIDItem.nID							= Civilite.IDCivilite
+      	MyIDItem.sLibelle						= Civilite.LibelleCourt
+      	gtabCiviliteCourt[Civilite.IDCivilite]	= MyIDItem
+      	gtabCivilite.Add(MyIDItem)
+      end
+      
+      FOR EACH StatutPartSociale
+      	MyIDItem.nID							= StatutPartSociale.IDStatutPartSociale
+      	MyIDItem.sLibelle						= StatutPartSociale.Libelle
+      	gtabListeStatutPartSociale.Add(MyIDItem)
+      end
+      
+      GestionnaireSCCV.ReadFirst()
+      while not GestionnaireSCCV.out()
+      	MyIDItem.nID							= GestionnaireSCCV.IDGestionnaireSCCV
+      	MyIDItem.sLibelle						= GestionnaireSCCV.Libelle
+      	gtabGestionnaireSCCV.Add(MyIDItem)
+      	GestionnaireSCCV.ReadNext()
+      END
+      
+      Partenariat.ReadFirst()
+      while not Partenariat.Out()
+      	MyIDItem.nID							= Partenariat.IDPartenariat
+      	MyIDItem.sLibelle						= Partenariat.Libelle
+      	gtabPartenariat.Add(MyIDItem)
+      	Partenariat.ReadNext()
+      END
+      
+      Prestataire.ReadFirst()
+      MyIDItem.nID							= Null
+      MyIDItem.sLibelle						= ""
+      gtabPrestataireMission.Add(MyIDItem)
+      gtabPrestataireOperation.Add(MyIDItem)
+      while not Prestataire.Out()
+      	MyIDItem.nID							= Prestataire.IDPrestataire
+      	MyIDItem.sLibelle						= Upper(Prestataire.Libelle)
+      	if Prestataire.AfficherMission then
+      		gtabPrestataireMission.Add(MyIDItem)
+      	end
+      	if Prestataire.AfficherOperation then
+      		gtabPrestataireOperation.Add(MyIDItem)
+      	END
+      	Prestataire.ReadNext()
+      END
+      
+      Periodicite.ReadFirst()
+      while not Periodicite.Out()
+      	MyIDItem.sCode							= Periodicite.CodePeriodicite
+      	MyIDItem.sLibelle						= Periodicite.CodePeriodicite
+      	gtabPeriodicite.Add(MyIDItem)
+      	Periodicite.ReadNext()
+      END
+      
+      MotifRemunerationAssocie.ReadFirst()
+      while not MotifRemunerationAssocie.Out()
+      	MyIDItem.nID							= MotifRemunerationAssocie.IDMotifRemunerationAssocie
+      	MyIDItem.sLibelle						= MotifRemunerationAssocie.Libelle
+      	gtabMotifRemunerationAssocie.Add(MyIDItem)
+      	MotifRemunerationAssocie.ReadNext()
+      END
+      
+      MyIDItem.nID							= 0
+      MyIDItem.sLibelle						= ""
+      gtabEquipePersonne.Add(MyIDItem)
+      EquipePersonne.ReadFirst()
+      while not EquipePersonne.Out()
+      	MyIDItem.nID							= EquipePersonne.IDEquipePersonne
+      	MyIDItem.sLibelle						= EquipePersonne.Libelle
+      	gtabEquipePersonne.Add(MyIDItem)
+      	EquipePersonne.ReadNext()
+      END
+      
+      MoyenDePaiement.ReadFirst()
+      while not MoyenDePaiement.Out()
+      	MyIDItem.nID							= MoyenDePaiement.IDMoyenDePaiement
+      	MyIDItem.sLibelle						= MoyenDePaiement.Libelle
+      	gtabMoyenDePaiement.Add(MyIDItem)
+      	MoyenDePaiement.ReadNext()
+      END
+      
+      CategorieFrais.ReadFirst()
+      while not CategorieFrais.Out()
+      	MyIDItem.nID							= CategorieFrais.IDCategorieFrais
+      	MyIDItem.sLibelle						= CategorieFrais.Libelle
+      	gtabCategorieFrais.Add(MyIDItem)
+      	CategorieFrais.ReadNext()
+      END
+      gtabCategorieFrais.sort(asMember,"sLibelle")
+      
+      
+      MyIDItem.nID							= Null
+      MyIDItem.sLibelle						= ""
+      gtabIndextaux.Add(MyIDItem)
+      Indextaux.ReadFirst()
+      while not Indextaux.Out()
+      	MyIDItem.nID							= Indextaux.IDIndextaux
+      	MyIDItem.sLibelle						= Indextaux.Libelle
+      	gtabIndextaux.Add(MyIDItem)
+      	Indextaux.ReadNext()
+      END
+      gtabIndextaux.Sort(asMember,"sLibelle")
+      
+      MyIDItem.nID							= Null
+      MyIDItem.sLibelle						= ""
+      gtabListeFinPret.Add(MyIDItem)
+      for EACH ListeFinPret
+      	MyIDItem.nID							= ListeFinPret.IDFinPret
+      	MyIDItem.sLibelle						= ListeFinPret.Libelle
+      	gtabListeFinPret.Add(MyIDItem)
+      END
+      
+      for EACH banque
+      	MyIDItem.nID							= Banque.IDBanque
+      	MyIDItem.sLibelle						= Banque.Libelle
+      	gtabBanque.Add(MyIDItem)
+      END
+      gtabBanque.Sort(asMember,"sLibelle")
+      
+      FOR EACH TypeFinancement
+      	MyIDItem.nID							= TypeFinancement.IDTypeFinancement
+      	MyIDItem.sLibelle						= TypeFinancement.Libelle
+      	gtabTypeFinancement.Add(MyIDItem)
+      END
+      gtabTypeFinancement.Sort(asMember,"sLibelle")
+      
+      FOR EACH ActionAlerte
+      	MyIDItem.nID							= ActionAlerte.IDActionAlerte
+      	MyIDItem.sLibelle						= ActionAlerte.Libelle
+      	gtabActionAlerte.Add(MyIDItem)
+      END
+      gtabActionAlerte.Sort(asMember,"sLibelle")
+      
+      FOR EACH OrganismeGarantieEmprunt
+      	MyIDItem.nID							= OrganismeGarantieEmprunt.IDOrganismeGarantieEmprunt
+      	MyIDItem.sLibelle						= OrganismeGarantieEmprunt.Libelle
+      	gtabOrganismeGarantieEmprunt.Add(MyIDItem)
+      end
+      gtabOrganismeGarantieEmprunt.Sort(asMember,"sLibelle")
+      
+      FOR EACH MotifClauseParticuliereComm
+      	MyIDItem.nID							= MotifClauseParticuliereComm.IDMotifClauseParticuliereComm
+      	MyIDItem.sLibelle						= MotifClauseParticuliereComm.Libelle
+      	gtabMotifClauseParticuliereComm.Add(MyIDItem)
+      end
+      gtabMotifClauseParticuliereComm.Sort(asMember,"sLibelle")
+      
+      FOR EACH NatureAchat
+      	MyIDItem.nID							= NatureAchat.IDNatureAchat
+      	MyIDItem.sLibelle						= NatureAchat.Libelle
+      	gtabNatureAchat.Add(MyIDItem)
+      end
+      gtabNatureAchat.Sort(asMember,"sLibelle")
+      
+      FOR EACH OrganismeAgrement
+      	MyIDItem.nID							= OrganismeAgrement.IDOrganismeAgrement
+      	MyIDItem.sLibelle						= OrganismeAgrement.Libelle
+      	gtabOrganismeAgrement.Add(MyIDItem)
+      end
+      gtabOrganismeAgrement.Sort(asMember,"sLibelle")
+      
+      FOR EACH BanqueCourtage
+      	MyIDItem.nID							= BanqueCourtage.IDBanqueCourtage
+      	MyIDItem.sLibelle						= BanqueCourtage.Libelle
+      	gtabBanqueCourtage.Add(MyIDItem)
+      end
+      gtabBanqueCourtage.Sort(asMember,"sLibelle")
+      
+      FOR EACH UsageFrais
+      	MyIDItem.nID							= UsageFrais.IDUsageFrais
+      	MyIDItem.sLibelle						= UsageFrais.Libelle
+      	gtabUsageFrais.Add(MyIDItem)
+      end
+      
+      FOR EACH DomaineStadeAvancement
+      	MyIDItem.sCode							= DomaineStadeAvancement.CodeDomaineStadeAvancement
+      	MyIDItem.sLibelle						= DomaineStadeAvancement.CodeDomaineStadeAvancement
+      	gtabDomaineStadeAvancement.Add(MyIDItem)
+      end
+      
+      FOR EACH Typemission
+      	MyIDItem.nID							= TypeMission.IDTypeMission
+      	MyIDItem.sLibelle						= TypeMission.Libelle
+      	gtabTypeMission.Add(MyIDItem)
+      end
+      gtabTypeMission.Sort(asMember,"sLibelle")
+      
+      FOR EACH PeriodeTauxGFA
+      	MyIDItem.nID							= PeriodeTauxGFA.IDPeriodeTauxGFA
+      	MyIDItem.sLibelle						= PeriodeTauxGFA.Libelle
+      	gtabPeriodeTauxGFA.Add(MyIDItem)
+      end
+      
+      FOR EACH ActionFinGFAType
+      	MyIDItem.nID							= ActionFinGFAType.IDActionFinGFAType
+      	MyIDItem.sLibelle						= ActionFinGFAType.Libelle
+      	gtabTabActionFinGFAType.Add(MyIDItem)
+      end
+      
+      FOR EACH StatutApportPromoteurGFA
+      	MyIDItem.nID							= StatutApportPromoteurGFA.IDStatutApportPromoteurGFA
+      	MyIDItem.sLibelle						= StatutApportPromoteurGFA.Libelle
+      	gtabStatutApportPromoteurGFA.Add(MyIDItem)
+      end
+      
+      
+      LoadInterlocuteurNotaire()
+     type : 458752
+   -
+     name : LoadInterlocuteurNotaire
+     procedure_id : 1437388411638839541
+     type_code : 15
+     code : |1-
+      procedure LoadInterlocuteurNotaire()
+      gtabInterlocuteurNotaire.DeleteAll()
+      gtabFonctionInterlocateurNotaire.DeleteAll()
+      
+      REQ_InterlocuteurNotaire.ExecuteQuery()
+      MyIDItem.nID		= Null
+      MyIDItem.sLibelle	= ""
+      gtabInterlocuteurNotaire.Add(MyIDItem)
+      FOR EACH REQ_InterlocuteurNotaire    
+      	MyIDItem.nID		= REQ_InterlocuteurNotaire.IDInterlocuteurNotaire
+      	MyIDItem.sLibelle	= REQ_InterlocuteurNotaire.NomComplet
+      	gtabInterlocuteurNotaire.Add(MyIDItem)
+      end
+      gtabInterlocuteurNotaire.Sort(asMember,"sLibelle")
+      
+      FOR EACH FonctionInterlocuteurNotaire  
+      	MyIDItem.nID							= FonctionInterlocuteurNotaire.IDFonctionInterlocuteurNotaire
+      	MyIDItem.sLibelle						= FonctionInterlocuteurNotaire.Libelle
+      	gtabFonctionInterlocateurNotaire.Add(MyIDItem)
+      end
+      gtabFonctionInterlocateurNotaire.Sort(asMember,"sLibelle")
+     type : 458752
+   -
+     name : ChargeDOpToString
+     procedure_id : 1916708458153140278
+     type_code : 15
+     code : |1+
+      Procédure ChargeDOpToString(IDOperation is int, bWithEMail is boolean = False)
+      rst is data source
+      s is string="-"
+      
+      rst.ExecuteSQLQuery("SELECT * FROM Operation_ChargeOpe WHERE IDOperation=" + IDOperation + " AND Jusquau IS NOT NULL")
+      
+      for each rst
+      	s = s + rst.NomPrenom + ", "
+      	if bWithEMail then
+      		s = s + " <" + rst.Email + ">"
+      	end
+      	if s.Length() > 0 then
+      		s = s.Left(s.Length() - 2)
+      	end
+      end	
+      result s
+      
+     type : 458752
+   -
+     name : CalculMontantHT
+     procedure_id : 2024269690695464011
+     type_code : 15
+     code : |1+
+      
+      PROCEDURE CalculMontantHT(local moMontantTTC is currency, local rTxTVA is real)
+      
+      result round(moMontantTTC/(1+rTxTVA),2)
+      
+     type : 458752
+   -
+     name : CalculRemise
+     procedure_id : 2024274741578966492
+     type_code : 15
+     code : |1+
+      //
+      Procédure CalculRemise(moPrixVenteTTC is currency, moPrixVenteReelTTC is currency)
+      
+      result moPrixVenteTTC-moPrixVenteReelTTC
+      
+     type : 458752
+   -
+     name : CommercialisationEnCours
+     procedure_id : 2039274274960533609
+     type_code : 15
+     group : 1
+     code : |1-
+      Procédure CommercialisationEnCours(local nIDLot is int on 8 bytes) : int on 8 bytes
+      nLast_IDCommercialisation is int on 8 bytes
+      
+      REQ_IDCommercialisation_courante.ParamIDLot=nIDLot
+      REQ_IDCommercialisation_courante.ExecuteQuery()
+      
+      FOR EACH REQ_IDCommercialisation_courante
+      	if REQ_IDCommercialisation_courante.Evenement<>EVENEMENT_ACTE and REQ_IDCommercialisation_courante.Evenement<>EVENEMENT_ANNULATION then
+      		nLast_IDCommercialisation=REQ_IDCommercialisation_courante.IDCommercialisation
+      	else
+      		nLast_IDCommercialisation=0
+      	END
+      END
+      result nLast_IDCommercialisation
+     type : 458752
+   -
+     name : DateJour
+     procedure_id : 2065397395524756826
+     type_code : 15
+     code : |1+
+      PROCEDURE DateJour() <business logic>
+      
+      result Today()
+      
+     type : 458752
+   -
+     name : MAJ_Commercialisation
+     procedure_id : 2070426527516368257
+     type_code : 15
+     code : |1+
+      PROCEDURE MAJ_Commercialisation(local nIDCommercialisation is int)
+      
+      sPhrase is string = TMAToString(nIDCommercialisation)
+      sSolde is string = TMASolde(nIDCommercialisation)
+      
+      if sPhrase="" then
+      	sSolde=""
+      END
+      DModify("Commercialisation","TMAMailingListeDevis='" + sPhrase + "', TMAMailingSolde='" + sSolde + "'", "IDCommercialisation=" + nIDCommercialisation)
+     type : 458752
+   -
+     name : TMASolde
+     procedure_id : 2070426798099371436
+     type_code : 15
+     code : |1+
+      procédure TMASolde(local IDCommercialisation is int on 8 bytes)
+      
+      result NumToString(DSum("MontantDevis", "TMA", "IDCommercialisation=" + IDCommercialisation)-DSum("MontantVersement1", "TMA", "IDCommercialisation=" + IDCommercialisation)-DSum("MontantVersement2", "TMA", "IDCommercialisation=" + IDCommercialisation), "0,2fS") + " €" 
+     type : 458752
+   -
+     name : TMAToString
+     procedure_id : 2070426974193071634
+     type_code : 15
+     code : |1+
+      Procédure TMAToString(local IDCommercialisation is int on 8 bytes)
+      sdReqComm is data source <description=TMA>
+      s is string
+      NumDevis is int
+      
+      NumDevis = 1
+      
+      sdReqComm.ExecuteSQLQuery("SELECT * FROM TMA WHERE IDCommercialisation=" + IDCommercialisation)
+      
+      FOR EACH sdReqComm 
+      	//if sdReqComm.MontantVersement1 > 0 then
+      	s = s + "Devis n°" + NumDevis + " de " + NumToString(sdReqComm.MontantDevis,"0,2fS") + " €"
+      	if sdReqComm.RefDevis<>"" then
+      		s = s + " (" + sdReqComm.RefDevis + ")"
+      	END
+      	s = s + ", solde dû " + NumToString(sdReqComm.MontantDevis-sdReqComm.MontantVersement1-sdReqComm.MontantVersement2,"0,2fS") + " €" + CR
+      	//end
+      	NumDevis = NumDevis + 1
+      end
+      if s.Length() <> 0 then
+      	s = s.Left(s.Length() - 2)
+      end
+      
+      result s
+      
+     type : 458752
+   -
+     name : GenerateFileNameReserve
+     procedure_id : 2078853656917660465
+     type_code : 15
+     code : |1+
+      Procédure GenerateFileNameReserve(local sPath is string, local sEntreprise is string, local sOperation is string, local postfix is string="")
+      sRetour is string
+      
+      sRetour = sPath + ["\"] + sEntreprise + "_reserves-mensuelles-restantes-a-lever_au-" + DateToString(DateSys(), "dd-mm-yyyy") + "_" + sOperation 
+      if postfix<>"" then
+      	sRetour+=postfix
+      END
+      sRetour+=".PDF"
+      
+      result sRetour
+     type : 458752
+   -
+     name : NextCodeReserve
+     procedure_id : 2161592362330522588
+     type_code : 15
+     code : |1+
+      procédure NextCodeReserve(local nIDLot is int on 8 bytes) : string
+      sLastCode is string
+      nNextCode is int = 0
+      sGauche is string
+      sDroite is string
+      sNbCar is string
+      
+      reqMaxLenCode is sql query = 
+      [
+      	SELECT Max(Len([reservecode])) AS NbCar<§cs:3§>
+      	FROM Reserve<§cs:3§>
+      	WHERE Reserve.IDLot={paramIDLot} <§cs:3§>
+      ]
+      reqMaxLenCode.paramIDLot=nIDLot
+      reqMaxLenCode.ExecuteQuery()
+      reqMaxLenCode.ReadFirst()
+      sNbCar=reqMaxLenCode.NbCar
+      
+      
+      reqCode is SQL query = 
+      [
+      	SELECT Max(reserve.ReserveCode) as LastCode<§cs:3§>
+      	FROM Reserve<§cs:3§>
+      	WHERE reserve.IDLot={paramIDLot}	<§cs:3§>
+      	and len(ReserveCode)={paramNbCar}<§cs:3§>
+      ]
+      reqCode.paramIDLot=nIDLot
+      reqCode.paramNbCar=sNbCar
+      reqCode.ExecuteQuery()
+      reqCode.ReadFirst()
+      
+      sLastCode=reqCode.LastCode
+      
+      nPos is int = sLastCode.Position("/",0,FromEnd)
+      sDroite = sLastCode.Middle(nPos+1)
+      sGauche = sLastCode.left(nPos)
+      if IsNumeric(sDroite) then
+      	nNextCode=sDroite
+      	nNextCode++
+      	result sGauche + NumToString(nNextCode, "02d")
+      END
+      result ""
+      
+     type : 458752
+   -
+     name : LibelleAquereur
+     procedure_id : 1157438517425785038
+     type_code : 15
+     code : |1+
+      procedure LibelleAquereur(local sNom1 is string, local sNom2 is string, local sPrenom1 is string, local sPrenom2 is string, local nIDCivilite1 is int, local nIDCivilite2 is int, local sRS is string="") : string
+      sRetour is string
+      
+      if nIDCivilite1>0 then
+      	sRetour = gtabCiviliteCourt[nIDCivilite1].sLibelle
+      end
+      if nIDCivilite1>0 and nIDCivilite2>0 then
+      	sRetour += "et" 
+      end
+      if nIDCivilite2>0 then
+      	sRetour += gtabCiviliteCourt[nIDCivilite2].sLibelle
+      end
+      if nIDCivilite1>0 OR nIDCivilite2>0 then
+      	sRetour += " " 
+      end
+      
+      if sNom2<>"" and sNom1<>sNom2 then
+      	sRetour += sNom1 + " " + sPrenom1 + " et " + sNom2 + " " + sPrenom2
+      else if sPrenom2<>"" then
+      	sRetour += sNom1 + " " + sPrenom1 + " " + sPrenom2
+      else
+      	sRetour += sNom1 + " " + sPrenom1
+      END
+      if sRS<>"" THEN
+      	sRetour+= " " + sRS
+      END
+      
+      sRetour=sRetour.NoSpace()
+      return sRetour
+      
+     type : 458752
+   -
+     name : ArrayToStringAnd
+     procedure_id : 1164679458627223754
+     type_code : 15
+     code : |1+
+      procedure ArrayToStringAnd(tabArray is array of string)
+      
+      nPass is int=1
+      nTot is int = tabArray.count()
+      sRetour is string
+      
+      for each e in tabArray
+      	sRetour+=e
+      	if nPass+1=nTot THEN
+      		sRetour +=" et "
+      	else if nPass<>nTot then
+      		sRetour+=", "
+      	END
+      	nPass++
+      END
+      
+      result sRetour
+     type : 458752
+   -
+     name : EchapSQL
+     procedure_id : 1164999850331849679
+     type_code : 15
+     code : |1+
+      procedure EchapSQL(local sTxt is string)
+      
+      result sTxt.Replace("'", "' + '''' + '")
+     type : 458752
+   -
+     name : NextID
+     procedure_id : 1258013100918899947
+     type_code : 15
+     code : |1+
+      procedure NextID(sLeFichier is string)
+      
+      sReq is string ="SELECT MAX(ID" + sLeFichier + ") As Maxi FROM " + sLeFichier
+      sdMyReq is data source
+      sdMyReq.ExecuteSQLQuery(sReq)
+      
+      return sdMyReq.Maxi + 1
+      
+     type : 458752
+  procedure_templates : []
+  property_templates : []
+ code_parameters :
+  internal_properties : IQAAACAAAAAFPuXd7fBX1/SiDTB6sHrfMZ5LqScVEUxNStUfcDtxIwFPEz+iD9Gkb2T8
+  original_name : COL_SansNom1
+resources :
+ string_res :
+  identifier : 0x18d96cf206b98cbc
+  internal_properties : IQAAACAAAABIHuZaAXJSMMdsH1inoYVK5dFk/flpf9mTTRxUzjOZ6l8XnvSnO9Iw3g==
+custom_note :
+ internal_properties : IQAAACAAAADHMJbkzjYofeIDmEvswFy+SzkIk5HN+Jrst5U0+JApjeCrL9+4Iw==

@@ -1,0 +1,658 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Menu
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Menu
+ identifier : 0x282a1c9d23d009e1
+ internal_properties : IQAAACAAAADpwtLXBoDW3qgUjSRQNjiOarAliad+7of1d7SPgfhBxjxlKLDvUZ+dp9aE6OINK02QcYpENSGZ4JUrtV5w+FGuBru/bv99CqFi3ddP3rLJq/3HlaJskPqk0UwjAb1FGjU+LZfXtvU6Keva6MfhBpXnU/il1oktTPG7BrgxbE8bz3CjCBKTIs3HDb/CwyqfWQNTj6gfQvJOhXpJ2OQ2gO9DLWN/0fa/QR+1IoAjZ6q3ztIMINR2PMv+yr2nL+umR61kE07aJSvw/Dp9NcfeEOd2Cti4FxsafTN7G7q0CihRvqP5Ej+iivzmzf7/jnDw4lfULMfIBeU+rbinUFzfg2NeZz4X6byn7qYOTX94N5hMAUSGN06F266ojFnLhPjBV/xFho3rxiLOXQPj1HMOSDTor7e3FR7cJnVFrJMIU7aveZ9tzBKfjohZgK4uuKlmjw54VU3IG25FhngtSGvRXMH98cQNzFRwKt2fJYN8i209RNm+NwyL+9uzpHsN0xrrQ/B81BZ8h+d4gmUjOncmJmJqjfN8DDORAN3twSCONVtChO/3y31KO0tHs2NUwLBdWrOhuv2Ch7jc6bsM0QU8sXvJUyA4dz+Tr891B6wW9ErcfKWEd4Np9jJUsobNrYGeIxPd7+KOp3UcHN0l2BAmwYieSpTX9YGrzRbrarjhOqUMBZPS+fV/d0u8BMrZCf0whe+DOXA/Ax8mR49tccP++Or8bQ==
+ properties :
+  width : 929
+  height : 600
+  widthClient : 927
+  heightClient : 568
+ controls :
+  -
+    name : TDB_Menu
+    identifier : 0x282a1c9d23d109f1
+    internal_properties : IQAAACAAAADWg4ZxxXbb7LO/zaNjtAk7PowXbiZl8qP2kw9Ae/UoLn79KgUwsb3v7FIu1grZx79s23TbOeHsTyEy2OixWcSBbx7oLRn9WHjoKNPWVh64QDzcZlQnyNa3Tnyxmx5fa2FFgGeeuqyv1ygZhjPm+YES92txnUKEKAISvpdnx6EC00Z5R+TrHssB8jncy4ElI4bRcWPq+1C5DmxE8VrKjeOa1k1fD9hZ7lCG69XfYjviNdDzl8z3skyEZISoL6LchiR+O7sftc2BWP0LBEv/wlDS6nnWN7GUgSKQHc9/1Lqy2pZMoVC035B+bX13ypXNskvt0X6hkFs68t1VaLAoZBiiZxtEYQTHaqGftyQY8xCn6OK2Bob9MCe4ghmSFQpadjLjd0KLbOcNifIbBY8SfrTFaQmBrHq6ruE1HEkRj3zyePpO8zD7Mgh5F2DMmKM40WKiWvBlb/CbvXayfo813CewuFjaE+6lERvyin7qK3gfxEChNhTqhHQOQkitwJPpxBP5CZ0C/53oT7SWjDoxk1SLFZsS3a4oC55s9KNH2mwZZra5WnrtZqGihpFaRMLMG6HDqRK9R+T2tDjG6kOQX0h6QluY/Qm2/EFOcmZ0KFwVpe49arx1b9HCcm1pRPsREZ5Y/wxNmIhIWuP827FjhgU8qYbzurFyCPZcC/BdubHX5NQQP9oAhCTNlKdVAa1UejJhtSEQx8iC4glwPe7K136QaoW4PuaIKqVrUu+SRUC0ygQC7OiCxV7xNA2m00+tFCIxLMrwI01oj2teOkLxXyrvpWpioiOCjFPeBTC7CT82/c6VZGxs53/1/QZ97nlHn0E8JHkxpJQ7rcGlr+WY4Y/SLu2PtOyPo3YTS4oB+tF143Y4c9q6fBO/0qgVZrST7W1RQ9h/Kqnfn2EsuwVXQCw/l3+QJ8ic5VjykkhtWoDXa3+WzRnqXpcfV0UlGZ3PRJFkApB9+dOo9UAh+QPngtdY
+    properties :
+     x : 141
+     y : 179
+     width : 780
+     height : 383
+     caption :
+      fr-FR : Tableau de bord
+     anchor : 10
+     tab_order : 1
+    widgets : []
+    type : 111
+    code_elements :
+     type_code : 134
+     p_codes :
+      -
+        code : |1+
+         PROCEDURE AjoutWidget(Widget est un Champ)
+        type : 194
+      -
+        code : |1+
+         PROCEDURE SuppressionWidget(Widget est un Champ)
+        type : 195
+      -
+        code : |1+
+         PROCEDURE DéplacementWidget(Widget est un Champ)
+        type : 196
+      -
+        code : |1+
+         PROCEDURE RedimensionnementWidget(Widget est un Champ)
+        type : 197
+  -
+    name : RUBAN_SansNom1
+    identifier : 0x282a1cd6244fe84a
+    internal_properties : IQAAACAAAABLdxT+3bJ7odH53TYlNxyOwgRS9AIaYFN14Ql+LRMSEBCnInub6xrWPuhZwo8u6e1wFacDaxc9dPtPa+7eFf86N4FPKciXk/FXU+0hjIAsoM04N/R/7S26xNqbH0IXpxITORdx82XxIuzgFUkrzKciQ0TDib7IlWJfLo3I978gxu1YSs6DRX4JH4wedu2OTB2UhbVze9rp/oFIq29YSjz8cnvnYwfQQl783NdqIEpLtaX6cGY/Rkc2GYRpAWeJyhyH0l96b54Azgg5B6YI/D56w07I9dN+WkaMMTZmUvew4qcM7psaV6Mz+5G/CHyOl6ieublmy+u7pi2ccZ3nGsRA86xKTKsSSVAUMjVxFgS0WfSmX00O52D7ix+DNZQURflrpLyNLdDTKOPHmFuVV1bQKsvoUD3TQGMk6vVUS3hYv6qVa0UbfR2wzFH4D8oLXFuql9iOopf0xBTsAj7DL/0/JQZzXj+jrPU0e18SJEl698WieNzpLMJCCK/Pl/ciEkYxXDJ1gXhlC1ZrWhjsqG8RdZRsuzimb7TJpNBKYC8vZW7hefN8HdwLHZAciAEoRCeeKvjXKXSSojRenxaGKitZcdwKpQMDLCq4tUQoYU7qGgvZ6tKtijYswTHvf2YonhY2LXehXOetE7PUpvYvjFqZPtnURE2ONlU/qls1Syrq5nvSLgkQYoMDLEg3KWlYq5MqJ/wlmNXoK7UtXV5HgKzUKkJrFRWd6XCl/8gWzo1rpbu5Zmk7pB3VUELnbETz9WhFN1DHCwP9ArKYCt5wbVdw2gqMdDOIF3giQzkV7LGrlW+dsQfT/dUpuuJVbMcgb15qYTx14Wcq7nJ0vaHEnw8lSahyigkjoVbZW4/L8/ar34xFP8C8GEFmRxph0t7SrX8DuBwqtwrtstoHRUAJWF7gScj1oEW1jlYmwhLJdi5WuKWXs2Dwg+yMga2HrA6vjnloRDbPnSirk5KxNn3IrOZdiQLcK7Zrd1zejyl9ESjr2NAASKxUDw==
+    properties :
+     width : 927
+     height : 110
+     caption :
+      fr-FR : "&Ruban"
+     anchor : 8
+     accelerator_key : 65535
+     tab_order : 0
+    style :
+     inactive_btn :
+      frame_style : 1
+      background_color :
+       color_rbg : 16776699
+      frame_color :
+       color_rbg : 14803425
+      frame_color_2 :
+       color_rbg : 12632256
+     active_btn :
+      background_color :
+       color_rbg : 16777215
+    tabs :
+     -
+       internal_properties : IQAAACAAAABWSFmMLESsBWvYGGvWIJ0zu2ozQX63P5xX4Z7PAn4McLjVz9xc8KV0CqNLef3yfHYGBL4hdYfuAcY+GPm58eWBUoI9jALXMezkWuLEwfTN4LhZAcIS8/l0nDXG+7lXVk6UabUSuqyozutYFoE7n2aqNjutOYPYeVb21c3dIeRk+2vuqLOKK/Vu2FzW
+       properties : {}
+       ribbon_groups :
+        -
+          name : GRPRUB_SansNom1
+          identifier : 0x282a1cd62451e84a
+          internal_properties : IQAAACAAAABU//9fJCaW+Z41oaP6WQea91AljBj7KbNzL3a5oJYcRGXBKgxk5327Ddw0v9E0KO5FmV1qa/LXbMvrSuu+91zb8B5mDyFRZMV4c3rq7YNj5jmnGz40TMJeyFQq5kc4n594Gaw07h2GCxMdZHwpGbQxAOMU4Ug8BHJN8rPMv16298OA9vMRSFGSyhJ4/Yg5qrVcp5ZOD3hBA0kHx437Uw2Q2xIuGDnpBMCSbnyzx+Wt4oYYx4tc8QsaG/UIwNv5qVgiuqj0Nfc/MO4vvM8aw8kfY+wkSdrz8nFfgaCGt1MxsDgDxn8vb7WMQ7JhHklr+hqh98B4AK4jT91P8MJvztrG7G83sl1K75RxRTWKg6s0/TpnyytyQHrsI/zIq6dl4P5v3yY03Z6xNSA698aXkRjSgzmGZ8fLGaigRIM7Ft/IjodqLGlsKnlm/EC60n1JchGYZHE8sjSdlRGPIRNcI2/UGfUUoyyZZivNfUdvrA81T5gMHtjcOVk49fVcrebA7UHQ
+          properties :
+           y : 3
+           width : 168
+           height : 83
+           tab_order : 0
+          controls :
+           -
+             name : LIB_User
+             identifier : 0x288f7c09026d5dc3
+             internal_properties : IQAAACAAAACT/C4QFYBKhw36yWsxNlNU6roIzv3W8095l0NLOKRO3gQ50lHBie2sQVYhgYkRdoRTSfnGde5P7jDOppcKozTMCuzjSyyjyLSYP7CysYboSx+iaZVa3KGr5fmx+mkp0H4U9GPPXCKI6E+j66zOaKdRZ3aBtIu71yYIoxJtev5aXbG3/FqgD0qUZJ5nu1w42WF/RPyoH0g9fesap1Rg8wabrv1WIxwZRqTgVYZ9NLKK2qzkKDjHGRxUfgHZj/Q1jbkzNK8E16sES8zweXV0oIceZO1uiMxQ6Gu5Ls1FPYW7ZdIdVfpA7nPVXCPddITxd+nDe5l/cIN1BJC+MxdoCLRwao67ypJYvDNdqdpX4REEoN1NJwz+ozlMVSz8/dnmvag9GnEpN8tXIXxffto/AiPvSHmW62x3
+             properties :
+              x : 15
+              y : 16
+              width : 148
+              height : 15
+              caption :
+               fr-FR : Libellé
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+           -
+             name : LIB_Group
+             identifier : 0x288f7c6202cfb92d
+             internal_properties : IQAAACAAAADsJVnHpLFZ9hqXBr4qO2klOTEFU8Al1mZEAoEP2dY2Jr2TsHcn029S0/Bbr1u7uMb9Y9cAOzBRRGK42M1s7Xa+pCah3WqtcsrygapAW2harfFMN78UK9Pjud3t6mntkDJo2AMf7N4UWNP3t2S2RJetk/J5PLvvu17c99Y9IopyYU2r3BoIs250GELzY6RECTVrGFTIRzzpPadmG3J+2XwFRFtMZSI3RKLuK2xTSmB4xCp6Ngr1p+oSPHffjWqjI9OhivVOneEy+brm7/tqztXwymtsynLmpqn/PMtzG8vxH0LtvWLUNqcZnOulsFAxQ/UTK0EvHNPBwEjm61O02FCMMtZ78ma4WD9d4TJjVYmo/I2N46B+TkRZqKx6dzGEHQiHjGnR0zVfJnFEUw1q9zT+eSrHOhOI
+             properties :
+              x : 15
+              y : 34
+              width : 148
+              height : 15
+              caption :
+               fr-FR : Libellé
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+           -
+             name : LIB_Service
+             identifier : 0x2a0c7195095d26ad
+             internal_properties : IQAAACAAAADELTxofzsYoqUqdJxLX3MbmVEQEAcmVn+a5m0pP1IprxajtJtW6MYadVsQhGhdBX0OBiAzWPSP5lznJOkyDEBboGjZ+FCqvNQG921RDncN1rvbJ3JU14mO77FZgEy5l/CA3BmA1CRJqx3pFvVnXW3Sly/hX6oxXvOp1T9ZWcX1iO7b/MtEj6Lqse+bWeJ4829VuKVP97CjZBnayxYocE7M60sBrE3idpu4rqAsOLewET/pqkJUgVqXz1DfQyXBP+XUdhH0eRLCu2xRsksCcWtvDx/4qM8Mjpk9TbzqgDGrFO57z9CnjZU4evrVoIgRXdpNWbJdtSVP9R7P3ID6NznfaXn6IGcwEt8+DQzotGgwO/fedUKtAN8KCvb0jkb4xn0NWIlFuTShVYvB6dxTG745lBaLll6Bq2ZM
+             properties :
+              x : 15
+              y : 50
+              width : 148
+              height : 15
+              caption :
+               fr-FR : Service
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+          type : 88
+          code_elements :
+           type_code : 123
+           p_codes : []
+       controls : []
+     -
+       internal_properties : IQAAACAAAADyPtzJhpNrZ5bQiFfzTk05Z6R+x4o74rAFQdmlTnf9JA2W/2KjSwe/WVdjiw3DPzAk2SYkn4bU9V3sMKTRUk19AqXIYoBSYBVhcuMQ0LugtkjEkRZ3iKAjMz+P0QTuFdwsxlNQJdEPHXbg52uYMi+gYhxiMZPfjHpnWJd0uu/TQu7DRJP+48E0Ak4bqd0=
+       properties : {}
+       ribbon_groups :
+        -
+          name : GRPRUB_SansNom2
+          identifier : 0x282a1cd62453e84a
+          internal_properties : IQAAACAAAADuBy5SuZ+2mlPkOyfX5ko4EQi8BYs2dn56/uXEfhC1p/XJqdU2PYQP++OZHyaS4cNjTGv/uFoMp82DmJoYhTajItso5e0RRXb7d3o7n/rgQBYhc+y4cF1eBr9zGawjjDuYkpmFkP74FhVU5HofvmVHItHOPUmjmYtF2yzPDkotoJi6rl36TYfvOm9QsOCB8YOHhtGAuRmkOglPZ42LoWCUMIPHJksS+x3KQyieopqDeTRY0UcPmZ3Qf3nTmaK2sVn2VkolhXJiMOgjxIXUhOwfdfKem1BagTVjx8L204JyRljBUD97cIru5yDLps0ymwKD81AYXK2+WQ1RXmY3SxWQ0HcTJBu3GHAnz2uM8WrlATC5MYVQ1xHuZ1z8DTWag+5Bb6qEgcXI34bWv5hFjsOcm332Md26RNj4IgWbQg5lhrU+1OXUj7IszH7ctj3E81UQ0nN6bJ/opxNhB7s47F5I5SQpTmtFSCQoOrAmH/H1WvyOjRWLTL769239THpqoSExysioSJfNDCY=
+          properties :
+           y : 3
+           width : 559
+           height : 83
+           tab_order : 0
+          controls :
+           -
+             name : SAI_Database
+             identifier : 0x288e5eb20559caf4
+             internal_properties : IQAAACAAAACtc7kdAwHj0ylUg7cLgDqjWPMNCkknR5rFZpANWEzH35qx0IQV53etS15cXNLRf69XopqnFRL+HQMWREC2uTMj+I8Js1a1LLQG33J/SUAOvl937Z7EhVh2zeyuvIFAedVwsCO0M4nPh1wos5IxsuCn9w9jZr+mUgCx/lBaTap0m27aBOR6ux+meyMoBiz4aMPhuHhV/dTnqcJu0gr+ve8INZ3ESEf43QEjV46DDMN1FaAtgseSDNUN3CxEmEHyxzhgS/kAwd1Xlx3zUKGbZ/odID1No5JDeb3LJm43WBup9p0hAwe1vVcPC+M6qoX5CsZaQfRDhQwF9zLhbQPdNzcFplHAyPp7084UoBMi6dVEBDHzHH+Gu1Yx6HJvpCYvkulZay3ZXOTWKcIH9tJ+52Fwm9KCwwI6tsKOBij85Usc8D/vQP1+h/i5v7xi5xcpXXjQDzTSPkoRnGEAuzauSKnUEXMIhJVlwpi9+aEr2q7hUIeTNR0Xsidke/GntM4uzCAkz5EDYPPe1dSz6zAHN4O8k6jQH1zY8roReudLM4XZw3c2/IlmfApsnND1HAelU2aD3ehe8M16VjdEzK4nhhJIjE+CCY1gpni96kavoRgZmUUGhr3w3ICTg0DExWROX11tOIEE2JGDqqUxd4ePIkJjArKG0CAOHu7cJDz+AfkmcpgUnrG6rEMzxVy8w4qSj/abqX7Iwsiuv9AeNxOnVTjKUt2kccwHTaCkViMHjXWgLzNq+Grq4qr9iJCQO5jzSm/NFbfo/E95LmWGhtB65yzgZN2BzArUcH3mvnLurCz92KJH44g05zTeZa6xtEuMKnFauhmYwGIPMUfvszCfzS2pbloyUZYFAgI7eAbhFPSnYnRqwJMD+15v5A7w5eGma+ZZJEwT/yf9d3jEXTUeXmZj3MWLflAq/8J/h6LefFJ1+WMkdqJH3MDG/ML0Uc+9Y8gkZSmIxLDUW0QMdkcTOZF09ciRJ18rjOSn+LFUVjpnZZjMH58OD0GsX7jYqbWqjZ711xZk+fImg6Ea83YAY5RLOH3WWEwWxDs4qLIgPRWcBMiFnAMevh7FgVpia1rHB4BwuAAOw9sJ39sD+uD0kDu4NuAk0fVffDwS+KoNDvTHkbBSWJit08JSVbzMIwXZCy+KFiinXDIEHwWLw4Ozsur6g26PimxuE70DSorvi8pCfiojeFFPlFbKUs1iIXWmzIuX0hb0afIfF4DCeypI1XZ/aUruyZ2yvrMIqMS+Kg==
+             properties :
+              x : 6
+              y : 3
+              width : 548
+              height : 50
+              state : 1
+              caption :
+               fr-FR : Base de données
+              accelerator_key : 65535
+              tab_order : 0
+             type : 2
+             code_elements :
+              type_code : 3
+              p_codes :
+               -
+                 type : 276
+                 enabled : false
+               -
+                 type : 277
+                 enabled : false
+               -
+                 type : 278
+                 enabled : false
+               -
+                 type : 338
+                 enabled : false
+               -
+                 type : 339
+                 enabled : false
+           -
+             name : SAI_FichierINI
+             identifier : 0x2c1bdf4508a2775e
+             internal_properties : IQAAACAAAADPs3HqRZd2CZC379dju/C9edkD5rlqEcmwXe1l8YIpRWPBUKdnCuYMFJyiPWWKEJ7SlE+GVWjI9cofqfmYjwUqf0TCPki9PNHgoLJLhStHrlacunwd8uQWlfAPY1MVEIWCk2GVi5tNW33iShUUeXGOddWIHYPBlvjqVNe3tga+99qjmX8m411naaRn28/yQnsOAq/iN3KRIh3lotmaiNyDa87Zdhe2f7QyU/ZM8DZIGX91LRTkrhbW9BhIVIYMFjRSlbvt+zBnG2fbRMSs2QU3/ccXL7eWC3yTXVelVc3YXyz4y7EpDcWFwT9scJzXPsg+QmRs6ZULNRlGblyIuIkn+YKD4ZDMahbmos89u0Krz+TrrNoXOVuBHHA/Q7UffJJURerr4QQj+/HPi8it2zHKjnF7lBtDHHUYHCzyYQ0+JscmmWQdksXn3HvJ8cwS0701B2OSrHCH0aDzn7lp5kZCd+dOnI6wWAfoJHxt4eX150CFsiZeS+Qa4Z9dCQQOoXea8viJw8ari2sM0gPS5LcQ4Qm+TT0qOEp6miNrssN5YgJEH5vnffa09qtJYWJmN4DendTuBXMm59fSR6LuqlcNc4luvP2l6Ibx13Ogsr+ll60TaL1X9q65dfoesI+6JxfvK3prY5PWuTH/Utpf95ErEuRqPKlrs3BNw1btEk6ZxwdGdiXSRN3jhDFO2dIsC7AF1OGhkUFmTlL3tNwPQSWJM1b6zX3qMnZdc3NjWMKrEiZYGjo6J1sjYwvagarO9awDxaF1A6nP5giEMbHWZIGwGRn1NkR7pH19fj68T5q0jiDy7jp4icgQwOP3uABdM7Sf9m38My0cvBA/26AqnR8vONpNbNrVvuspQkn+eJ+Ft1IL2MffhVIVWNIzXMQmSm0z6u2YXd03I1yrivwI/0Hrf/NS1zA5o0GKkXykT7pACcIrY8AK33CaY1FoRlw79s9qwHCzsTH5Wy2mt03fKdHoKh43aoaOKEJVjdkldVLX6Sga4KIVyGYyTHD6N6PJDkRZ8vNjwBiqif02OictSog2yo3rf+DB8sSXxu1sRY6/mGHGHo+mYx72hgGwM2ugkw6MxyZQlH7Z3PGBfCKOEljSWWNcvWeaPxaDhqskVc+G6/7JfvfAWN5rSvEwiphZfJcboJZ9MpnoGK1UBzPore6S3PckUGnRTrRdFMG+Up9ffGB1YdvSUuYM1PXAyXc8JJ7LsxM/ab9Jsr+C8kEAK9K+A4scvxOTOW+Cy83/DZZjG5MT8OTb3cHMCBzNtF1hcvi4rshkiuwU7He9AUcge20feSh91tuHCjBw8oH7iINk5jCXEw5pNNRRiokcMGgYZayM0T6Nfb+dHjnir6F00U9vPi32YX5j92ClBWvNLOVe0NsCj5Yc3tyyHkks8BbaPUztHCE2biWSDui/ymSww6NJev3BtA==
+             properties :
+              x : 5
+              y : 47
+              width : 547
+              height : 17
+              state : 1
+              caption :
+               fr-FR : "&Fichier INI"
+              accelerator_key : 65535
+              tab_order : 1
+             type : 2
+             code_elements :
+              type_code : 3
+              p_codes :
+               -
+                 type : 276
+                 enabled : false
+               -
+                 type : 277
+                 enabled : false
+               -
+                 type : 278
+                 enabled : false
+               -
+                 type : 338
+                 enabled : false
+               -
+                 type : 339
+                 enabled : false
+               -
+                 code : |1+
+                  ShellExecute(SAI_FichierINI)
+                 type : 66051
+          type : 88
+          code_elements :
+           type_code : 123
+           p_codes : []
+        -
+          name : GRPRUB_SansNom3
+          identifier : 0x29668d3a0f231930
+          internal_properties : IQAAACAAAAAt5nbEoZ3bBCng8t5NmiynYnh0G/Nd0wlKfrNCEjBf0PuZm1Fcac34/AvgimnPf8Sv43ItdL6gPZI81ZFZywFGPVUoK51caHj+9QRaQQuPtg1v41agVO5inNjOBmtQQze82dTUsjWiL3epmEzdiSCJRKuMCYTkqF5Jrk+cM37ab6f4hjPV6AWO9h4kzTxpRkWIRx4Gewhdl+XLu4VPI8lQV3qOmI1piLRuAuCzO9WRImLgJ4vwiZdmN5kM8G9xRXAIbNreH72tvkTJxtlMMfuJ0baOy0SZ4H+lmwrwOcnrqs5lIJFZxdMqKewjSLMJHOSHOfKykpzZpWMZgsQZPByAGjkJbO84BSrn72fE9dkW7zC5ld3MfpCKiZYa7fGzOlA9KXh231y3m2YUKdjhpwLEkStwGRk5kyIuvbQG9BLo8uliILo5XEk82HZQ4+K2XVEHnDWS5+Xp5aeHeo8F5FzqyPnumAMHpQjqUVY9pAHrRN9rfWkFkOxVMlYlMGFFZjgp
+          properties :
+           x : 559
+           y : 3
+           width : 111
+           height : 83
+           tab_order : 1
+          controls :
+           -
+             name : LIB_VersionWD
+             identifier : 0x29668d4a0f25586b
+             internal_properties : IQAAACAAAADXKD8uL4nndoGUVRGD19B9AI/O1cEUTBV5zSd+dU/QWqhsMDhKKDoO4fdp5o33bC3jLy/zaaZcsOX9o8+itpnvRT+CAT6hRoOHolPwKFZj1ELlVAfvz4YvOzwnhsYYO9NMpxXTgEUCNWkjk6/s9BR5Rqjyrli16Jx/Ag3k9G6DwPELlrtNpMmFdIL+PUsLKUgxes1D0JXSFDhwM2OSfwstkSuruP3VybNJX74iwO2QZucofdV0Ujwg7roU/Z11KIKMfCqf0IcVhzH9/r9v/V8jbuPbmPYOqi2PjwovMriAgNP7LOnvxw/ovLFpSGrDzK3NrmlGFUk1n0ZeLTL4w5nUeG2m6l+VNBT7J2IwJUrM0Pa3K9DoTmLeNxLCeKeN2O0Nl+2eCr5RRBdhMCMcsGzCUw==
+             properties :
+              x : 5
+              y : 48
+              width : 101
+              height : 14
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+           -
+             name : LIB_Copyright
+             identifier : 0x29668d4a0f29587b
+             internal_properties : IQAAACAAAAD/wAfGV+EPRZ0WVX/TFRIhDBPUlUlSoOMBU1ToLJFi6jhsnj4qFh7EyR2PmAGxpvHPZyX/wWQomkXHlbWKjO9HWYvw0YqLpmFjkIHKTFh59IL9DlPhq6wfUVyT3lyIo6X+qdUpyoFAXS/r36veSIBPBDYmnAYlshClnglMArZbqntBjp3feK/FBtaqhfnbeVIzWL2hngW0cM/l8DivSHBY6OzUkVb8Nij8QEcr+Sr1Ac4RVo7FsYFlzRe5wqrOmbVvGT+clSry4FiKc7xseuj2ATgg1cOZi/JauCsoG7WdZ/L4IYrwBoRpO3JqTXdU/SCIp2JLUsRu3IlT2mM5AMrLAzZ//3RoPYEa6LuNSq375SsO4lPs4nv7FhMLNWR6lfR0vIp/KzUIHxx52Hu0CJTqew==
+             properties :
+              x : 5
+              y : 23
+              width : 101
+              height : 14
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+           -
+             name : LIB_Version
+             identifier : 0x29668d4a0f2b587b
+             internal_properties : IQAAACAAAAAB+ukICTOByw+EJ5l193Cb5pVuF8sM7lHrWfbaLuOo1CJPWgrkAmx8Y+3jKMcZik9NiYElQ/g+lveT5VGc8N9Rj1HsU2izQFnhOPUaeoABdmTv7hHbX2KD54gzntoQH7Oo/7Xr/P0+8S3v11/ozPjxeugyLqRtJIjzdoF8KHZ/+CUbxotZbPVBoGbSjb9bfSiVet2jvC1OyPp+GXGAmYGrawn57rNva1XD5TQwJpdW/BnGg8NaVJZaKFB6WzNPfkjW4oDdnkHXwXO7PHU1B63hSBkR1szg5EfplUjN8PomKh2t3qctoUX+psszJmhFoodHgLv0uwPLlagQHyCO3efmCt8QcMWPCsqNqeTWA+zCw5k8kCVWuK2FlHmNu+L8C27OFmwdiZd2jY7rSsn60kIUBQ==
+             properties :
+              x : 5
+              y : 3
+              width : 101
+              height : 14
+              tab_stop : 0
+              take_focus : 0
+             type : 3
+             code_elements :
+              type_code : 2
+              p_codes : []
+          type : 88
+          code_elements :
+           type_code : 123
+           p_codes : []
+       controls : []
+    type : 87
+    controls : []
+    code_elements :
+     type_code : 119
+     p_codes :
+      -
+        type : 292
+        enabled : false
+      -
+        type : 293
+        enabled : false
+  -
+    name : LIB_Test
+    identifier : 0x29f1c4ac254609f7
+    internal_properties : IQAAACAAAACBbRzMUKh2ptRkVFEADXnDN2bBxuYDP6m3oo8yEHl74iTtXMo8mdoHqYF8h+Jjk8eBeLqzrHzC80PTZ4JqkM8eSIs2demMQRddKsaGKs/agZCFcwZqnnbV8RhpcrL7M9JvDuMX3hUzrtD7j23tQadvqnqScnKkSFjgARO5Axn+dm4BFdQpSnWZpkWBvQ0TjR2i/+16STtJhFXwq00WYM12Wkq/TLttTxI1SLjJ4YWSii9ysI4j8fBv6xUhGiGkKWtJ0w0iXxPyXeOd5l+AHSLxk4HAGcML9+iHTdHqbwv8rNLOS/36qo41n1ULK9SxgsG9Jd8ISeDXj3HlUOuJyK4xCgPcy8X4DjzPrXh4KYQ1TMPEuKBHwc/CeCfxQlj1SS1Vuy/LdG0SdGkhwkPD+8gIZIg44aMUh7plegjl9c2b1jaTF9LQMSBuSE/Tqc+1n9DQHeqcWZpmU/7geA==
+    properties :
+     x : 141
+     y : 147
+     width : 780
+     height : 26
+     caption :
+      fr-FR : Libellé
+     anchor : 8
+     anchor_ratio_pos_x : 500
+     tab_stop : 0
+     take_focus : 0
+    type : 3
+    code_elements :
+     type_code : 2
+     p_codes : []
+  -
+    name : LIB_Orange
+    identifier : 0x29f1c59c259eb1a2
+    internal_properties : IQAAACAAAADFuBops2lGgngxowfqvA3iiEPGG/wRS/QcBUlqK0fS4vEIlGkIInYfgJHDcQrQCC95uIBzWeca9naBHWyoOqDSMzQRz2n31j5JAVCw+UBn7/NhbtHsSdlqesnDZhHrp5F+LP/Um9uP4ca2agn6soOM0ZNGuEKOtBdYD8CiKAnl7zIEXOWhwT3+HKo+L4vzYYskWmumP7RLx4U7STZLaRWNS/ltbr8onvr/pzZVyfphwqoXhHpTyWxUkpBZiUBKONOetvMCVHVPxliDWPGgGlTyMzpoUVBu4+Mf9eKEU8XheLmSFCz/PKwJIqCa7c2Uoo27AQO5hLi7IS3nIUDy7cUUs5j640o+X3DwWuX2WbbKUfXo1RrT0vQkMBSQ8YUl0dvINyjum4FSJaCcjHsrZePvzM+7pipsVBTshm/MzDMhPyJoZllJfggxMrfaj1IbyBg5
+    properties :
+     x : 6
+     y : 416
+     width : 53
+     height : 26
+     visible : 0
+     caption :
+      fr-FR : Libellé
+     tab_stop : 0
+     take_focus : 0
+    type : 3
+    code_elements :
+     type_code : 2
+     p_codes : []
+  -
+    name : LIB_Vert
+    identifier : 0x29f1c5a625a4d8f0
+    internal_properties : IQAAACAAAACKZCcihQdvMBqvAyvmtLsg4xP8Gx4IJt5FvSda68n3GLo/8yeNHBLu0sZseA5n+V7hyCqT0/JZxlnlMm1KcR83cZWrrdgloxPcR5W2HUdSTFfiQAhCjD5c7Le1Q8QssWnyAuRq3EGcSCjTPCr64P7NDbj1ZPnJGQITs0P+XYcLlMMVYzre/BSr8GPmQliNJdPbv5NeMuSF9LS1rFjqKoRmPO4sal08ayjYBEh9WN1BgVpvxmP/W5upoYdNS88iVkeqo93KyWdaYGgdzA0vQT3T8FMPRgf0H/8+qKj+tIzc1BXIw+mJf6+6D1qj9ISvPBvlZvTEKDurHhNwUTgZSJ0+0ES1Qved1uW7oF1SEdFLJfgmGRdMUiE/renprTmafe390re5sRSuZ4W4WfTn5QylclnvekZe3Nuz5IfbWhJIaEW/4PtS8M3lzn9ORQ==
+    properties :
+     x : 72
+     y : 416
+     width : 53
+     height : 26
+     visible : 0
+     caption :
+      fr-FR : Libellé
+     tab_stop : 0
+     take_focus : 0
+    type : 3
+    code_elements :
+     type_code : 2
+     p_codes : []
+  -
+    name : IMG_Logo
+    identifier : 0x2a0c65d204a534f5
+    internal_properties : IQAAACAAAABWJP5Sj7e8ZzzOZnzsAPAp5MioYnUTYmouy1lhAewea8pHOblardBdpvbBnmDqsLQ4p32p42QhQB8Gu0tvAncB7teDxRz/F1PHDVkipWjV4mRmvOLYWDNSlrWNOEtCiTkGN3K06rIBy3uNHL/zb8z46kyztk3RDLkRpW7l1AJxaEBuJVu92TxQnzFyBAOsx0GAYkM2Mh5BQ9Twh7Mw7nWIGjQrlEOiFGnnr5GjQqKuNj2jHTZ7aE/XkL158BgRdPI3Hcv41GGtHCsjGKWcHdlWisaLTMMYouiM2HuIKCK7iYBoEAtNoHdZyRt4ORVA3iDc7e15V/HstXlJw/ZUA2JAxT3IoFD1cTaxN7fwDKI51Se9RB99MH9zCe7rMO5n2gyIUKQZi7MYm5mLvE4AyisisO7jhyrcDERlxnvdVNPCH7HVNUBRTQdJIwNk5A9vcjt4ZvIbRNbyloFwNDt0YCmZG2kN5d9ozZdsoZqEtZyWc+WOukC6jEY7QT2Npaksme0lvEx1XpHLYQDgNmuHyTeqrF79AllBMQpgjtsYlKEtn6/NVbePd4zS3ucCTFHWwxMxHNHU/g8JwI2sBh4dOjyw+ShVFloPpaikqRMSB075OLzDbxzULmIbzItNfcBQOW+XJXGIq8qas6iXT3CjnJdXC5we3bvj1mdxLoqfVgjoE/ORoZdqyaNbGdrzdQQin0peNcgInhWipQOWNWBFvTA7IYkFZTp3b6RFnCpDOO/f1vhLOnVKAeXgVYVT47MsBW/doH2gEKGV0mvFk0qHjCx/EJ5awgKegABv1lQJUp2eXMtjKB7CA9yq+z4ryWtukSlAVJjgIwCptcvn6uAAqxV9o/77jwvByhJc17bHKL9fTSo5pTSHolhjNBhn9+pTcm40WdU=
+    properties :
+     x : 6
+     y : 122
+     width : 129
+     height : 112
+     initial_value :
+      fr-FR : .\logo.png
+     tab_stop : 0
+     take_focus : 0
+    type : 8
+    code_elements :
+     type_code : 8
+     p_codes : []
+  -
+    name : LIB_Masquer_un_widget
+    identifier : 0x2a22cab83d4ef37f
+    internal_properties : IQAAACAAAAB4/r1ok69NDgO2Twwm4AX/j62ht5db5zIykvGVxWgZ6Sk9VbIsp+9BCyrMYDtcfv9WJ8TKB6w3TW64t0VF9BAtcShGlkGE83X5FJJIdTNdwnm1rogVm7krY+Cms46+HEaYi/x7lhMCLbrxgyKkN/mqqr2gh71HxWd3PTPcpMDXKOLkrXntTrI+DdCE5GUgdJ4VTj+D/Qz6SfGnYal8lsqkXdKyEukdBNxGYaG/kK/UB1lyqdGQDF517aamYdjz9dsOU5MzFLq+ttXqzf3DFQphCvUlmP7j+5sbkEIAJUNWzwKF9Xa4xCQbG0P+BxhWKccaKJMoWpYjj9piT/RCSvrjvaHGG4jTb7xnRPDnn5yon5ZFxPTl54K9+yazLNiTVwWbCejqz/HwLdMWrBlqeIGhADVYZSz4wM1yf4dSrUiZJF+HVFJ7ZelwguaHRpPYS92F0cJGrYy9nmtFuoTchygN3A==
+    properties :
+     x : 141
+     y : 110
+     width : 780
+     height : 15
+     caption :
+      fr-FR : "Masquer un widget : clic droit > Masquer / Afficher un widget : clic droit > Ajouter / Réinitialiser ce Tableau de bord : clic droit > Restaurer la configuration initiale"
+     tab_stop : 0
+     take_focus : 0
+    type : 3
+    code_elements :
+     type_code : 2
+     p_codes : []
+ menu :
+  name : _Menu
+  identifier : 0x292573e513b5f221
+  internal_properties : IQAAACAAAABuqNSNj+CkE61txO5SwJVwByPzobG977XNX4S2+Wfiuw4pEWc8ODQSeZN6JkIJr9RzWRdRzEwqqr4MKpIAZ0neNguwQ6ffQmRMsWeJtSFAL1fazjHTbminzxyRBTwy6/iFnO1zbSjoCNEt6LFXLB8V61/Dl4PoJBtitDhVnKnGONCyGC1fzk9SOf1w0xagPlGW4HPd+k2w4e6j4i7mz4jjEUla1ZElZVH9lIyYnGQwE4h6u71QiyN+M1gg2yty6SIDBhJhpGVkyHJBdaPmZAK36FDXquGloLT3yl4454i1qgDhbQ==
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAACVj5ddYvJ30qjdpzs5eNUAsqSCm9SI5d2xI+tTSrbtbUIPdl3QmSH7bsUtsGeDNzY/j1/RIRi/hnefp117YOqtQvkagyVUvACg5hD5u3kOtf4EiB3s1juUxbsOdbBOPETQdA==
+ actionbar : {}
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      PROCEDURE MaFenêtre()
+      fPathToImage	is string
+      nIndiceWdg		is int
+      nIndice			is int	= 1
+      
+      fPathToImage="" //avant utilisation ressources fExeDir() + "\images\"
+      
+      if gbIsDataTest then
+      	LIB_Test..Style	= LIB_Vert..Style
+      	LIB_Test		= "Données test"
+      else
+      	LIB_Test..Style	= LIB_Orange..Style
+      	LIB_Test		= "Données réelles"
+      END
+      
+      SAI_FichierINI=gclMyDataBase.m_sFileParamConnexion
+      
+      STDetailWidget is Structure
+      	sFI					is string
+      	sTitle				is string
+      	sNomImage			is string
+      	sNbTitre			is string
+      	sNbValeur			is string
+      	sFenToOpen			is string
+      	nICoul				is int
+      	sFenParam			is string
+      	nDefaultCaseHauteur	is int
+      	nDefaultCaseLargeur	is int
+      END
+      
+      LOCAL
+      stMyDetailWidget	is STDetailWidget 
+      tabWidget			is associative array of STDetailWidget
+      
+      //if gstCurService=ADMIN or gstCurService=CIAL or gstCurService=COMPTA or gstCurService=DCIAL then
+      stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      stMyDetailWidget.sTitle		= "Commercialisation"
+      stMyDetailWidget.sNomImage	= fPathToImage + "commercialisation.png"
+      stMyDetailWidget.sFenToOpen	= "FEN_TABLE_commercialisation"
+      stMyDetailWidget.nICoul		= DarkRed
+      tabWidget[nIndice]			= stMyDetailWidget
+      nIndice++
+      //end
+      
+      stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      stMyDetailWidget.sTitle		= "Opérations"
+      stMyDetailWidget.sNomImage	= fPathToImage + "operation.png"
+      stMyDetailWidget.sFenToOpen	= "FEN_TABLE_Operation"
+      stMyDetailWidget.nICoul		= DarkRed
+      tabWidget[nIndice]			= stMyDetailWidget
+      nIndice++
+      
+      //if gStCurService=PROMO and gStCurService=DIRECTION_PROMO then
+      //	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      //	stMyDetailWidget.sTitle		= "Admin clients"
+      //	stMyDetailWidget.sNomImage	= fPathToImage + "admin_client.png"
+      //	stMyDetailWidget.sFenToOpen	= "FEN_TABLE_AdminClients"
+      //	stMyDetailWidget.nICoul		= DarkRed
+      //	tabWidget[nIndice]			= stMyDetailWidget
+      //	nIndice++
+      //end
+      
+      if gStCurService<>DCIAL and gStCurService<>JURIDIQUE and gStCurService<>COMPTA then
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "SAV Promotion"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "sav_promotion.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_SAV_Promotion"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      end
+      
+      stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      stMyDetailWidget.sTitle		= "Acquéreurs"
+      stMyDetailWidget.sNomImage	= fPathToImage + "acquereur.png"
+      stMyDetailWidget.sFenToOpen	= "FEN_TABLE_Acquereur"
+      stMyDetailWidget.nICoul		= DarkRed
+      tabWidget[nIndice]			= stMyDetailWidget
+      nIndice++
+      
+      //Graphiques
+      //stMyDetailWidget.sFI		= "FI_Graph_LIV"
+      //stMyDetailWidget.sTitle		= "Graph_LIV"
+      //stMyDetailWidget.sNomImage	= fPathToImage + "acquereur.png"
+      //stMyDetailWidget.sFenToOpen	= "FEN_TABLE_Acquereur"
+      //stMyDetailWidget.nICoul		= DarkRed
+      //tabWidget[nIndice]			= stMyDetailWidget
+      //nIndice++
+      
+      stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      stMyDetailWidget.sTitle		= "SCCV"
+      stMyDetailWidget.sNomImage	= fPathToImage + "sccv.png"
+      stMyDetailWidget.sFenToOpen	= "FEN_TABLE_StructureJuridique"
+      stMyDetailWidget.nICoul		= DarkRed
+      tabWidget[nIndice]			= stMyDetailWidget
+      nIndice++
+      
+      if gstCurService<>CONSULTATION and gstCurService<>JURIDIQUE and gstCurService<>PROMO then
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "Paramètres"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "param.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_Param"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      END
+      
+      if gstCurService=COMPTA or gstCurService=ADMIN then
+      	
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "Compta & Finances"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "compta_finance.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_Compta"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      	
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "Bilan"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "bilan.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_TABLE_Bilan"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      end
+      
+      if gStCurService=COMPTA or gStCurService=ADMIN or gStCurService=DIRECTION_PROMO then
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "Honoraires"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "honoraires.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_TABLE_Honoraire"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      	
+      end
+      
+      if gstCurService=COMPTA or gstCurService=PROMO or gstCurService=ADMIN or gstCurService=DIRECTION_PROMO then
+      	stMyDetailWidget.sFI		= "FI_Menu_TitreImage"
+      	stMyDetailWidget.sTitle		= "Déclarations"
+      	stMyDetailWidget.sNomImage	= fPathToImage + "declarations.png"
+      	stMyDetailWidget.sFenToOpen	= "FEN_Declaration"
+      	stMyDetailWidget.nICoul		= DarkRed
+      	tabWidget[nIndice]			= stMyDetailWidget
+      	nIndice++
+      end
+      
+      //FI
+      stMyDetailWidget.sFI					= "FI_Tranche_Situation_DernierMois_LancementCom"
+      stMyDetailWidget.sTitle					= "Lancements commercialisation"
+      stMyDetailWidget.nICoul					= DarkRed
+      stMyDetailWidget.nDefaultCaseHauteur	= 1
+      tabWidget[nIndice]						= stMyDetailWidget
+      nIndice++
+      stMyDetailWidget.sFI					= "FI_Tranche_Situation_DernierMois_LIV"
+      stMyDetailWidget.sTitle					= "Livraison"
+      stMyDetailWidget.nICoul					= DarkRed
+      stMyDetailWidget.nDefaultCaseHauteur	= 1
+      tabWidget[nIndice]						= stMyDetailWidget
+      nIndice++
+      stMyDetailWidget.sFI					= "FI_Tranche_Situation_DernierMois_TRAVAUX"
+      stMyDetailWidget.sTitle					= "Travaux"
+      stMyDetailWidget.nICoul					= DarkRed
+      stMyDetailWidget.nDefaultCaseHauteur	= 1
+      tabWidget[nIndice]						= stMyDetailWidget
+      nIndice++
+      stMyDetailWidget.sFI					= "FI_SCCV_Creation_DernierMois"
+      stMyDetailWidget.sTitle					= "SCCV_Creation_DernierMois"
+      stMyDetailWidget.nICoul					= DarkRed
+      stMyDetailWidget.nDefaultCaseHauteur	= 1
+      tabWidget[nIndice]						= stMyDetailWidget
+      nIndice++
+      stMyDetailWidget.sFI					= "FI_SCCV_Liquidation_DernierMois"
+      stMyDetailWidget.sTitle					= "SCCV_Liquidation_DernierMois"
+      stMyDetailWidget.nICoul					= DarkRed
+      stMyDetailWidget.nDefaultCaseHauteur	= 1
+      tabWidget[nIndice]						= stMyDetailWidget
+      nIndice++
+      //stMyDetailWidget.sFI="FI_Menu_TitreImage"
+      //stMyDetailWidget.sTitle="Envoi Mail"
+      //stMyDetailWidget.sNomImage=fPathToImage + "envoi_mail.png"
+      //stMyDetailWidget.sFenToOpen="FEN_EnvoiMail"
+      //stMyDetailWidget.nICoul=DarkRed
+      //tabWidget[nIndice]=stMyDetailWidget
+      //nIndice++
+      
+      
+      //gsImg is string, gsTitle is string, gsNbTitle is string, gsNbValeur is string, gsLink is string, gnCoul is int=0, gnFenParam="")
+      
+      FOR EACH stMyDetailWidget OF tabWidget
+      	nIndiceWdg=TDB_Menu.AddWidget(stMyDetailWidget.sFI,stMyDetailWidget.sTitle,GetRessource(stMyDetailWidget.sNomImage),stMyDetailWidget.sTitle, stMyDetailWidget.sNbTitre, stMyDetailWidget.sNbValeur, stMyDetailWidget.sFenToOpen, stMyDetailWidget.nICoul, stMyDetailWidget.sFenParam="")
+      	TDB_Menu.InitialConfiguration(nIndiceWdg,0,0,0,stMyDetailWidget.nDefaultCaseHauteur)
+      END
+      
+      LIB_User		= "Utilisateur : " + gclMyDataBase.m_sGPWName
+      LIB_Group		= "Groupe : " + gclMyDataBase.m_sGPWGroup
+      SAI_Database	= "Bases Data : " + gclMyDataBase.m_sAccessServer + CRLF + "Base Droits : " + gclMyDataBase.m_sAccessServerDroit + CRLF + "Chemin HFSQL : " + gclMyDataBase.m_sHFSQLServeur
+      LIB_Service		= "Service : " + geCurService
+      
+      LIB_Version		= "Version " + ExeInfo(exeVersionWindowsFormat)
+      LIB_Copyright	= "(c) " + ExeInfo(exeCompany)
+      LIB_VersionWD	= "Version WD " + WinDevVersion(versionVM)
+   -
+     code : |1+
+      
+      
+     type : 34
+   -
+     code : |1+
+      
+      
+     type : 234
+   -
+     code : |1+
+      
+      
+     type : 165
+   -
+     code : |1+
+      
+      
+     type : 177
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1+
+      
+      
+     type : 2
+ code_parameters :
+  internal_properties : IQAAACAAAADUbOjaFI/uPavIq9M4QKVvp5VfqhBfcwGMgSm/SLme8RSF2krzI07VUk25eBzMa6ddSs8jfhbXj2ZtIUK/wm88WsidAtKedG50SoICNFjgkNNCHSgf1Y66ZveIEw==
+  original_name : Modele1
+resources :
+ string_res :
+  identifier : 0x182a1b9000dfedb2
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+
